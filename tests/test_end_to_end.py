@@ -211,6 +211,9 @@ class TestXiaoYeXinEndToEnd(unittest.TestCase):
         self.assertIn("WorkBuddy", html)
         self.assertIn("assets/h5.js", html)
 
+        with urllib.request.urlopen(urllib.request.Request(f"{self.base_url}/h5", method="HEAD"), timeout=5) as resp:
+            self.assertEqual(resp.status, 200)
+
         with urllib.request.urlopen(f"{self.base_url}/config/workbuddy.json", timeout=5) as resp:
             self.assertEqual(resp.status, 200)
             wb = json.loads(resp.read().decode("utf-8"))

@@ -76,22 +76,35 @@
 
   async function copyClipboard(text) {
     if (!text) return false;
+    // 在微信内置 WebView / iOS Safari 中，同步 execCommand 往往比异步 clipboard API 更稳且不会挂起
+    const syncCopy = () => {
+      try {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.cssText = 'position:fixed;top:0;left:-9999px;opacity:0;';
+        document.body.appendChild(ta);
+        ta.focus();
+        ta.select();
+        ta.setSelectionRange(0, text.length);
+        const ok = !!document.execCommand('copy');
+        ta.remove();
+        return ok;
+      } catch (_) {
+        return false;
+      }
+    };
+
     if (navigator.clipboard && navigator.clipboard.writeText) {
       try {
-        await navigator.clipboard.writeText(text);
-        return true;
+        const result = await Promise.race([
+          navigator.clipboard.writeText(text).then(() => true).catch(() => false),
+          new Promise((resolve) => setTimeout(() => resolve(false), 350))
+        ]);
+        if (result) return true;
       } catch (_) {}
     }
-    const ta = document.createElement('textarea');
-    ta.value = text;
-    ta.setAttribute('readonly', '');
-    ta.style.cssText = 'position:fixed;top:0;opacity:0;';
-    document.body.appendChild(ta);
-    ta.select();
-    let ok = false;
-    try { ok = !!document.execCommand('copy'); } catch (_) { ok = false; }
-    ta.remove();
-    return ok;
+    return syncCopy();
   }
 
   function indexSkills() {
@@ -250,9 +263,32 @@
       const spot = skillById[activeStepId] || skillById['16'];
       const helper = skillById.help;
 
+      const wb = workbuddyConfig || {};
+      const qrSpotId = spot && spot._downloadUrl ? spot.id : 'help';
+      const inlineQrHtml = wb.miniProgramQrImage
+        ? `
+          <section class="h5-inline-qr-card" id="h5InlineQrCard">
+            <div class="h5-inline-qr-head">
+              <span class="h5-eyebrow" style="margin:0">微信直达 · WorkBuddy 小程序</span>
+              <span class="h5-inline-qr-tag">${isWeChat ? '长按识别进入' : '微信扫码进入'}</span>
+            </div>
+            <div class="h5-inline-qr-body">
+              <img src="${esc(wb.miniProgramQrImage)}" alt="WorkBuddy 微信小程序码" width="144" height="144">
+              <div class="h5-inline-qr-copy">
+                <strong>先挑工坊复制口令，再长按进 WorkBuddy</strong>
+                <p>点任意工坊的「去 WorkBuddy 安装使用」会自动复制安装口令；进小程序粘贴发送即可装好。</p>
+                <button type="button" class="h5-wb-cta" style="padding:8px 12px;font-size:12.5px" data-use-wb="${esc(qrSpotId)}">复制当前工坊口令并看大图 ↗</button>
+              </div>
+            </div>
+          </section>`
+        : '';
+
       main.innerHTML = `
         <section class="h5-hero-card">
-          <span class="h5-eyebrow">小野心 · 手机灵感客厅</span>
+          <div class="h5-hero-top">
+            <span class="h5-eyebrow" style="margin:0">小野心 · 手机灵感客厅</span>
+            <button type="button" class="h5-qr-pill" data-open-qr-only>WorkBuddy 小程序码 ↗</button>
+          </div>
           <h1>今天想做好哪件小事？</h1>
           <p class="h5-hero-sub">选一个此刻心境，点「去 WorkBuddy 安装使用」即自动复制口令，进小程序粘贴即装。</p>
           <div class="h5-mood-grid">
@@ -281,6 +317,8 @@
           </div>
           ${renderCard(spot)}
         </section>
+
+        ${inlineQrHtml}
 
         ${helper ? `
           <section class="h5-sticky">
@@ -358,21 +396,20 @@
     document.getElementById('h5BasketSheet').hidden = false;
   }
 
-  async function openWorkBuddySheet(ids) {
+  function openWorkBuddySheet(ids) {
     const batch = buildBatchCommand(ids);
     if (!batch.text) {
       showToast('请先选择至少 1 间可下载的灵感工坊');
       return;
     }
-    const copied = await copyClipboard(batch.text);
     closeAllSheets();
 
     const wb = workbuddyConfig || {
       appName: 'WorkBuddy',
-      miniProgramQrImage: '',
+      miniProgramQrImage: 'assets/workbuddy-qr.png',
       urlSchemeOrShortLink: '',
       openLaunchWeapp: { enabled: false },
-      guideSteps: ['安装口令已自动复制', '打开 WorkBuddy 微信小程序', '长按粘贴发送即可安装']
+      guideSteps: ['安装口令已自动复制到手机剪贴板', '长按上方 WorkBuddy 小程序码，1 秒进入小程序', '在 WorkBuddy 对话框长按粘贴并发送，AI 会自动帮你装好']
     };
 
     const isLocalhost = ['127.0.0.1', 'localhost'].includes(location.hostname);
@@ -412,9 +449,7 @@
         </div>`;
 
     document.getElementById('h5WbBody').innerHTML = `
-      <div class="wb-status-pill">
-        ${copied ? '✓ 已自动复制安装口令，进入小程序直接粘贴即可' : '请点击下方按钮复制安装口令'}
-      </div>
+      <div class="wb-status-pill" id="h5WbCopyStatus">正在为你复制安装口令…</div>
       <div class="wb-cmd-preview" id="h5WbCmdBox">${esc(batch.text)}</div>
       <button type="button" class="btn-warm-full is-sage" id="h5WbRecopyBtn">再次复制安装口令</button>
       ${launchHtml}
@@ -424,8 +459,18 @@
       </ol>
       ${isLocalhost ? '<p class="wb-local-warn">提示：当前为本机预览地址（127.0.0.1），上线发给手机用户前，请先运行 <code>python3 runtime/scripts/build_series.py --base-url https://你的公网域名</code> 替换公网包链接。</p>' : ''}`;
 
+    // 先同步秒开弹层与小程序码，绝不被微信 WebView 剪贴板权限挂起阻塞
     document.getElementById('h5WbMask').hidden = false;
     document.getElementById('h5WbSheet').hidden = false;
+
+    copyClipboard(batch.text).then((copied) => {
+      const st = document.getElementById('h5WbCopyStatus');
+      if (st) {
+        st.textContent = copied
+          ? '✓ 已自动复制安装口令，进入小程序直接粘贴即可'
+          : '请点下方绿色按钮复制口令，再长按小程序码进入';
+      }
+    });
   }
 
   async function init() {
@@ -518,6 +563,14 @@
         renderMain();
         setTimeout(() => document.getElementById(`h5-card-${id}`)?.scrollIntoView({ behavior: 'smooth', block: 'center' }), 60);
       }
+      return;
+    }
+
+    const openQrOnly = e.target.closest('[data-open-qr-only]');
+    if (openQrOnly) {
+      const candidates = basketIds.filter((id) => skillById[id]?._downloadUrl);
+      const fallbackId = skillById[activeStepId]?._downloadUrl ? activeStepId : 'help';
+      openWorkBuddySheet(candidates.length ? candidates : [fallbackId]);
       return;
     }
 

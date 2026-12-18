@@ -205,6 +205,87 @@ body.h5-body {
   box-shadow: var(--shadow-warm);
 }
 
+.h5-hero-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.h5-qr-pill {
+  font: inherit;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--xyx-on-sage-container);
+  background: var(--xyx-sage-soft);
+  border: 1px solid rgba(67, 102, 84, 0.22);
+  border-radius: 999px;
+  padding: 4px 10px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.h5-inline-qr-card {
+  background: #FFFFFF;
+  border: 1.5px dashed rgba(200, 109, 81, 0.42);
+  border-radius: 20px;
+  padding: 15px 15px;
+  box-shadow: var(--shadow-warm);
+}
+
+.h5-inline-qr-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.h5-inline-qr-tag {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--xyx-sage);
+}
+
+.h5-inline-qr-body {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.h5-inline-qr-body img {
+  width: 124px;
+  height: 124px;
+  flex: 0 0 auto;
+  padding: 4px;
+  background: #FFFFFF;
+  border-radius: 14px;
+  border: 1px solid rgba(219, 193, 186, 0.45);
+  object-fit: contain;
+}
+
+.h5-inline-qr-copy {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.h5-inline-qr-copy strong {
+  font-size: 13.5px;
+  line-height: 1.4;
+  color: var(--xyx-ink);
+}
+
+.h5-inline-qr-copy p {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--xyx-ink-2);
+}
+
 .h5-eyebrow {
   display: inline-block;
   font-size: 11px;

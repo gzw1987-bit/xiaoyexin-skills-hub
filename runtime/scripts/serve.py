@@ -56,11 +56,22 @@ class XiaoYeXinHandler(SimpleHTTPRequestHandler):
         if self.command != "HEAD":
             self.wfile.write(body)
 
+    def _rewrite_pretty_path(self, path: str) -> None:
+        if path in ("/compass", "/six-doors"):
+            self.path = "/compass.html"
+        elif path in ("/graph", "/skills/graph"):
+            self.path = "/graph.html"
+        elif path in ("/h5", "/mobile"):
+            self.path = "/h5.html"
+        elif path in ("/skills", "/"):
+            self.path = "/index.html"
+
     def do_HEAD(self) -> None:  # noqa: N802
         path = urlparse(self.path).path
         if path.startswith("/s/") and path.endswith("/download"):
             self._send_bytes(HTTPStatus.FORBIDDEN, "text/plain; charset=utf-8", b"HEAD not allowed on download endpoint")
             return
+        self._rewrite_pretty_path(path)
         super().do_HEAD()
 
     def do_GET(self) -> None:  # noqa: N802
@@ -115,15 +126,7 @@ class XiaoYeXinHandler(SimpleHTTPRequestHandler):
             self._send_bytes(HTTPStatus.NOT_FOUND, "application/json; charset=utf-8", b'{"error":"config_not_found"}')
             return
 
-        if path in ("/compass", "/six-doors"):
-            self.path = "/compass.html"
-        elif path in ("/graph", "/skills/graph"):
-            self.path = "/graph.html"
-        elif path in ("/h5", "/mobile"):
-            self.path = "/h5.html"
-        elif path in ("/skills", "/"):
-            self.path = "/index.html"
-
+        self._rewrite_pretty_path(path)
         super().do_GET()
 
     def log_message(self, format: str, *args) -> None:
