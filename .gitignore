@@ -7,4 +7,5 @@ __pycache__/
 logs/*.log
 runtime/logs/*.log
 dist/packages/*.zip
+dist/gh-pages/
 *.bak

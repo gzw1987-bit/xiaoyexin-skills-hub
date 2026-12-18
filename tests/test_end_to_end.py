@@ -230,6 +230,26 @@ class TestXiaoYeXinEndToEnd(unittest.TestCase):
         fallback_js = (ROOT / "web" / "assets" / "fallback-data.js").read_text(encoding="utf-8")
         self.assertIn('"workbuddy":', fallback_js)
 
+    def test_07_static_pages_site_bundle_for_custom_domain(self) -> None:
+        import build_pages
+
+        with tempfile.TemporaryDirectory() as tmp:
+            out_dir = Path(tmp) / "gh-pages"
+            m = build_pages.build_static_site("xyx.gezhengwen.com", out_dir, restore_local=False)
+            self.assertEqual((out_dir / "CNAME").read_text(encoding="utf-8").strip(), "xyx.gezhengwen.com")
+            self.assertTrue((out_dir / ".nojekyll").is_file())
+            self.assertTrue((out_dir / "h5.html").is_file())
+            self.assertTrue((out_dir / "h5" / "index.html").is_file())
+            self.assertTrue((out_dir / "assets" / "workbuddy-qr.png").is_file())
+            self.assertTrue((out_dir / "config" / "workbuddy.json").is_file())
+            api_m = json.loads((out_dir / "api" / "series" / "xiaoyexin-42" / "manifest").read_text(encoding="utf-8"))
+            self.assertEqual(api_m["counts"]["packages"], 38)
+            self.assertTrue(api_m["packages"][0]["downloadUrl"].startswith("https://xyx.gezhengwen.com/packages/"))
+            zips = list((out_dir / "packages").glob("*.zip"))
+            self.assertEqual(len(zips), 38)
+            # Restore port 0 build for isolation if anything runs after
+            self.assertEqual(m["counts"]["packages"], 38)
+
 
 if __name__ == "__main__":
     unittest.main()

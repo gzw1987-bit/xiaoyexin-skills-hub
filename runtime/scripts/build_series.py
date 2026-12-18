@@ -142,8 +142,10 @@ not_for:
         zf.writestr(f"{pkg_name}/references/工作指南.md", guide_md)
 
 
-def build_all(base_url: str) -> dict:
+def build_all(base_url: str, download_layout: str = "server") -> dict:
     base_url = base_url.rstrip("/")
+    if download_layout not in ("server", "static"):
+        raise ValueError(f"Unsupported download_layout: {download_layout}")
     catalog = json.loads((CONFIG_DIR / "catalog.json").read_text(encoding="utf-8"))
     graph = json.loads((CONFIG_DIR / "graph.json").read_text(encoding="utf-8"))
     compass = json.loads((CONFIG_DIR / "compass.json").read_text(encoding="utf-8"))
@@ -191,12 +193,17 @@ def build_all(base_url: str) -> dict:
 
         sha256_hex = hashlib.sha256(out_zip.read_bytes()).hexdigest()
         skill_ids = [str(e.get("id") or e.get("role") or "help") for e in entries]
+        download_url = (
+            f"{base_url}/packages/{pid}.zip"
+            if download_layout == "static"
+            else f"{base_url}/s/{pid}/download"
+        )
         pkg_row = {
             "packageId": pid,
             "package": pkg_name,
             "version": ver,
             "releasedAt": released,
-            "downloadUrl": f"{base_url}/s/{pid}/download",
+            "downloadUrl": download_url,
             "skillIds": skill_ids,
             "sha256": sha256_hex,
             "sizeBytes": out_zip.stat().st_size,
@@ -284,8 +291,14 @@ def build_all(base_url: str) -> dict:
 def main() -> int:
     parser = argparse.ArgumentParser(description="构建小野心全套技能 zip 包与权威探针 manifest")
     parser.add_argument("--base-url", default="http://127.0.0.1:8790", help="探针与下载链接的根域名")
+    parser.add_argument(
+        "--download-layout",
+        choices=("server", "static"),
+        default="server",
+        help="server=/s/<pkgId>/download（配合 serve.py）；static=/packages/<pkgId>.zip（适配 GitHub Pages 等纯静态托管）",
+    )
     args = parser.parse_args()
-    m = build_all(args.base_url)
+    m = build_all(args.base_url, download_layout=args.download_layout)
     eng = sum(1 for p in m["packages"] if p["buildKind"] == "engineered")
     bp = sum(1 for p in m["packages"] if p["buildKind"] == "blueprint")
     print(
