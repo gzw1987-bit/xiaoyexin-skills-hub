@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="小野心 · 面向 25–40 岁女性创作者与主理人的 42 间 AI 灵感工坊与技能全集。">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <title>小野心 · 42 间灵感工坊全集</title>
+  <link rel="stylesheet" href="assets/tokens.css">
+  <link rel="stylesheet" href="assets/portal.css">
+</head>
+<body>
+  <nav class="site-nav" aria-label="主导航">
+    <div class="site-nav-inner">
+      <a class="brand-mark" href="index.html">
+        <img src="favicon.svg" alt="" width="28" height="28">
+        <span class="brand-mark-title">小野心</span>
+        <span class="brand-mark-sub">女性创作者 AI 技能全集</span>
+      </a>
+      <div class="nav-links">
+        <a class="nav-link" href="index.html" aria-current="page">灵感工坊目录</a>
+        <a class="nav-link" href="compass.html">六维跃迁罗盘</a>
+        <a class="nav-link" href="graph.html">技能赋能星图</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="shell" id="top">
+    <header class="hero">
+      <div class="kicker" id="heroKicker">小野心 · 女性创作者 AI 技能全集</div>
+      <h1 id="heroTitle">四十二间灵感工坊，<span class="accent-line">一间照亮一个现场。</span></h1>
+      <p class="lede" id="heroLede"></p>
+      <div class="stats-row">
+        <span class="stat-pill">七大篇章 · <b>42</b> 间工坊</span>
+        <span class="stat-pill">主理人诊断室 · <b>2</b> 间</span>
+        <span class="stat-pill">同类只留一个主入口</span>
+        <span class="stat-pill" id="openStat">已内置 <b>1</b> · 可下载 <b>40</b></span>
+        <div class="hero-jumps">
+          <a class="jump-btn" href="compass.html">看六维跃迁罗盘 →</a>
+          <a class="jump-btn" href="graph.html">看技能赋能星图 →</a>
+        </div>
+      </div>
+
+      <section class="helper-card" id="helperCard" aria-labelledby="helperTitle"></section>
+    </header>
+
+    <div class="toolbar">
+      <nav class="cat-pills" id="catNav" aria-label="按篇章跳转"></nav>
+      <form class="search-box" id="searchForm" role="search">
+        <label for="searchInput">找工坊</label>
+        <input id="searchInput" type="search" placeholder="输入名称、用途或场景关键词" autocomplete="off">
+      </form>
+    </div>
+    <div class="result-note" id="resultNote" role="status" aria-live="polite" hidden></div>
+
+    <main id="catalogRoot"></main>
+
+    <section class="probe-bar" aria-live="polite">
+      <div>
+        <span class="probe-dot" id="probeDot"></span>
+        <span id="probeStatus">正在同步权威探针版本数据…</span>
+      </div>
+      <button type="button" class="probe-btn" id="refreshProbeBtn">立即检查更新</button>
+    </section>
+
+    <footer class="page-foot" id="pageFoot"></footer>
+  </div>
+
+  <script src="assets/fallback-data.js"></script>
+  <script src="assets/portal.js"></script>
+</body>
+</html>

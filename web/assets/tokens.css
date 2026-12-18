@@ -1,0 +1,171 @@
+/* 小野心 · XiaoYeXin 设计令牌（真丝瓷白 × 桑葚天鹅绒 × 尤加利鼠尾草 × 暖香槟） */
+:root {
+  --xyx-canvas: #FAF7F5;
+  --xyx-surface: #F2ECEB;
+  --xyx-card: #FFFFFF;
+  --xyx-ink: #231A1D;
+  --xyx-ink-2: #54474C;
+  --xyx-ink-3: #827479;
+  --xyx-line: #E6DCDE;
+  --xyx-line-strong: #D3C3C8;
+
+  /* 品牌主色：桑葚天鹅绒 */
+  --xyx-accent: #8E354A;
+  --xyx-accent-hover: #75293B;
+  --xyx-accent-soft: #F7EAEF;
+  --xyx-accent-line: #E3C4CE;
+
+  /* 语义色：尤加利绿（核心基座 / 已内置 / 规范锁） */
+  --xyx-sage: #3D6B59;
+  --xyx-sage-hover: #2F5647;
+  --xyx-sage-soft: #ECF4F0;
+  --xyx-sage-line: #C6DFD4;
+
+  /* 语义色：暖香槟（诊断室 / 外站合作 / 警示提示） */
+  --xyx-gold: #9A6C35;
+  --xyx-gold-hover: #7E5628;
+  --xyx-gold-soft: #FAF2E6;
+  --xyx-gold-line: #E7D2B3;
+
+  /* 字体层级：编辑衬线标题 + 克制无衬线正文 */
+  --font-display: "Noto Serif CJK SC", "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", Georgia, serif;
+  --font-body: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Noto Sans SC", "Microsoft YaHei", -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", "SF Mono", Menlo, Consolas, monospace;
+
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --shadow-soft: 0 8px 30px rgba(45, 24, 31, 0.05);
+  --shadow-hover: 0 12px 32px rgba(96, 36, 52, 0.09);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--xyx-canvas);
+  color: var(--xyx-ink);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  background: var(--xyx-canvas);
+  color: var(--xyx-ink);
+  min-height: 100vh;
+}
+
+a {
+  color: var(--xyx-accent);
+  text-decoration: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--xyx-accent);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+/* 顶栏统一导航 */
+.site-nav {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: rgba(250, 247, 245, 0.88);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--xyx-line);
+}
+
+.site-nav-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 12px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.brand-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--xyx-ink);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.brand-mark img {
+  width: 28px;
+  height: 28px;
+  display: block;
+}
+
+.brand-mark-title {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.brand-mark-sub {
+  font-size: 12px;
+  color: var(--xyx-ink-3);
+  font-weight: 400;
+  padding-left: 8px;
+  border-left: 1px solid var(--xyx-line-strong);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.nav-link {
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--xyx-ink-2);
+  padding: 7px 14px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  transition: background-color 0.16s, color 0.16s, border-color 0.16s;
+}
+
+.nav-link:hover {
+  color: var(--xyx-accent);
+  background: var(--xyx-accent-soft);
+}
+
+.nav-link[aria-current="page"] {
+  color: var(--xyx-accent);
+  background: var(--xyx-accent-soft);
+  border-color: var(--xyx-accent-line);
+  font-weight: 600;
+}
+
+@media (max-width: 720px) {
+  .site-nav-inner {
+    padding: 10px 16px;
+  }
+  .brand-mark-sub {
+    display: none;
+  }
+  .nav-link {
+    padding: 6px 10px;
+    font-size: 12.5px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+}

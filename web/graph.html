@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="小野心 · 技能赋能星图：42 间灵感工坊 × 7 大篇章 × 57 条有向赋能边交互可视化。">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <title>小野心 · 技能赋能星图</title>
+  <link rel="stylesheet" href="assets/tokens.css">
+  <link rel="stylesheet" href="assets/graph.css">
+</head>
+<body>
+  <div class="graph-app" id="graphApp">
+    <header class="graph-topbar">
+      <div class="topbar-left">
+        <a class="back-pill" href="index.html">← 返回灵感工坊</a>
+        <a class="back-pill" href="compass.html">六维跃迁罗盘</a>
+        <div class="title-block">
+          <span class="dot-tag">小野心 · 四十二坊</span>
+          <h1>技能赋能星图</h1>
+        </div>
+      </div>
+
+      <div class="topbar-controls">
+        <div class="seg-toggle" role="tablist" aria-label="视图切换">
+          <button type="button" class="seg-btn is-active" data-view="ring" role="tab" aria-selected="true">技能星环</button>
+          <button type="button" class="seg-btn" data-view="groups" role="tab" aria-selected="false">七大群组</button>
+        </div>
+
+        <label class="graph-search">
+          <span class="sr-only">搜索工坊</span>
+          <input id="graphSearch" type="search" placeholder="搜索工坊或编号…" autocomplete="off">
+          <kbd>/</kbd>
+        </label>
+      </div>
+    </header>
+
+    <main class="graph-stage" id="ringStage">
+      <svg id="galaxySvg" viewBox="-590 -555 1180 1200" role="img" aria-label="小野心 42 间工坊技能赋能星图"></svg>
+
+      <!-- 节点详情抽屉 -->
+      <aside class="node-drawer" id="nodeDrawer" hidden aria-label="工坊详情与上下游赋能">
+        <button type="button" class="drawer-close" id="drawerClose" aria-label="关闭抽屉">×</button>
+        <div id="drawerBody"></div>
+      </aside>
+
+      <!-- 底部浮动控制与图例条 -->
+      <div class="bottom-dock">
+        <section class="legend-panel" id="legendPanel">
+          <div class="legend-head">
+            <span>赋能流向图例 · 点击可筛选</span>
+            <button type="button" class="mini-toggle" id="legendCollapseBtn">收起</button>
+          </div>
+          <div class="legend-body" id="legendBody">
+            <div class="legend-row" id="typeFilters"></div>
+            <div class="legend-row" id="groupPills"></div>
+            <p class="legend-hint">实线＝文档明示 · 虚线＝流程推断 · A → B 表示 A 赋能 B · 点击任意节点锁定上下游并查看安装命令</p>
+          </div>
+        </section>
+
+        <div class="canvas-tools">
+          <button type="button" class="tool-btn" id="zoomOutBtn" title="缩小">−</button>
+          <span class="zoom-readout" id="zoomReadout">100%</span>
+          <button type="button" class="tool-btn" id="zoomInBtn" title="放大">＋</button>
+          <button type="button" class="tool-btn" id="resetViewBtn" title="复位居中">复位</button>
+          <button type="button" class="tool-btn is-on" id="flowToggleBtn" title="切换流光粒子">✦ 流光</button>
+          <button type="button" class="tool-btn" id="themeToggleBtn" title="切换暗夜/暖昼主题">☀ 暖昼</button>
+          <button type="button" class="tool-btn" id="fullscreenBtn" title="全屏">⛶</button>
+        </div>
+      </div>
+    </main>
+
+    <!-- 七大群组视图 -->
+    <main class="groups-stage" id="groupsStage" hidden></main>
+  </div>
+
+  <script src="assets/fallback-data.js"></script>
+  <script src="assets/graph.js"></script>
+</body>
+</html>

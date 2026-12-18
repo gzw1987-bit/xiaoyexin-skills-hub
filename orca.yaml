@@ -1,0 +1,11 @@
+name: xiaoyexin-skills-hub
+version: 1
+setup:
+  - python3 runtime/scripts/build_series.py
+tabs:
+  - name: portal-server
+    command: python3 runtime/scripts/serve.py --port 8790
+  - name: tests
+    command: python3 -m unittest discover -s tests -v
+shared:
+  - .env
