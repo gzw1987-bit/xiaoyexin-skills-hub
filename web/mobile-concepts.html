@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#FFF9EF">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <title>小野心 · 手机端 4 套 UI 方案对比（Google Stitch）</title>
+  <link rel="stylesheet" href="assets/tokens.css">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #FAF3E8;
+      color: var(--xyx-ink, #2C211B);
+      font-family: var(--font-body, -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif);
+      -webkit-tap-highlight-color: transparent;
+      padding-bottom: calc(36px + env(safe-area-inset-bottom, 0px));
+    }
+    .mc-header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(255, 249, 239, 0.94);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(219, 193, 186, 0.45);
+      padding: calc(12px + env(safe-area-inset-top, 0px)) 16px 12px;
+    }
+    .mc-header-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .mc-top-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .mc-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .mc-brand strong {
+      display: block;
+      font-family: var(--font-display, serif);
+      font-size: 17px;
+      line-height: 1.25;
+    }
+    .mc-brand small {
+      display: block;
+      font-size: 11.5px;
+      color: var(--xyx-ink-3, #7D6B63);
+    }
+    .mc-back-link {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--xyx-primary, #94452C);
+      background: #FFE4D9;
+      padding: 6px 12px;
+      border-radius: 999px;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .mc-tabs {
+      display: flex;
+      gap: 7px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      padding-bottom: 2px;
+    }
+    .mc-tabs::-webkit-scrollbar { display: none; }
+    .mc-tab {
+      flex: 0 0 auto;
+      font: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(219, 193, 186, 0.55);
+      background: #FFFFFF;
+      color: var(--xyx-ink-2, #55433E);
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .mc-tab.is-active {
+      background: var(--xyx-primary, #94452C);
+      border-color: var(--xyx-primary, #94452C);
+      color: #FFFFFF;
+      box-shadow: 0 4px 12px rgba(148, 69, 44, 0.22);
+    }
+    .mc-stage {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 18px 16px 24px;
+    }
+    .mc-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 20px;
+      align-items: start;
+    }
+    .mc-grid.is-single {
+      grid-template-columns: minmax(0, 440px);
+      justify-content: center;
+    }
+    .mc-card {
+      background: #FFFDF9;
+      border: 1px solid rgba(219, 193, 186, 0.48);
+      border-radius: 24px;
+      padding: 16px;
+      box-shadow: 0 12px 32px rgba(59, 42, 34, 0.08);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .mc-card.is-hidden { display: none; }
+    .mc-badge-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .mc-pill {
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: #FFE4D9;
+      color: #793019;
+    }
+    .mc-pill.is-rec {
+      background: #C2E9D2;
+      color: #2C4D3D;
+    }
+    .mc-card h2 {
+      font-family: var(--font-display, serif);
+      font-size: 19px;
+      margin: 0;
+      line-height: 1.3;
+    }
+    .mc-card-sub {
+      margin: 0;
+      font-size: 12.8px;
+      line-height: 1.6;
+      color: var(--xyx-ink-2, #55433E);
+    }
+    .mc-phone-frame {
+      background: #2C211B;
+      border-radius: 30px;
+      padding: 9px;
+      box-shadow: 0 14px 30px rgba(44, 33, 27, 0.16);
+    }
+    .mc-phone-screen {
+      border-radius: 22px;
+      overflow: hidden;
+      background: #FFF9EF;
+    }
+    .mc-phone-screen img {
+      display: block;
+      width: 100%;
+      height: auto;
+      cursor: zoom-in;
+    }
+    .mc-points {
+      margin: 0;
+      padding-left: 18px;
+      font-size: 12.5px;
+      line-height: 1.75;
+      color: var(--xyx-ink-2, #55433E);
+    }
+    .mc-points b { color: var(--xyx-ink, #2C211B); }
+    .mc-fit {
+      background: #F6EFE6;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 12px;
+      line-height: 1.6;
+      color: #55433E;
+    }
+    .mc-fit strong { color: #94452C; }
+    .mc-lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      background: rgba(28, 20, 16, 0.88);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+    }
+    .mc-lightbox[hidden] { display: none; }
+    .mc-lightbox img {
+      max-width: 100%;
+      max-height: 92vh;
+      border-radius: 18px;
+      box-shadow: 0 16px 48px rgba(0, 0, 0, 0.4);
+    }
+    @media (max-width: 1080px) {
+      .mc-grid:not(.is-single) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 640px) {
+      .mc-grid:not(.is-single) { grid-template-columns: minmax(0, 1fr); }
+    }
+  </style>
+</head>
+<body>
+  <header class="mc-header">
+    <div class="mc-header-inner">
+      <div class="mc-top-row">
+        <div class="mc-brand">
+          <img src="favicon.svg" alt="" width="32" height="32">
+          <div>
+            <strong>手机端 4 套 UI 方案对比</strong>
+            <small>Google Stitch 原生移动端设计 · 简单 · 易懂 · 美观</small>
+          </div>
+        </div>
+        <a class="mc-back-link" href="h5.html">返回当前 H5 →</a>
+      </div>
+      <nav class="mc-tabs" id="mcTabs" role="tablist">
+        <button type="button" class="mc-tab is-active" data-view="all">四套全览</button>
+        <button type="button" class="mc-tab" data-view="m1">M1 轻问诊直达</button>
+        <button type="button" class="mc-tab" data-view="m2">M2 精选双列画廊</button>
+        <button type="button" class="mc-tab" data-view="m3">M3 滑动明信片卡</button>
+        <button type="button" class="mc-tab" data-view="m4">M4 极简暖色清单</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="mc-stage">
+    <div class="mc-grid" id="mcGrid">
+      <article class="mc-card" data-card="m1">
+        <div class="mc-badge-row">
+          <span class="mc-pill is-rec">新手最友好</span>
+          <span style="font-size:11.5px;color:#7D6B63">方案 M1</span>
+        </div>
+        <h2>轻问诊 · 一步直达</h2>
+        <p class="mc-card-sub">一屏只做一件事：4 张大白话心境大卡，点一下只推最对口的那 1 间工坊。</p>
+        <div class="mc-phone-frame">
+          <div class="mc-phone-screen">
+            <img src="assets/mobile-concepts/mobile-m1-warm-concierge.png" alt="方案 M1 轻问诊一步直达" data-zoom>
+          </div>
+        </div>
+        <ul class="mc-points">
+          <li><b>零学习门槛：</b>完全不提专业术语，打开只需回答「今天想先搞定哪件小事？」</li>
+          <li><b>大触控热区：</b>4 张柔和柔彩大卡 + 1 个超大陶土色按钮，单手闭眼都能点准。</li>
+          <li><b>直达入口：</b>右上角常驻「小程序码」，底部轻点即可展开「全部 42 间工坊」。</li>
+        </ul>
+        <div class="mc-fit"><strong>最适合：</strong>发给刚接触 AI 的女性朋友，3 秒上手不迷路。</div>
+      </article>
+
+      <article class="mc-card" data-card="m2">
+        <div class="mc-badge-row">
+          <span class="mc-pill is-rec">一眼最逛得停不下来</span>
+          <span style="font-size:11.5px;color:#7D6B63">方案 M2</span>
+        </div>
+        <h2>精选双列画廊</h2>
+        <p class="mc-card-sub">小红书 / 生活方式杂志感：4 个大白话分类 + 清爽 2 列柔彩卡片。</p>
+        <div class="mc-phone-frame">
+          <div class="mc-phone-screen">
+            <img src="assets/mobile-concepts/mobile-m2-editorial-grid.png" alt="方案 M2 精选双列画廊" data-zoom>
+          </div>
+        </div>
+        <ul class="mc-points">
+          <li><b>肌肉记忆零成本：</b>双列卡片 + 顶部搜索 + 4 个大白话胶囊，25–40 岁女性最熟悉的逛法。</li>
+          <li><b>一屏看 6 间：</b>每张卡只留柔彩图标、名字和 10 字大白话效果，不堆文字。</li>
+          <li><b>点卡即用：</b>点「去用 ↗」或卡片弹半屏大白话详情 + WorkBuddy 小程序码。</li>
+        </ul>
+        <div class="mc-fit"><strong>最适合：</strong>喜欢一眼看多个工具、像逛精品好物一样自由挑选。</div>
+      </article>
+
+      <article class="mc-card" data-card="m3">
+        <div class="mc-badge-row">
+          <span class="mc-pill">最有仪式感</span>
+          <span style="font-size:11.5px;color:#7D6B63">方案 M3</span>
+        </div>
+        <h2>滑动明信片手卡</h2>
+        <p class="mc-card-sub">顶部直白 3 步流程条 + 中央可左右滑焦点大卡 + 底部 3 Tab 拇指栏。</p>
+        <div class="mc-phone-frame">
+          <div class="mc-phone-screen">
+            <img src="assets/mobile-concepts/mobile-m3-postcard-deck.png" alt="方案 M3 滑动明信片手卡" data-zoom>
+          </div>
+        </div>
+        <ul class="mc-points">
+          <li><b>2 秒懂原理：</b>顶部「① 滑选工具卡 → ② 复制口令 → ③ 去 WorkBuddy 粘贴」明明白白。</li>
+          <li><b>无长列表压迫：</b>像翻精致实体手卡一样左右滑看推荐，底部切「全部 42 间」。</li>
+          <li><b>原生 App 手感：</b>底部 3 个大拇指 Tab（今日推荐 / 全部 42 间 / 灵感篮）。</li>
+        </ul>
+        <div class="mc-fit"><strong>最适合：</strong>看重高级精品 App 质感与清晰步骤指引。</div>
+      </article>
+
+      <article class="mc-card" data-card="m4">
+        <div class="mc-badge-row">
+          <span class="mc-pill">效率最高 · 小屏最稳</span>
+          <span style="font-size:11.5px;color:#7D6B63">方案 M4</span>
+        </div>
+        <h2>极简暖色轻清单</h2>
+        <p class="mc-card-sub">Apple Notes / 微信原生极简效率感：分组清爽列表 + 一键「使用 ↗」与批量勾选。</p>
+        <div class="mc-phone-frame">
+          <div class="mc-phone-screen">
+            <img src="assets/mobile-concepts/mobile-m4-airy-checklist.png" alt="方案 M4 极简暖色轻清单" data-zoom>
+          </div>
+        </div>
+        <ul class="mc-points">
+          <li><b>零视觉噪音：</b>没有多余装饰，360px 小屏也能一眼扫完 5 间核心工坊。</li>
+          <li><b>单选批量都顺手：</b>点「使用 ↗」立刻单装，点右侧圆圈批量勾选一次打包带走。</li>
+          <li><b>内置小程序码 Tab：</b>顶部三段开关直接把「小程序码」做成独立一页，绝对找得到。</li>
+        </ul>
+        <div class="mc-fit"><strong>最适合：</strong>老手高频复访、追求极简干净与最高挑选效率。</div>
+      </article>
+    </div>
+  </main>
+
+  <div class="mc-lightbox" id="mcLightbox" hidden>
+    <img id="mcLightboxImg" src="" alt="">
+  </div>
+
+  <script>
+    (function () {
+      const grid = document.getElementById('mcGrid');
+      const tabs = document.getElementById('mcTabs');
+      const cards = [...document.querySelectorAll('.mc-card')];
+      const lb = document.getElementById('mcLightbox');
+      const lbImg = document.getElementById('mcLightboxImg');
+
+      tabs.addEventListener('click', (e) => {
+        const btn = e.target.closest('.mc-tab');
+        if (!btn) return;
+        const view = btn.dataset.view;
+        [...tabs.querySelectorAll('.mc-tab')].forEach((b) => b.classList.toggle('is-active', b === btn));
+        if (view === 'all') {
+          grid.classList.remove('is-single');
+          cards.forEach((c) => c.classList.remove('is-hidden'));
+        } else {
+          grid.classList.add('is-single');
+          cards.forEach((c) => c.classList.toggle('is-hidden', c.dataset.card !== view));
+        }
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+      document.addEventListener('click', (e) => {
+        const img = e.target.closest('img[data-zoom]');
+        if (img) {
+          lbImg.src = img.src;
+          lbImg.alt = img.alt;
+          lb.hidden = false;
+          return;
+        }
+        if (e.target === lb || e.target === lbImg) {
+          lb.hidden = true;
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

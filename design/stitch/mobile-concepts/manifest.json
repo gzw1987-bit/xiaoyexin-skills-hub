@@ -1,0 +1,30 @@
+[
+  {
+    "slug": "mobile-m1-warm-concierge",
+    "title": "方案 M1 · 轻问诊 · 一步直达",
+    "subtitle": "一屏只做一件事 · 4 张大白话心境大卡 + 单一精选推荐",
+    "fileId": "42cec1fd4bf3466db1eb789361075e60",
+    "pngBytes": 286305
+  },
+  {
+    "slug": "mobile-m2-editorial-grid",
+    "title": "方案 M2 · 精选双列画廊",
+    "subtitle": "小红书 / 温暖杂志感 · 4 枚大白话分类 + 2 列清爽视觉卡片",
+    "fileId": "ec2a365fb6ee4523b4f29e3e01c9b198",
+    "pngBytes": 219811
+  },
+  {
+    "slug": "mobile-m3-postcard-deck",
+    "title": "方案 M3 · 滑动明信片手卡",
+    "subtitle": "顶部 3 步直白流程条 + 中央可左右滑焦点大卡 + 底部 3 Tab 拇指栏",
+    "fileId": "08bd0863d71c4a5b8c25f23d2c8d0dff",
+    "pngBytes": 194988
+  },
+  {
+    "slug": "mobile-m4-airy-checklist",
+    "title": "方案 M4 · 极简暖色轻清单",
+    "subtitle": "零视觉噪音 · 微信原生极简效率感 · 小屏 1 秒扫完全部工具",
+    "fileId": "ca6ad8d2452448aeade4f680dc501753",
+    "pngBytes": 221314
+  }
+]
