@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>小野心 · 手账工具桌 | 42工坊 AI 创作手账</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&amp;family=Noto+Serif+SC:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-primary-fixed-variant": "#793019",
+            "on-tertiary-fixed-variant": "#504535",
+            "surface-container-lowest": "#ffffff",
+            "on-secondary-fixed-variant": "#2c4d3d",
+            "on-surface-variant": "#55433e",
+            "tertiary-fixed": "#f2e0ca",
+            "primary-container": "#b35c41",
+            "surface-container-highest": "#e7e2d9",
+            "background": "#fff9ef",
+            "primary-fixed-dim": "#ffb59f",
+            "surface-bright": "#fff9ef",
+            "on-secondary": "#ffffff",
+            "on-error": "#ffffff",
+            "on-secondary-fixed": "#002113",
+            "on-surface": "#1d1b16",
+            "surface": "#fff9ef",
+            "surface-variant": "#e7e2d9",
+            "tertiary": "#675a49",
+            "secondary-container": "#c2e9d2",
+            "outline": "#88726c",
+            "tertiary-fixed-dim": "#d5c4af",
+            "surface-dim": "#dfd9d1",
+            "on-background": "#1d1b16",
+            "secondary-fixed-dim": "#aacfb9",
+            "on-tertiary-container": "#fffbff",
+            "surface-tint": "#97472e",
+            "on-error-container": "#93000a",
+            "inverse-primary": "#ffb59f",
+            "on-secondary-container": "#476a58",
+            "primary": "#94452c",
+            "surface-container-low": "#f9f3ea",
+            "on-tertiary": "#ffffff",
+            "tertiary-container": "#807260",
+            "outline-variant": "#dbc1ba",
+            "error-container": "#ffdad6",
+            "error": "#ba1a1a",
+            "surface-container": "#f3ede4",
+            "on-tertiary-fixed": "#231a0d",
+            "on-primary": "#ffffff",
+            "on-primary-fixed": "#3a0a00",
+            "primary-fixed": "#ffdbd0",
+            "secondary-fixed": "#c5ebd4",
+            "surface-container-high": "#ede7df",
+            "secondary": "#436654",
+            "inverse-surface": "#32302a",
+            "on-primary-container": "#fffbff",
+            "inverse-on-surface": "#f6f0e7"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-sm": "0.5rem",
+            "space-lg": "1.5rem",
+            "margin": "1.5rem",
+            "gutter": "1.25rem",
+            "space-xl": "2.5rem",
+            "space-md": "1rem",
+            "space-xs": "0.25rem"
+          },
+          "fontFamily": {
+            "title-lg": ["Noto Sans SC"],
+            "title-md": ["Noto Sans SC"],
+            "body-md": ["Noto Sans SC"],
+            "label-lg": ["Noto Sans SC"],
+            "display-lg": ["Noto Serif SC"],
+            "body-sm": ["Noto Sans SC"],
+            "display-lg-mobile": ["Noto Serif SC"],
+            "label-sm": ["Noto Sans SC"],
+            "headline-sm": ["Noto Serif SC"],
+            "body-lg": ["Noto Sans SC"],
+            "headline-lg-mobile": ["Noto Serif SC"],
+            "headline-lg": ["Noto Serif SC"],
+            "label-md": ["Noto Sans SC"],
+            "headline-md": ["Noto Serif SC"]
+          },
+          "fontSize": {
+            "title-lg": ["18px", { "lineHeight": "26px", "fontWeight": "600" }],
+            "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "500" }],
+            "body-md": ["14px", { "lineHeight": "22px", "fontWeight": "400" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500" }],
+            "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+            "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }],
+            "display-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "500" }],
+            "body-lg": ["16px", { "lineHeight": "26px", "fontWeight": "400" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "600" }],
+            "headline-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+            "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    /* Subtle sunlit linen desk texture */
+    .desk-surface {
+      background-color: #fff9ef;
+      background-image: radial-gradient(rgba(136, 114, 108, 0.08) 1px, transparent 0),
+                        radial-gradient(rgba(148, 69, 44, 0.04) 1px, transparent 0);
+      background-size: 32px 32px;
+      background-position: 0 0, 16px 16px;
+    }
+
+    /* Bullet journal dotted grid */
+    .bujo-dots {
+      background-color: #ffffff;
+      background-image: radial-gradient(rgba(136, 114, 108, 0.24) 1.25px, transparent 1.25px);
+      background-size: 20px 20px;
+    }
+
+    /* Warm diffuse studio shadows */
+    .shadow-desk-card {
+      box-shadow: 0 12px 32px -6px rgba(59, 42, 34, 0.08), 0 4px 12px -2px rgba(59, 42, 34, 0.04);
+    }
+
+    .shadow-binder {
+      box-shadow: 0 24px 48px -12px rgba(59, 42, 34, 0.14), 0 8px 20px -4px rgba(59, 42, 34, 0.06);
+    }
+
+    .shadow-sticky {
+      box-shadow: 2px 8px 18px -4px rgba(59, 42, 34, 0.12);
+    }
+
+    /* Central notebook spine crease */
+    .spine-crease-left {
+      background: linear-gradient(90deg, rgba(255,255,255,0) 88%, rgba(59, 42, 34, 0.06) 97%, rgba(59, 42, 34, 0.12) 100%);
+    }
+    .spine-crease-right {
+      background: linear-gradient(270deg, rgba(255,255,255,0) 88%, rgba(59, 42, 34, 0.05) 97%, rgba(59, 42, 34, 0.10) 100%);
+    }
+
+    /* Perforated tear-off edge */
+    .perforated-edge {
+      border-top: 1.5px dashed rgba(136, 114, 108, 0.35);
+    }
+
+    /* Washi tape translucent strip */
+    .washi-tape {
+      background: rgba(194, 233, 210, 0.72);
+      backdrop-filter: blur(2px);
+      box-shadow: 0 1px 3px rgba(59, 42, 34, 0.08);
+    }
+
+    /* Brass binder ring metallic sheen */
+    .brass-ring {
+      background: linear-gradient(180deg, #f2e0ca 0%, #b35c41 45%, #807260 100%);
+      box-shadow: 0 3px 6px rgba(59, 42, 34, 0.25), inset 0 1px 1px rgba(255, 255, 255, 0.6);
+    }
+  </style>
+</head>
+<body class="desk-surface text-on-surface font-body-md min-h-screen flex flex-col selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- 1. TOP AREA (Minimal warm desk bar) -->
+<header class="w-full max-w-7xl mx-auto px-6 md:px-12 pt-6 pb-4 flex flex-col md:flex-row items-center justify-between gap-4">
+<!-- Left: Sunburst emblem + 小野心 · 手账工具桌 -->
+<a class="flex items-center gap-3 group focus:outline-none" href="#">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center text-primary shadow-sm group-hover:rotate-12 transition-transform duration-300">
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">wb_sunny</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md text-on-surface tracking-tight">小野心 · 手账工具桌</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">42工坊独立女性 AI 创作台</span>
+</div>
+</a>
+<!-- Center: Cozy rounded search pill -->
+<div class="w-full md:w-96 relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline text-[20px] pointer-events-none">search</span>
+<input class="w-full pl-11 pr-4 py-2.5 rounded-full bg-surface-container-lowest/90 border border-outline-variant/60 text-body-md font-body-md text-on-surface placeholder:text-outline focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary-fixed transition-all shadow-sm" id="desk-search" placeholder="搜索工坊或灵感关键词..." type="text"/>
+</div>
+<!-- Right: Soft floating 我的文具篮 (3) badge -->
+<button class="flex items-center gap-2.5 px-4 py-2.5 rounded-full bg-surface-container-lowest border border-outline-variant/60 shadow-desk-card hover:bg-tertiary-fixed/50 active:scale-95 transition-all duration-200" id="basket-btn" type="button">
+<span class="material-symbols-outlined text-primary text-[20px]">shopping_basket</span>
+<span class="font-label-lg text-label-lg text-on-surface">我的文具篮 (<span id="basket-count">3</span>)</span>
+</button>
+</header>
+<!-- MAIN WORKSPACE: LINEN FOLDER BINDER & OPEN NOTEBOOK -->
+<main class="flex-1 w-full max-w-7xl mx-auto px-4 md:px-12 pt-4 pb-12 flex flex-col justify-center">
+<div class="relative w-full">
+<!-- 2. CENTERPIECE INTERACTION: 7 Overlapping Rounded Linen Folder Tabs -->
+<nav aria-label="手账章节标签" class="flex items-end gap-1 md:gap-1.5 px-3 md:px-6 overflow-x-auto no-scrollbar pt-2 relative z-20">
+<button class="folder-tab shrink-0 px-4 py-2.5 rounded-t-xl bg-surface-container-high text-on-surface-variant font-label-lg text-label-lg border border-b-0 border-outline-variant/50 hover:bg-surface-container transition-all duration-200" data-tab="01">
+          01 定位采风
+        </button>
+<button class="folder-tab shrink-0 px-4 py-2.5 rounded-t-xl bg-surface-container-high text-on-surface-variant font-label-lg text-label-lg border border-b-0 border-outline-variant/50 hover:bg-surface-container transition-all duration-200" data-tab="02">
+          02 清醒写作
+        </button>
+<button class="folder-tab active-tab shrink-0 px-5 py-3 rounded-t-xl bg-primary-fixed text-on-primary-fixed font-label-lg text-label-lg font-semibold border border-b-0 border-primary/20 shadow-sm -mb-px z-30 transition-all duration-200" data-tab="03">
+          03 美学视觉
+        </button>
+<button class="folder-tab shrink-0 px-4 py-2.5 rounded-t-xl bg-surface-container-high text-on-surface-variant font-label-lg text-label-lg border border-b-0 border-outline-variant/50 hover:bg-surface-container transition-all duration-200" data-tab="04">
+          04 影像短片
+        </button>
+<button class="folder-tab shrink-0 px-4 py-2.5 rounded-t-xl bg-surface-container-high text-on-surface-variant font-label-lg text-label-lg border border-b-0 border-outline-variant/50 hover:bg-surface-container transition-all duration-200" data-tab="05">
+          05 声音播客
+        </button>
+<button class="folder-tab shrink-0 px-4 py-2.5 rounded-t-xl bg-surface-container-high text-on-surface-variant font-label-lg text-label-lg border border-b-0 border-outline-variant/50 hover:bg-surface-container transition-all duration-200" data-tab="06">
+          06 知识沙龙
+        </button>
+<button class="folder-tab shrink-0 px-4 py-2.5 rounded-t-xl bg-surface-container-high text-on-surface-variant font-label-lg text-label-lg border border-b-0 border-outline-variant/50 hover:bg-surface-container transition-all duration-200" data-tab="07">
+          07 体面变现
+        </button>
+</nav>
+<!-- OPEN LINEN BINDER COVER -->
+<div class="relative rounded-2xl bg-tertiary-fixed/85 p-3 md:p-5 border border-outline-variant/70 shadow-binder z-10">
+<!-- Special Right-Edge Vertical Bookmark Ribbon: 主理人诊断室 -->
+<button class="hidden lg:flex items-center gap-1.5 absolute -right-5 top-12 z-30 bg-secondary text-on-secondary px-3 py-4 rounded-r-xl shadow-desk-card hover:bg-primary hover:text-on-primary transition-colors duration-200 cursor-pointer" id="clinic-ribbon" style="writing-mode: vertical-rl;" title="打开主理人诊断室" type="button">
+<span class="material-symbols-outlined text-[16px] mb-1">spa</span>
+<span class="font-label-lg text-label-lg tracking-widest">主理人诊断室</span>
+</button>
+<!-- 3. OPEN TWO-PAGE NOTEBOOK SPREAD -->
+<div class="relative grid grid-cols-1 lg:grid-cols-2 rounded-xl overflow-hidden border border-outline-variant/50 bg-surface-container-lowest">
+<!-- Central Brass Binder Rings (Desktop) -->
+<div class="hidden lg:flex flex-col justify-evenly items-center absolute left-1/2 -translate-x-1/2 top-8 bottom-8 w-8 z-30 pointer-events-none">
+<div class="w-7 h-3 rounded-full brass-ring"></div>
+<div class="w-7 h-3 rounded-full brass-ring"></div>
+<div class="w-7 h-3 rounded-full brass-ring"></div>
+<div class="w-7 h-3 rounded-full brass-ring"></div>
+<div class="w-7 h-3 rounded-full brass-ring"></div>
+</div>
+<!-- LEFT NOTEBOOK PAGE: Dotted Bullet-Journal Grid -->
+<section class="bujo-dots spine-crease-left p-6 md:p-10 lg:pr-12 flex flex-col justify-between min-h-[560px] border-b lg:border-b-0 lg:border-r border-outline-variant/40">
+<div>
+<!-- Page Header Meta -->
+<div class="flex items-center justify-between text-outline mb-4">
+<span class="font-label-md text-label-md tracking-wider">CHAPTER 03 · VISUAL STUDIO</span>
+<span class="font-label-md text-label-md">P. 16 — 18</span>
+</div>
+<!-- Chapter Serif Title -->
+<h1 class="font-headline-lg text-headline-lg text-on-surface mb-6" id="chapter-title">
+                第三章 · 美学图文与视觉资产
+              </h1>
+<!-- Tilted Butter-Yellow Sticky Note with Washi Tape -->
+<div class="relative max-w-md my-6 ml-1 transform -rotate-1 hover:rotate-0 transition-transform duration-300">
+<!-- Washi Tape Strip -->
+<div class="washi-tape w-24 h-5 absolute -top-2.5 left-1/2 -translate-x-1/2 rounded-sm -rotate-2 z-10"></div>
+<div class="bg-tertiary-fixed p-5 pt-6 rounded-lg shadow-sticky border border-tertiary-fixed-dim/60">
+<div class="flex items-start gap-2.5">
+<span class="material-symbols-outlined text-primary text-[20px] mt-0.5">lightbulb</span>
+<p class="font-body-md text-body-md text-on-tertiary-fixed leading-relaxed" id="sticky-tip">
+                      主理人贴士：先装 16 号锁定配色与字体，后面的卡片与海报才不会乱哦
+                    </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Hand-Drawn Style Mini Workflow Diagram -->
+<div class="mt-6 pt-6 border-t border-outline-variant/40">
+<div class="flex items-center gap-2 mb-4">
+<span class="material-symbols-outlined text-secondary text-[18px]">draw</span>
+<span class="font-label-lg text-label-lg text-on-surface-variant">推荐创作动线 · 手账路线图</span>
+</div>
+<div class="flex flex-col sm:flex-row items-center gap-3 bg-surface-container-low/80 p-4 rounded-xl border border-dashed border-outline-variant">
+<!-- Step 1 -->
+<div class="px-3.5 py-2 rounded-lg bg-primary-fixed text-on-primary-fixed font-label-lg text-label-lg border border-primary/20 shadow-sm text-center">
+                  16 视觉规范大师
+                </div>
+<!-- Arrow -->
+<span class="material-symbols-outlined text-outline rotate-90 sm:rotate-0">arrow_right_alt</span>
+<!-- Branching Outputs -->
+<div class="flex flex-col gap-2 w-full sm:w-auto">
+<div class="px-3.5 py-1.5 rounded-lg bg-secondary-container text-on-secondary-fixed-variant font-label-md text-label-md border border-secondary/20 text-center">
+                    11 小红书图文工坊
+                  </div>
+<div class="px-3.5 py-1.5 rounded-lg bg-surface-container-lowest text-on-surface font-label-md text-label-md border border-outline-variant text-center">
+                    15 活动海报与封面
+                  </div>
+</div>
+</div>
+</div>
+</section>
+<!-- RIGHT NOTEBOOK PAGE: Tactile Library Index Cards -->
+<section class="bg-surface-container-low/40 spine-crease-right p-6 md:p-10 lg:pl-12 flex flex-col justify-between min-h-[560px]">
+<div>
+<div class="flex items-center justify-between mb-5">
+<span class="font-title-md text-title-md text-on-surface flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">style</span>
+                  工坊索引卡 · Library Index
+                </span>
+<span class="px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">
+                  共 4 枚工具卡
+                </span>
+</div>
+<!-- Stacked Tactile Index Cards -->
+<div class="space-y-4" id="index-cards-container">
+<!-- Card 1 -->
+<article class="bg-surface-container-lowest rounded-xl p-4 border border-outline-variant/60 shadow-desk-card hover:-translate-y-0.5 transition-all duration-200">
+<div class="flex items-start justify-between gap-3">
+<div>
+<div class="flex items-center gap-2 mb-1">
+<h2 class="font-title-lg text-title-lg text-on-surface">16 视觉规范与配色字体</h2>
+<!-- Wax-seal style version stamp -->
+<span class="px-2 py-0.5 rounded-full bg-primary-fixed text-primary font-label-sm text-label-sm border border-primary/20">v1.2</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">一键沉淀个人品牌色板、衬线体与圆角规范</p>
+</div>
+<button class="add-basket-btn shrink-0 px-3 py-1.5 rounded-lg bg-secondary-container text-on-secondary-fixed-variant font-label-md text-label-md hover:bg-secondary hover:text-on-secondary transition-colors" type="button">
+                      + 放入篮子
+                    </button>
+</div>
+<!-- Perforated tear-off copy strip -->
+<div class="perforated-edge mt-3 pt-2.5 flex items-center justify-between gap-2">
+<code class="font-body-sm text-body-sm text-on-surface-variant bg-surface-container-low px-2.5 py-1 rounded-md select-all">npx xyx-cli install 16-visual-system</code>
+<button class="copy-cmd-btn flex items-center gap-1 text-primary font-label-md text-label-md hover:underline" data-cmd="npx xyx-cli install 16-visual-system" type="button">
+<span class="material-symbols-outlined text-[16px]">content_cut</span>
+<span>撕下复制</span>
+</button>
+</div>
+</article>
+<!-- Card 2 -->
+<article class="bg-surface-container-lowest rounded-xl p-4 border border-outline-variant/60 shadow-desk-card hover:-translate-y-0.5 transition-all duration-200">
+<div class="flex items-start justify-between gap-3">
+<div>
+<div class="flex items-center gap-2 mb-1">
+<h2 class="font-title-lg text-title-lg text-on-surface">11 小红书爆款图文工坊</h2>
+<span class="px-2 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-sm text-label-sm border border-tertiary/20">v1.0</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">3:4 杂志感首图与干货内页自动排版</p>
+</div>
+<button class="add-basket-btn shrink-0 px-3 py-1.5 rounded-lg bg-secondary-container text-on-secondary-fixed-variant font-label-md text-label-md hover:bg-secondary hover:text-on-secondary transition-colors" type="button">
+                      + 放入篮子
+                    </button>
+</div>
+<div class="perforated-edge mt-3 pt-2.5 flex items-center justify-between gap-2">
+<code class="font-body-sm text-body-sm text-on-surface-variant bg-surface-container-low px-2.5 py-1 rounded-md select-all">npx xyx-cli install 11-rednote-cards</code>
+<button class="copy-cmd-btn flex items-center gap-1 text-primary font-label-md text-label-md hover:underline" data-cmd="npx xyx-cli install 11-rednote-cards" type="button">
+<span class="material-symbols-outlined text-[16px]">content_cut</span>
+<span>撕下复制</span>
+</button>
+</div>
+</article>
+<!-- Card 3 -->
+<article class="bg-surface-container-lowest rounded-xl p-4 border border-outline-variant/60 shadow-desk-card hover:-translate-y-0.5 transition-all duration-200">
+<div class="flex items-start justify-between gap-3">
+<div>
+<div class="flex items-center gap-2 mb-1">
+<h2 class="font-title-lg text-title-lg text-on-surface">15 品牌活动海报与封面</h2>
+<span class="px-2 py-0.5 rounded-full bg-primary-fixed text-primary font-label-sm text-label-sm border border-primary/20">v1.1</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">沙龙招募、播客单集与课程封面模板库</p>
+</div>
+<button class="add-basket-btn shrink-0 px-3 py-1.5 rounded-lg bg-secondary-container text-on-secondary-fixed-variant font-label-md text-label-md hover:bg-secondary hover:text-on-secondary transition-colors" type="button">
+                      + 放入篮子
+                    </button>
+</div>
+<div class="perforated-edge mt-3 pt-2.5 flex items-center justify-between gap-2">
+<code class="font-body-sm text-body-sm text-on-surface-variant bg-surface-container-low px-2.5 py-1 rounded-md select-all">npx xyx-cli install 15-poster-studio</code>
+<button class="copy-cmd-btn flex items-center gap-1 text-primary font-label-md text-label-md hover:underline" data-cmd="npx xyx-cli install 15-poster-studio" type="button">
+<span class="material-symbols-outlined text-[16px]">content_cut</span>
+<span>撕下复制</span>
+</button>
+</div>
+</article>
+<!-- Card 4 -->
+<article class="bg-surface-container-lowest rounded-xl p-4 border border-outline-variant/60 shadow-desk-card hover:-translate-y-0.5 transition-all duration-200">
+<div class="flex items-start justify-between gap-3">
+<div>
+<div class="flex items-center gap-2 mb-1">
+<h2 class="font-title-lg text-title-lg text-on-surface">18 个人 IP 头像与插画</h2>
+<span class="px-2 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-sm text-label-sm border border-tertiary/20">v1.0</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">温暖手绘风头像、贴纸与文章配图生成器</p>
+</div>
+<button class="add-basket-btn shrink-0 px-3 py-1.5 rounded-lg bg-secondary-container text-on-secondary-fixed-variant font-label-md text-label-md hover:bg-secondary hover:text-on-secondary transition-colors" type="button">
+                      + 放入篮子
+                    </button>
+</div>
+<div class="perforated-edge mt-3 pt-2.5 flex items-center justify-between gap-2">
+<code class="font-body-sm text-body-sm text-on-surface-variant bg-surface-container-low px-2.5 py-1 rounded-md select-all">npx xyx-cli install 18-ip-illustration</code>
+<button class="copy-cmd-btn flex items-center gap-1 text-primary font-label-md text-label-md hover:underline" data-cmd="npx xyx-cli install 18-ip-illustration" type="button">
+<span class="material-symbols-outlined text-[16px]">content_cut</span>
+<span>撕下复制</span>
+</button>
+</div>
+</article>
+</div>
+</div>
+</section>
+</div>
+</div>
+</div>
+</main>
+<!-- Subtle Desk Footer -->
+<footer class="w-full bg-surface-container-low border-t border-outline-variant/40">
+<div class="flex flex-col md:flex-row justify-between items-center w-full max-w-7xl mx-auto px-6 md:px-12 py-6 gap-4">
+<span class="font-body-md text-body-md text-on-surface-variant">© 2025 小野心 XiaoYeXin · 独立女性AI创作工坊</span>
+<div class="flex items-center gap-6 font-label-md text-label-md text-on-surface-variant">
+<a class="hover:text-primary transition-colors duration-200" href="#">使用条款</a>
+<a class="hover:text-primary transition-colors duration-200" href="#">隐私政策</a>
+<a class="hover:text-primary transition-colors duration-200" href="#">联系我们</a>
+<a class="hover:text-primary transition-colors duration-200" href="#">更新日志</a>
+</div>
+</div>
+</footer>
+<!-- Warm Toast Notification -->
+<div class="fixed bottom-6 right-6 z-50 hidden items-center gap-2.5 px-4 py-3 rounded-xl bg-inverse-surface text-inverse-on-surface shadow-desk-card font-label-lg text-label-lg" id="toast">
+<span class="material-symbols-outlined text-inverse-primary text-[18px]">check_circle</span>
+<span id="toast-msg">已复制命令到剪贴板</span>
+</div>
+<script>
+    // Toast helper
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      const msgEl = document.getElementById('toast-msg');
+      msgEl.textContent = message;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 2400);
+    }
+
+    // Copy CLI command buttons
+    document.querySelectorAll('.copy-cmd-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const cmd = btn.getAttribute('data-cmd');
+        if (navigator.clipboard && cmd) {
+          navigator.clipboard.writeText(cmd).catch(() => {});
+        }
+        showToast('已撕下并复制：' + cmd);
+      });
+    });
+
+    // Add to stationery basket
+    let basketCount = 3;
+    const basketCountEl = document.getElementById('basket-count');
+    document.querySelectorAll('.add-basket-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        if (btn.dataset.added === 'true') return;
+        btn.dataset.added = 'true';
+        basketCount += 1;
+        basketCountEl.textContent = basketCount;
+        btn.textContent = '✓ 已在篮中';
+        btn.classList.remove('bg-secondary-container', 'text-on-secondary-fixed-variant');
+        btn.classList.add('bg-primary-fixed', 'text-on-primary-fixed');
+        showToast('已放入我的文具篮');
+      });
+    });
+
+    // Folder tab switching
+    const chapterTitles = {
+      '01': '第一章 · 定位采风与选题雷达',
+      '02': '第二章 · 清醒写作与长文结构',
+      '03': '第三章 · 美学图文与视觉资产',
+      '04': '第四章 · 影像短片与口播脚本',
+      '05': '第五章 · 声音播客与情绪叙事',
+      '06': '第六章 · 知识沙龙与社群共创',
+      '07': '第七章 · 体面变现与商业提案'
+    };
+
+    document.querySelectorAll('.folder-tab').forEach(tab => {
+      tab.addEventListener('click', () => {
+        document.querySelectorAll('.folder-tab').forEach(t => {
+          t.classList.remove('active-tab', 'bg-primary-fixed', 'text-on-primary-fixed', 'font-semibold', 'border-primary/20', 'shadow-sm', '-mb-px', 'z-30', 'py-3', 'px-5');
+          t.classList.add('bg-surface-container-high', 'text-on-surface-variant', 'border-outline-variant/50', 'py-2.5', 'px-4');
+        });
+        tab.classList.remove('bg-surface-container-high', 'text-on-surface-variant', 'border-outline-variant/50', 'py-2.5', 'px-4');
+        tab.classList.add('active-tab', 'bg-primary-fixed', 'text-on-primary-fixed', 'font-semibold', 'border-primary/20', 'shadow-sm', '-mb-px', 'z-30', 'py-3', 'px-5');
+
+        const code = tab.getAttribute('data-tab');
+        if (chapterTitles[code]) {
+          document.getElementById('chapter-title').textContent = chapterTitles[code];
+        }
+      });
+    });
+
+    // Clinic ribbon click
+    document.getElementById('clinic-ribbon')?.addEventListener('click', () => {
+      showToast('正在打开「主理人诊断室」...');
+    });
+  </script>
+</body></html>

@@ -3,93 +3,115 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="小野心 · 给 25–40 岁独立女性创作者的温暖 AI 灵感工坊与技能全集。">
+  <meta name="description" content="小野心 · 手账工具桌：面向 25–40 岁独立女性创作者的 42 间温暖 AI 灵感工坊手账。">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <title>小野心 · 四十二间灵感工坊</title>
+  <title>小野心 · 手账工具桌 | 42 间灵感工坊</title>
   <link rel="stylesheet" href="assets/tokens.css">
   <link rel="stylesheet" href="assets/portal.css">
+  <link rel="stylesheet" href="assets/journal.css">
 </head>
-<body>
-  <nav class="site-nav" aria-label="主导航">
-    <div class="site-nav-inner">
-      <a class="brand-mark" href="index.html">
-        <img src="favicon.svg" alt="" width="34" height="34">
-        <span class="brand-mark-title">小野心</span>
+<body class="desk-body">
+  <!-- 顶部温暖书桌栏 -->
+  <header class="desk-nav">
+    <div class="desk-nav-inner">
+      <a class="desk-brand" href="index.html" id="brandHomeLink">
+        <img src="favicon.svg" alt="" width="38" height="38">
+        <span class="desk-brand-text">
+          <strong>小野心 · 手账工具桌</strong>
+          <small>42 间灵感工坊 · 独立女性 AI 创作台</small>
+        </span>
       </a>
-      <div class="nav-links">
-        <a class="nav-link" href="index.html" aria-current="page">灵感工坊目录</a>
-        <a class="nav-link" href="compass.html">六维跃迁罗盘</a>
-        <a class="nav-link" href="graph.html">技能赋能星图</a>
-      </div>
-      <div class="greeting-pill" aria-live="polite">
-        <span class="greeting-dot"></span>
-        <span id="warmGreeting">午后好 · 慢慢挑</span>
+
+      <form class="desk-search" id="deskSearchForm" role="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input id="deskSearchInput" type="search" placeholder="搜索工坊、适用场景或编号…" autocomplete="off" aria-label="搜索工坊">
+        <button type="button" class="search-clear" id="searchClearBtn" hidden aria-label="清空搜索">×</button>
+      </form>
+
+      <div class="desk-nav-right">
+        <a class="desk-sublink" href="compass.html">六维跃迁罗盘</a>
+        <a class="desk-sublink" href="graph.html">技能赋能星图</a>
+        <a class="desk-sublink" href="index-classic.html" title="需要一览全表时可切换经典长页">全表视图</a>
+        <button type="button" class="basket-trigger" id="basketTrigger" aria-haspopup="dialog">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 11h14l-1.5 8.5a2 2 0 0 1-2 1.5h-7a2 2 0 0 1-2-1.5L5 11z"/>
+            <path d="M9 11l3-6 3 6"/>
+          </svg>
+          <span>我的文具篮</span>
+          <span class="basket-count" id="basketCount">0</span>
+        </button>
       </div>
     </div>
-  </nav>
+  </header>
 
-  <div class="sunlit-backdrop" id="top">
-    <div class="shell">
-      <header class="hero">
-        <div class="kicker" id="heroKicker">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/></svg>
-          <span>专为 25–40 岁独立女性创作者打造</span>
+  <!-- 实体手账书桌主舞台 -->
+  <main class="desk-stage">
+    <!-- 顶部 8 只亚麻标签文件夹（封面午后心境速选 + 7 大篇章） -->
+    <nav class="folder-tabs-row" id="folderTabs" role="tablist" aria-label="手账文件夹篇章"></nav>
+
+    <!-- 活页手账本外壳 -->
+    <div class="binder-shell">
+      <!-- 右侧尤加利竖版书签（D01–D02 主理人诊断室） -->
+      <button type="button" class="ribbon-bookmark" id="doctorRibbon" aria-pressed="false">
+        ✦ 主理人诊断室
+      </button>
+
+      <!-- 双页摊开点阵纸手账 -->
+      <section class="journal-spread" aria-live="polite">
+        <div class="journal-page journal-page-left" id="leftPage"></div>
+
+        <!-- 中缝 5 枚木质/陶土活页环 -->
+        <div class="binder-rings" aria-hidden="true">
+          <span class="binder-ring"></span>
+          <span class="binder-ring"></span>
+          <span class="binder-ring"></span>
+          <span class="binder-ring"></span>
+          <span class="binder-ring"></span>
         </div>
-        <h1 id="heroTitle">四十二间灵感工坊，<span class="accent-line">陪你把每个小念头慢慢养大。</span></h1>
-        <p class="lede" id="heroLede"></p>
 
-        <div class="stats-row">
-          <span class="stat-pill">
-            <svg viewBox="0 0 24 24" fill="none" stroke="#94452C" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M8.5 10.5h.01M12 8.5h.01M15.5 10.5h.01M14 15.5a2 2 0 1 1 0-4"/></svg>
-            七大篇章 · <b>42</b> 间灵感工坊
-          </span>
-          <span class="stat-pill">
-            <svg viewBox="0 0 24 24" fill="none" stroke="#436654" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><polygon points="15.5,8.5 13.5,13.5 8.5,15.5 10.5,10.5"/></svg>
-            主理人诊断室 · <b>2</b> 间
-          </span>
-          <span class="stat-pill" id="openStat">
-            <svg viewBox="0 0 24 24" fill="none" stroke="#8C633B" stroke-width="1.8"><path d="M12 3l7 3v5c0 4.5-3 8.4-7 10-4-1.6-7-5.5-7-10V6l7-3z"/></svg>
-            已内置 <b>1</b> · 可下载 <b>40</b>
-          </span>
-        </div>
-
-        <div class="hero-cta-row">
-          <a class="cta-warm-primary" href="#workshops">浏览全部工坊 ↓</a>
-          <a class="cta-warm-secondary" href="compass.html">打开六维跃迁罗盘 →</a>
-          <a class="cta-warm-secondary" href="graph.html">漫游技能赋能星图 →</a>
-        </div>
-      </header>
-
-      <section class="helper-wrap" aria-labelledby="helperTitle">
-        <div class="helper-card" id="helperCard"></div>
+        <div class="journal-page journal-page-right" id="rightPage"></div>
       </section>
+    </div>
 
-      <div id="workshops">
-        <div class="toolbar">
-          <nav class="cat-pills" id="catNav" aria-label="按篇章跳转"></nav>
-          <form class="search-box" id="searchForm" role="search">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
-            <input id="searchInput" type="search" placeholder="搜索工坊名称或适用场景…" autocomplete="off" aria-label="搜索工坊">
-          </form>
-        </div>
-        <div class="result-note" id="resultNote" role="status" aria-live="polite" hidden></div>
-
-        <main id="catalogRoot"></main>
+    <!-- 权威探针实时同步条 -->
+    <section class="desk-probe-bar" aria-live="polite">
+      <div>
+        <span class="probe-dot" id="probeDot"></span>
+        <span id="probeStatus">正在连接权威版本探针…</span>
       </div>
-
-      <section class="probe-bar" aria-live="polite">
-        <div>
-          <span class="probe-dot" id="probeDot"></span>
-          <span id="probeStatus">正在同步权威探针版本数据…</span>
-        </div>
+      <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+        <a class="desk-sublink" style="display:inline-flex" href="concepts.html">查看 4 套设计原稿</a>
         <button type="button" class="probe-btn" id="refreshProbeBtn">检查最新版本</button>
-      </section>
+      </div>
+    </section>
 
-      <footer class="page-foot" id="pageFoot"></footer>
+    <footer class="desk-footer">
+      <span>小野心 XiaoYeXin · 温暖而笃定的女性 AI 创作手账（42 间工坊 + 2 间主理人诊断室 + 领路管家）</span>
+      <span>数据与事实仍由主理人亲自确认 · 实时探针自动同步</span>
+    </footer>
+  </main>
+
+  <!-- 滑出式「我的文具篮」一键打包抽屉 -->
+  <div class="basket-backdrop" id="basketBackdrop" hidden></div>
+  <aside class="basket-drawer" id="basketDrawer" role="dialog" aria-modal="true" aria-labelledby="basketDrawerTitle" hidden>
+    <div class="drawer-head">
+      <h2 id="basketDrawerTitle">我的今日文具篮</h2>
+      <button type="button" class="drawer-close-btn" id="basketCloseBtn" aria-label="关闭文具篮">×</button>
     </div>
-  </div>
+    <div class="drawer-list" id="basketList"></div>
+    <div class="drawer-foot">
+      <p class="dedupe-note" id="basketDedupeNote" hidden></p>
+      <button type="button" class="btn-full-warm" id="copyAllBasketBtn">一键打包复制全部安装命令</button>
+      <div class="drawer-foot-sub">
+        <span id="basketSummary">已选 0 间工坊</span>
+        <button type="button" class="link-btn" id="clearBasketBtn">清空文具篮</button>
+      </div>
+    </div>
+  </aside>
+
+  <div class="warm-toast" id="warmToast" role="status" aria-live="polite"></div>
 
   <script src="assets/fallback-data.js"></script>
-  <script src="assets/portal.js"></script>
+  <script src="assets/journal.js"></script>
 </body>
 </html>
