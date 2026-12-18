@@ -68,7 +68,10 @@ class XiaoYeXinHandler(SimpleHTTPRequestHandler):
         host = self.headers.get("Host") or f"127.0.0.1:{self.server.server_port}"
 
         if path in ("/api/series/xiaoyexin-42/manifest", "/manifest.json"):
-            payload, _ = _load_manifest_for_host(host)
+            xf_proto = (self.headers.get("X-Forwarded-Proto") or "").split(",")[0].strip().lower()
+            cf_visitor = self.headers.get("Cf-Visitor") or ""
+            scheme = "https" if (xf_proto == "https" or '"https"' in cf_visitor) else "http"
+            payload, _ = _load_manifest_for_host(host, scheme=scheme)
             self._send_bytes(
                 HTTPStatus.OK,
                 "application/json; charset=utf-8",

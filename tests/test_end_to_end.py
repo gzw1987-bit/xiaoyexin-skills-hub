@@ -81,6 +81,16 @@ class TestXiaoYeXinEndToEnd(unittest.TestCase):
             self.assertEqual(resp.headers.get("Content-Type"), "application/zip")
             self.assertGreater(len(resp.read()), 500)
 
+        # 验证 HTTPS 反向代理/隧道头（X-Forwarded-Proto）下自动签发 https:// 公网包链接
+        proxy_req = urllib.request.Request(
+            self.probe_url,
+            headers={"Host": "demo.trycloudflare.com", "X-Forwarded-Proto": "https"},
+        )
+        with urllib.request.urlopen(proxy_req, timeout=5) as resp:
+            proxied = json.loads(resp.read().decode("utf-8"))
+        self.assertTrue(proxied["source"].startswith("https://demo.trycloudflare.com/"))
+        self.assertTrue(proxied["packages"][0]["downloadUrl"].startswith("https://demo.trycloudflare.com/s/"))
+
     def test_04_xyx_help_cli_catalog_check_install_update_and_faq(self) -> None:
         skills_cli = str(ROOT / "skills-src" / "xyx-help" / "scripts" / "skills.py")
         help_cli = str(ROOT / "skills-src" / "xyx-help" / "scripts" / "help.py")
