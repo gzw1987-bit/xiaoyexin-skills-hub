@@ -800,8 +800,10 @@ body.h5-body {
 }
 
 .wb-qr-card img {
-  width: 168px;
-  height: 168px;
+  width: 176px;
+  height: 176px;
+  padding: 6px;
+  background: #FFFFFF;
   object-fit: contain;
   border-radius: 14px;
   margin: 0 auto 10px;

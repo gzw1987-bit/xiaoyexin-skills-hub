@@ -206,7 +206,13 @@ class TestXiaoYeXinEndToEnd(unittest.TestCase):
             wb = json.loads(resp.read().decode("utf-8"))
         self.assertEqual(wb["schemaVersion"], 1)
         self.assertEqual(wb["appName"], "WorkBuddy")
+        self.assertEqual(wb["miniProgramQrImage"], "assets/workbuddy-qr.png")
         self.assertGreaterEqual(len(wb.get("guideSteps", [])), 3)
+
+        with urllib.request.urlopen(f"{self.base_url}/{wb['miniProgramQrImage']}", timeout=5) as resp:
+            self.assertEqual(resp.status, 200)
+            self.assertIn("image/png", resp.headers.get("Content-Type", ""))
+            self.assertGreater(len(resp.read()), 10_000)
 
         fallback_js = (ROOT / "web" / "assets" / "fallback-data.js").read_text(encoding="utf-8")
         self.assertIn('"workbuddy":', fallback_js)

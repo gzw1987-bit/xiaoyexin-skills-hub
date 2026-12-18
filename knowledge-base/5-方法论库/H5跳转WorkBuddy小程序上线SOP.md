@@ -15,12 +15,13 @@
 
 ## 2. 上线配置两步走
 
-### 第一步：放入 WorkBuddy 小程序码
+### 第一步：WorkBuddy 小程序码（已预置）
 
-1. 将 WorkBuddy 小程序码图片保存至：`web/assets/workbuddy-qr.png`。
-2. 编辑 `config/workbuddy.json`，将 `"miniProgramQrImage"` 改为 `"assets/workbuddy-qr.png"`：
-   - 若有官方直达链接，填入 `"urlSchemeOrShortLink"`；
-   - 若未来接入自有认证服务号，开启 `"openLaunchWeapp.enabled": true` 并填入 `username`（`gh_xxxx`）与后端签名接口。
+1. 已从 `https://www.workbuddy.cn/` 下载区域提取官方 430×430 微信小程序码并保存至 `web/assets/workbuddy-qr.png`。
+2. `config/workbuddy.json` 已默认配置 `"miniProgramQrImage": "assets/workbuddy-qr.png"`：
+   - 后续如官方更新小程序码，直接覆盖替换该 PNG 文件即可；
+   - 若拿到官方直达短链可填入 `"urlSchemeOrShortLink"`；
+   - 若未来接入自有认证服务号，可开启 `"openLaunchWeapp.enabled": true` 并填入 `username`（`gh_xxxx`）与后端签名接口。
 
 ### 第二步：切换公网 HTTPS 域名并重建
 
