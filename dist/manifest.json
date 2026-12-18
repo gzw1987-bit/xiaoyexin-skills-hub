@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "series": "xiaoyexin-42",
   "source": "http://127.0.0.1:8790/api/series/xiaoyexin-42/manifest",
-  "updatedAt": "2026-12-18T14:40:00Z",
+  "updatedAt": "2026-12-18T15:59:40Z",
   "probe": {
     "method": "GET",
     "expectContentType": "application/zip",
@@ -480,7 +480,7 @@
       "skillIds": [
         "02"
       ],
-      "sha256": "58b6ddb53efd81d79d1a72a3e427cfa3e1e380f0fec22310e4b7fc96055e6684",
+      "sha256": "7c9ff136936a13d6a4f25925cf96f609574e838af5ee831f619312865bd85747",
       "sizeBytes": 2451,
       "buildKind": "blueprint",
       "latest": false
@@ -494,7 +494,7 @@
       "skillIds": [
         "03"
       ],
-      "sha256": "92db3851c7a096af03b005f0632c5c4516ccd4e8178ea50091947c9960f39940",
+      "sha256": "e033cd0867f59b5ed37a8a8a89dafcba0d6fcb9a6753a9269457df423083efad",
       "sizeBytes": 2407,
       "buildKind": "blueprint",
       "latest": false
@@ -508,7 +508,7 @@
       "skillIds": [
         "04"
       ],
-      "sha256": "519f1e3e039cbc7fb44dc605e9c96117c4cfe90c41e7bbc86664550a9ad1459d",
+      "sha256": "5db5e330d0e209fa1303d04bf12e1d29fff3d47a30c0efdb8e8484868ce15b2d",
       "sizeBytes": 2442,
       "buildKind": "blueprint",
       "latest": false
@@ -522,7 +522,7 @@
       "skillIds": [
         "05"
       ],
-      "sha256": "e0f6aae3f9c7e18a130e9649444bf2d0d191959393fb15f4f5a92f7b471ceb24",
+      "sha256": "b03345264d0c47f082ba8216fd9b9e4d924625a1618cfd71ee110283674675d1",
       "sizeBytes": 2520,
       "buildKind": "blueprint",
       "latest": false
@@ -536,7 +536,7 @@
       "skillIds": [
         "06"
       ],
-      "sha256": "d110e71616913eaf6b40ae12fc1c9bf426b75c9b540e958569dc1c1c5284e74d",
+      "sha256": "6822dab03376f80c959d3effc6e874bf3b0529fe7ceb5ee63c6fdfe7f271bd24",
       "sizeBytes": 2485,
       "buildKind": "blueprint",
       "latest": false
@@ -550,7 +550,7 @@
       "skillIds": [
         "07"
       ],
-      "sha256": "c3f008a49225d253d56b2dd716728b1a3e98800dc423067b01ebaebdc7e59b79",
+      "sha256": "649a8511c582c6fb3890ea3a753681d20d7128e63072ba6d4aa460825bbfb615",
       "sizeBytes": 2490,
       "buildKind": "blueprint",
       "latest": false
@@ -564,7 +564,7 @@
       "skillIds": [
         "08"
       ],
-      "sha256": "3991f3c5d7cd04433c6d5344bb96c27aedec8936fb4778504bb15fe8043ccdb5",
+      "sha256": "94c3f77ffff9f3267629b7536286654edcb0e22af6071fcd4e8dbc1b3326a280",
       "sizeBytes": 2467,
       "buildKind": "blueprint",
       "latest": false
@@ -578,7 +578,7 @@
       "skillIds": [
         "09"
       ],
-      "sha256": "28e71ef916a0dd0eb214e0eabd6cab92619b367cf16f92b437601805a0a8fdab",
+      "sha256": "1d9bb395ecbbba10b9b71a9ba8fc4d4d6d0306329f9922c94d223868b1bbfc18",
       "sizeBytes": 2514,
       "buildKind": "blueprint",
       "latest": false
@@ -592,7 +592,7 @@
       "skillIds": [
         "10"
       ],
-      "sha256": "4c915cedd01d32270614575dfee54c5d72b96a3ad8c2c4c18e1bacab10fcea0e",
+      "sha256": "e6ef32c9c415f3f38b7c35434ffc54033152323ffe98bd7bcb0c7d6aef50eacf",
       "sizeBytes": 2541,
       "buildKind": "blueprint",
       "latest": false
@@ -606,7 +606,7 @@
       "skillIds": [
         "11"
       ],
-      "sha256": "4bed7052983cc12f5da8bf239c758cf1457cb34c01c4099f4a877f140ba25c3b",
+      "sha256": "5b4c804b427bf290ecd0ee04875f42150ca535f0402fc850adf2631e3a9b75f2",
       "sizeBytes": 2557,
       "buildKind": "blueprint",
       "latest": false
@@ -620,7 +620,7 @@
       "skillIds": [
         "12"
       ],
-      "sha256": "bdc255a337a66cc5798593ceb551e0f0988e619cd1749c801e14a4332213c4c8",
+      "sha256": "33554ad5f192ff0bab1358422bcd2d88bc152ab6b73ba0d7af9e35f62d540538",
       "sizeBytes": 2480,
       "buildKind": "blueprint",
       "latest": false
@@ -634,7 +634,7 @@
       "skillIds": [
         "13"
       ],
-      "sha256": "8a146d5bdcb0de19b3f05bbf36e03e2c46d7ef89bd5b30ab54b54509dc4b045c",
+      "sha256": "ffc3f290aa8e46e8d5d04d6aa983e785000e3150b2ac33f973dc0e6b7c8b502c",
       "sizeBytes": 2480,
       "buildKind": "blueprint",
       "latest": false
@@ -648,7 +648,7 @@
       "skillIds": [
         "14"
       ],
-      "sha256": "68ce6e00056bf6f6f5f88bb404b39ab9257d0e2db290b1866cf22c837681a2fb",
+      "sha256": "5fa65d7041ffb7c39d9a960c6de424e544230cff21bbd3b33c793de999ef6dd7",
       "sizeBytes": 2462,
       "buildKind": "blueprint",
       "latest": false
@@ -662,7 +662,7 @@
       "skillIds": [
         "15"
       ],
-      "sha256": "bf4b508e6529a54da4f315e80d3bd6b27aa6405ab9a16178b00156412646d686",
+      "sha256": "64e42addeb67940037dc6c4c0e486fd93f6b01695561080333a2c68ab876d572",
       "sizeBytes": 2512,
       "buildKind": "blueprint",
       "latest": false
@@ -690,7 +690,7 @@
       "skillIds": [
         "17"
       ],
-      "sha256": "903f537007ccc5573fba276132146bc7218e7791d243cf4cff6ae6e6317724fe",
+      "sha256": "04ec8cd295f41bb8bee877268eafb8612450d5658537a3cee22f13c652977819",
       "sizeBytes": 2582,
       "buildKind": "blueprint",
       "latest": false
@@ -704,7 +704,7 @@
       "skillIds": [
         "18"
       ],
-      "sha256": "edabd2dafd040fc4691de048f9e3f0ba1d724e8de7f606066362b4b00a0147be",
+      "sha256": "a1d83ca277bff5c9ed8f7617a1fe8e8b6b132db8e4395c00b3bec163297fe4e5",
       "sizeBytes": 2517,
       "buildKind": "blueprint",
       "latest": false
@@ -718,7 +718,7 @@
       "skillIds": [
         "19"
       ],
-      "sha256": "861f50446191af7d6f69bf5140f47d072438233bedc257785dfb2d13c163a2f3",
+      "sha256": "39352deae25855745de6447ff997ab8aeccd3e612b066695f476bd2c67faf06b",
       "sizeBytes": 2513,
       "buildKind": "blueprint",
       "latest": false
@@ -732,7 +732,7 @@
       "skillIds": [
         "20"
       ],
-      "sha256": "fb6c5eb5e9f938abad467026657fbfe801b9bc248a060e60c26e7980a4da6ad2",
+      "sha256": "af83958bead4b71fd6a331d12dd861157b2a4bee1108cbdecc5f5b4ae1b9d92a",
       "sizeBytes": 2376,
       "buildKind": "blueprint",
       "latest": false
@@ -746,7 +746,7 @@
       "skillIds": [
         "21"
       ],
-      "sha256": "bf0f2fee56aa747f2c9ac9a447f3e3363390eea0f53d8828e1811c99d9af99d5",
+      "sha256": "11797c0b1575a62373c75e9d9ae9656e40c670c8857daaf7b61bcf27ff20af80",
       "sizeBytes": 2567,
       "buildKind": "blueprint",
       "latest": false
@@ -760,7 +760,7 @@
       "skillIds": [
         "22"
       ],
-      "sha256": "2f1885a11fa75fdd15fd171d07b148d74bbd789326adf3f0993b76abd4685ac3",
+      "sha256": "6a96e00b07886b12479946b045e0c338f6d98e7d1ac8a6c65ce0894e07592faf",
       "sizeBytes": 2565,
       "buildKind": "blueprint",
       "latest": false
@@ -774,7 +774,7 @@
       "skillIds": [
         "23"
       ],
-      "sha256": "8c987847b36797feb6fee9a1c4f9ed5783a3bcff94c6cf452e7c2ffdcea91cb5",
+      "sha256": "8ae1b23f68a43f9579c889fe4b152e24e2260f2b76d04fd7030bc2857524ad66",
       "sizeBytes": 2613,
       "buildKind": "blueprint",
       "latest": false
@@ -788,7 +788,7 @@
       "skillIds": [
         "24"
       ],
-      "sha256": "151cd6d20a1aa544909f617fdf90d4a681116c2843d86860c58d202881408f08",
+      "sha256": "b0626ed8832295f789943a0433c3e8680cdc1d36e777a11aaeb55d18b14da907",
       "sizeBytes": 2529,
       "buildKind": "blueprint",
       "latest": false
@@ -802,7 +802,7 @@
       "skillIds": [
         "25"
       ],
-      "sha256": "d18d3ac25c013247e2ee4a1b992e5ae608e3347bed82e240ad70943f2b6294e7",
+      "sha256": "7c0acd5638275a635707bb44dd14583451017892d5efd5a3ea714f9e64130dcc",
       "sizeBytes": 2553,
       "buildKind": "blueprint",
       "latest": false
@@ -816,7 +816,7 @@
       "skillIds": [
         "26"
       ],
-      "sha256": "88d58f4534019a4bc912a91d4e475e113b12b721e387b1f399d2567ca522288a",
+      "sha256": "bd874c1bc0f09cead3631f3c10cd3f1fcfc7878e29b844d729c4e30360d53866",
       "sizeBytes": 2587,
       "buildKind": "blueprint",
       "latest": false
@@ -830,7 +830,7 @@
       "skillIds": [
         "27"
       ],
-      "sha256": "f1822f475b822efdb66d7f84f1369f9ff4d79c8c38adec461a641bdf962d866c",
+      "sha256": "1eaaddeb29372ed90d6e3f4deda45fd66ac4c3eeea70105aed0b3ae859a35ab7",
       "sizeBytes": 2594,
       "buildKind": "blueprint",
       "latest": false
@@ -849,7 +849,7 @@
         "32",
         "33"
       ],
-      "sha256": "8f0133fe08ff0e9e1f47f3dc7fdf5685a5c77b1a3960e7dc9d8537b12d2c1172",
+      "sha256": "d5a3363966bd97ad82ad4fbcdad581a4e87c2a03b9a614c0235a349820d1d3ce",
       "sizeBytes": 4929,
       "buildKind": "blueprint",
       "latest": false
@@ -863,7 +863,7 @@
       "skillIds": [
         "34"
       ],
-      "sha256": "f32280cd02e3871c2a4da6ffab01a53a3b50c6eba531e3a7ae85420a59846238",
+      "sha256": "b59be8e9cad96ae3aec7550a0a5d65b93421ae3119ed2f67680d72e0be5a6b3c",
       "sizeBytes": 2517,
       "buildKind": "blueprint",
       "latest": false
@@ -877,7 +877,7 @@
       "skillIds": [
         "35"
       ],
-      "sha256": "5312cbf9d620af06d2b37faa2704466f466c437c544c012995878fcb9080be22",
+      "sha256": "c62a5da3cbc6cb0428c9ade743c64f12423f5b6a533982951c185dd2079b500b",
       "sizeBytes": 2544,
       "buildKind": "blueprint",
       "latest": false
@@ -891,7 +891,7 @@
       "skillIds": [
         "36"
       ],
-      "sha256": "02a746a5d02718f2420a8a0543c875eee6910e1f347ef918934051fbed5faf5e",
+      "sha256": "eeaefded711550c0ff84e9e9a65ab0fa294d6c44aa6908154b0d493e2bbb568a",
       "sizeBytes": 2690,
       "buildKind": "blueprint",
       "latest": false
@@ -905,7 +905,7 @@
       "skillIds": [
         "37"
       ],
-      "sha256": "26d6a11c9a60a8e57b2fd3cf8c49c03e24a1b0e39aeed7ba94e09cdf37dbc9e2",
+      "sha256": "4723cae6449ac0348bfbe4b85d9d972027df5ce132a37ee152338ae017e2912f",
       "sizeBytes": 2640,
       "buildKind": "blueprint",
       "latest": false
@@ -919,7 +919,7 @@
       "skillIds": [
         "38"
       ],
-      "sha256": "52b808fffcaf09fb6362cce500d2df3ea6df9eadc0eb807a651342e6b646ba47",
+      "sha256": "2a3810f88ff88c5519c3f22f8b7a376c493c61e0536d2ca72bb00553f389fc13",
       "sizeBytes": 2568,
       "buildKind": "blueprint",
       "latest": false
@@ -933,7 +933,7 @@
       "skillIds": [
         "39"
       ],
-      "sha256": "bad9489f5d368de182396680960e5bc1a02adb8d61467031e61c10cbac6e78ac",
+      "sha256": "64015bd2635aed60d4ca18c0b9bddb33ae70dacdfcf02b81a5b8b2ca9b38cabf",
       "sizeBytes": 2674,
       "buildKind": "blueprint",
       "latest": false
@@ -947,7 +947,7 @@
       "skillIds": [
         "41"
       ],
-      "sha256": "9f479979eca4253dbb20f41ad0c3a67cce7944c39d6213b23ecbf1be965a237f",
+      "sha256": "e6e7a920eda187c844a25d3f1b5f56be6ee31f73431ed83ea849bd8e9033161d",
       "sizeBytes": 2720,
       "buildKind": "blueprint",
       "latest": false
@@ -961,7 +961,7 @@
       "skillIds": [
         "42"
       ],
-      "sha256": "83c43f28e1e404117a151ebce37a4345dd94332002e93fff3af8950d1048b81d",
+      "sha256": "f1cf5d00c3646d244c2b2f958cc163ccfe052624c52c4f15addfe35fbb62d4f9",
       "sizeBytes": 2636,
       "buildKind": "blueprint",
       "latest": false

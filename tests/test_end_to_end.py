@@ -266,6 +266,31 @@ class TestXiaoYeXinEndToEnd(unittest.TestCase):
         for sid in expected + ["help"]:
             self.assertTrue(summaries.get(sid), f"缺少大白话简介：{sid}")
 
+    def test_09_recipes_and_editorial_assets_integrity(self) -> None:
+        with urllib.request.urlopen(f"{self.base_url}/config/pillars.json", timeout=5) as resp:
+            self.assertEqual(resp.status, 200)
+            p_doc = json.loads(resp.read().decode("utf-8"))
+        valid_ids = {f"{i:02d}" for i in range(1, 43)} | {"D01", "D02", "help"}
+        open_pkg_ids = {s["id"] for s in self.manifest["skills"] if s.get("id") and s.get("downloadUrl")}
+        total_recipes = 0
+        for p in p_doc["pillars"]:
+            cover_path = ROOT / "web" / p["coverImage"]
+            self.assertTrue(cover_path.is_file(), f"缺少板块封面图：{cover_path}")
+            recipes = p.get("recipes", [])
+            self.assertGreaterEqual(len(recipes), 3, f"板块缺少场景配方：{p['id']}")
+            for r in recipes:
+                total_recipes += 1
+                backdrop_path = ROOT / "web" / r["backdrop"]
+                self.assertTrue(backdrop_path.is_file(), f"缺少配方底图：{backdrop_path}")
+                self.assertTrue(r.get("specimenType"))
+                self.assertTrue(r.get("scenarioTag"))
+                combo = r.get("combo", [])
+                self.assertGreaterEqual(len(combo), 2)
+                for step in combo:
+                    self.assertIn(step["id"], valid_ids)
+                    self.assertIn(step["id"], open_pkg_ids, f"配方包含无直接安装包条目：{step['id']}")
+        self.assertEqual(total_recipes, 12)
+
 
 if __name__ == "__main__":
     unittest.main()

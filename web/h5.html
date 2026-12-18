@@ -1,90 +1,87 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-theme="gallery">
+<html lang="zh-CN">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
   <meta name="format-detection" content="telephone=no">
-  <meta name="theme-color" content="#F7F6F2" id="h5ThemeColorMeta">
-  <meta name="description" content="小野心：42 间 AI 创作工坊，按人设内容、流量内容、带货内容三大板块极简呈现，一键复制口令前往 WorkBuddy 微信小程序使用。">
+  <meta name="theme-color" content="#F5F2EC" id="h5ThemeColorMeta">
+  <meta name="description" content="小野心：按人设内容、流量内容、带货内容三大板块看成品样张挑配方，一键复制口令前往 WorkBuddy 微信小程序安装使用。">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <title>小野心 · 42 间创作工坊</title>
-  <link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@500;600&display=swap">
+  <title>小野心 · 创作配方与 42 间工坊</title>
   <link rel="stylesheet" href="assets/h5.css">
 </head>
 <body>
-  <!-- 顶部真机实时风格切换条（选定正式风格后可一键隐藏） -->
-  <div class="theme-lab-bar" id="themeLabBar" role="region" aria-label="界面风格实时切换">
-    <span class="theme-lab-label">UI 实测</span>
-    <div class="theme-lab-pills" id="themeLabPills">
-      <button type="button" class="theme-pill is-active" data-set-theme="gallery">观夏静奢</button>
-      <button type="button" class="theme-pill" data-set-theme="apple">Apple 原生</button>
-      <button type="button" class="theme-pill" data-set-theme="linear">Linear 精密</button>
-      <button type="button" class="theme-pill" data-set-theme="editorial">小宇宙折页</button>
-    </div>
-  </div>
-
-  <div class="app-canvas" id="appCanvas">
-    <!-- 顶部极简眉题与工具栏 -->
-    <header class="app-header">
-      <div class="masthead-row">
-        <div class="brand-block">
-          <h1 class="brand-title">小野心</h1>
-          <span class="brand-sub">42 间 AI 创作工坊</span>
+  <div class="app-shell" id="appShell">
+    <!-- 顶部栏：首页模式与板块内页模式自动切换 -->
+    <header class="topbar" id="topbar">
+      <div class="topbar-inner" id="topbarHome">
+        <div class="brand-lockup">
+          <span class="brand-eyebrow">创作桌搭 · 现成配方</span>
+          <h1 class="brand-name">小野心</h1>
         </div>
-        <div class="masthead-actions">
-          <button type="button" class="ghost-action" id="searchToggleBtn" aria-label="搜索工坊" aria-expanded="false">
-            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
-              <circle cx="8.8" cy="8.8" r="5.8"></circle>
-              <path d="M13.2 13.2L17 17" stroke-linecap="round"></path>
+        <div class="topbar-actions">
+          <button type="button" class="icon-pill-btn" id="searchToggleBtn" aria-label="搜索工坊或配方" aria-expanded="false">
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+              <circle cx="8.8" cy="8.8" r="5.6"></circle>
+              <path d="M13.1 13.1L17 17" stroke-linecap="round"></path>
             </svg>
-            <span>搜索</span>
+            <span>搜工具</span>
           </button>
-          <button type="button" class="qr-direct-btn" id="openQrDirectBtn">小程序码</button>
+          <button type="button" class="qr-pill-btn" id="openQrDirectBtn">WorkBuddy 码</button>
         </div>
       </div>
 
-      <!-- 搜索框（默认收起，Linear 模式下常驻显示） -->
-      <div class="search-panel" id="searchPanel" hidden>
-        <div class="search-box">
-          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
-            <circle cx="8.8" cy="8.8" r="5.8"></circle>
-            <path d="M13.2 13.2L17 17" stroke-linecap="round"></path>
+      <div class="topbar-inner topbar-sub" id="topbarSub" hidden>
+        <button type="button" class="back-home-btn" id="backHomeBtn" aria-label="返回三大板块首页">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M12.5 4.5L7 10l5.5 5.5" stroke-linecap="round" stroke-linejoin="round"></path>
           </svg>
-          <input id="searchInput" type="search" placeholder="搜索工坊名、编号或想做的事…" autocomplete="off">
+          <span>三大板块</span>
+        </button>
+        <span class="subbar-title" id="subbarTitle">一、人设内容</span>
+        <button type="button" class="qr-pill-btn qr-pill-compact" id="openQrSubBtn">小程序码</button>
+      </div>
+
+      <!-- 搜索栏（按需展开，不干扰首屏） -->
+      <div class="search-drawer" id="searchPanel" hidden>
+        <div class="search-field">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+            <circle cx="8.8" cy="8.8" r="5.6"></circle>
+            <path d="M13.1 13.1L17 17" stroke-linecap="round"></path>
+          </svg>
+          <input id="searchInput" type="search" placeholder="想做什么？如：小红书图文、播客、成交页…" autocomplete="off">
           <button type="button" class="search-clear-btn" id="searchClearBtn" hidden>清除</button>
         </div>
       </div>
-
-      <!-- 三大核心业务板块导航：一、人设内容 · 二、流量内容 · 三、带货内容 -->
-      <nav class="pillar-nav" id="pillarNav" role="tablist" aria-label="三大内容板块"></nav>
     </header>
 
-    <!-- 主内容画布 -->
+    <!-- 主画布：首屏仅展示 3 张质感封面大卡；点入板块展示「你想做什么 + 成品效果样张配方」 -->
     <main class="app-main" id="appMain" aria-live="polite"></main>
 
-    <!-- 底部安静页脚 -->
-    <footer class="app-footer">
-      <div class="helper-entry-row">
-        <span>拿不准先装哪个？</span>
-        <button type="button" class="inline-link-btn" data-use-skill="help">安装「小野心领路管家」自动推荐</button>
+    <!-- 安静克制的页脚 -->
+    <footer class="app-footer" id="appFooter">
+      <div class="concierge-card">
+        <div class="concierge-copy">
+          <strong>第一次来，拿不准从哪套开始？</strong>
+          <span>把你的账号情况告诉管家，自动帮你挑最合适的 2 间</span>
+        </div>
+        <button type="button" class="concierge-btn" data-use-skill="help">装领路管家</button>
       </div>
-      <div class="footer-meta">
-        <span id="probeNote">38 个技能包已就绪</span>
-        <span class="sep">·</span>
-        <a href="mobile-concepts.html">四套同屏对比</a>
-        <span class="sep">·</span>
-        <a href="index.html?desktop=1">桌面版</a>
+      <div class="footer-links">
+        <span id="probeNote">WorkBuddy 微信小程序即粘即装</span>
+        <span class="dot">·</span>
+        <a href="index.html?desktop=1">桌面全景版</a>
       </div>
     </footer>
 
-    <!-- 底部单手结算胶囊栏 -->
-    <div class="bottom-bar" id="bottomBar">
-      <button type="button" class="selection-btn" id="openBasketBtn">
-        <span>清单</span>
-        <strong class="selection-count" id="basketCount">0</strong>
+    <!-- 悬浮打包清单胶囊（仅在加入清单后浮现，首屏零遮挡） -->
+    <div class="floating-dock" id="bottomBar" hidden>
+      <button type="button" class="dock-basket-btn" id="openBasketBtn">
+        <span class="dock-badge" id="basketCount">0</span>
+        <span>已选清单</span>
       </button>
-      <button type="button" class="primary-bar-btn" id="goWorkBuddyBatchBtn">
-        复制口令 · 去 WorkBuddy
+      <button type="button" class="dock-go-btn" id="goWorkBuddyBatchBtn">
+        一键复制 · 去 WorkBuddy
       </button>
     </div>
   </div>
@@ -92,7 +89,7 @@
   <!-- 弹层遮罩 -->
   <div class="sheet-backdrop" id="sheetBackdrop" hidden></div>
 
-  <!-- 半屏抽屉 1：单间工坊简洁详情 -->
+  <!-- 半屏抽屉 1：单间工坊成品小样与详情 -->
   <section class="bottom-sheet" id="detailSheet" role="dialog" aria-modal="true" aria-labelledby="detailTitle" hidden>
     <div class="sheet-grabber"></div>
     <div class="sheet-header">
@@ -115,10 +112,10 @@
     <div class="sheet-body" id="basketList"></div>
     <div class="sheet-footer">
       <p class="dedupe-tip" id="dedupeTip" hidden></p>
-      <button type="button" class="sheet-primary-btn" id="basketConfirmGoBtn">一键复制全部口令并打开小程序码</button>
+      <button type="button" class="sheet-primary-btn" id="basketConfirmGoBtn">一键复制全部口令 · 打开小程序码</button>
       <div class="sheet-footer-meta">
         <span id="basketSummary">已选 0 间</span>
-        <button type="button" class="inline-link-btn" id="clearBasketBtn">清空清单</button>
+        <button type="button" class="text-link-btn" id="clearBasketBtn">清空清单</button>
       </div>
     </div>
   </section>
