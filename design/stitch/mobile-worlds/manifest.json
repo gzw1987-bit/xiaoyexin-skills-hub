@@ -1,0 +1,38 @@
+[
+  {
+    "slug": "mobile-v1-matcha-glass",
+    "title": "方案 V1 · 清透苹果白 × 莫兰迪抹茶绿",
+    "subtitle": "Apple 原生极简 × 轻毛玻璃 · 极度清爽零负担",
+    "stitchProjectId": "16298174539457868972",
+    "stitchScreenId": "b9d9169cb8c1422e9a1e88d53746064e",
+    "pngBytes": 174212,
+    "htmlChars": 16725
+  },
+  {
+    "slug": "mobile-v2-mist-blue-bento",
+    "title": "方案 V2 · 温柔雾霾蓝 × 鸢尾云朵 Bento",
+    "subtitle": "Calm / Lululemon 清冷温柔美学 · 拼图大卡 1 秒看懂",
+    "stitchProjectId": "18227398848029229497",
+    "stitchScreenId": "b1c8bde15963446ab7c675a778a0fd7a",
+    "pngBytes": 462156,
+    "htmlChars": 14941
+  },
+  {
+    "slug": "mobile-v3-parisian-burgundy",
+    "title": "方案 V3 · 法式画报 · 香槟白 × 勃艮第红酒",
+    "subtitle": "高定美妆杂志质感 · 极细线条 + 锐利小圆角 + 大女主高级感",
+    "stitchProjectId": "5979830760655076600",
+    "stitchScreenId": "e2c77b7ab4b848f79fdfd159f7a06b95",
+    "pngBytes": 156275,
+    "htmlChars": 15373
+  },
+  {
+    "slug": "mobile-v4-velvet-night-gold",
+    "title": "方案 V4 · 暗夜丝绒黑 × 香槟玫瑰金",
+    "subtitle": "夜间轻奢护眼暗色模式 · 像高定护肤/香氛小程序一样高级",
+    "stitchProjectId": "16062078339400199749",
+    "stitchScreenId": "e35488dd12f240c584a9b212fbf7ef16",
+    "pngBytes": 225468,
+    "htmlChars": 16434
+  }
+]
