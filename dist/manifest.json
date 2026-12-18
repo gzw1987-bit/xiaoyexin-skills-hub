@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "series": "xiaoyexin-42",
-  "source": "http://127.0.0.1:0/api/series/xiaoyexin-42/manifest",
-  "updatedAt": "2026-12-18T09:03:06Z",
+  "source": "http://127.0.0.1:8790/api/series/xiaoyexin-42/manifest",
+  "updatedAt": "2026-12-18T09:32:18Z",
   "probe": {
     "method": "GET",
     "expectContentType": "application/zip",
@@ -34,7 +34,7 @@
       "id": "02",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_2259ae062928bed5/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_2259ae062928bed5/download",
       "packageId": "pkg_2259ae062928bed5"
     },
     {
@@ -44,7 +44,7 @@
       "id": "03",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_6d6483911de8c003/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_6d6483911de8c003/download",
       "packageId": "pkg_6d6483911de8c003"
     },
     {
@@ -54,7 +54,7 @@
       "id": "04",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_a505620fa6086cf6/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_a505620fa6086cf6/download",
       "packageId": "pkg_a505620fa6086cf6"
     },
     {
@@ -64,7 +64,7 @@
       "id": "05",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_a5028e21f28dfbfa/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_a5028e21f28dfbfa/download",
       "packageId": "pkg_a5028e21f28dfbfa"
     },
     {
@@ -74,7 +74,7 @@
       "id": "06",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_ca3fc293fc13b486/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_ca3fc293fc13b486/download",
       "packageId": "pkg_ca3fc293fc13b486"
     },
     {
@@ -84,7 +84,7 @@
       "id": "07",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_b9ed7143fcb0f2bf/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_b9ed7143fcb0f2bf/download",
       "packageId": "pkg_b9ed7143fcb0f2bf"
     },
     {
@@ -94,7 +94,7 @@
       "id": "08",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_73ee19f108959256/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_73ee19f108959256/download",
       "packageId": "pkg_73ee19f108959256"
     },
     {
@@ -104,7 +104,7 @@
       "id": "09",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_1f5b8b45e637c008/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_1f5b8b45e637c008/download",
       "packageId": "pkg_1f5b8b45e637c008"
     },
     {
@@ -114,7 +114,7 @@
       "id": "10",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_59f04c027fe4858c/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_59f04c027fe4858c/download",
       "packageId": "pkg_59f04c027fe4858c"
     },
     {
@@ -124,7 +124,7 @@
       "id": "11",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_7fef4df63bbc34ef/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_7fef4df63bbc34ef/download",
       "packageId": "pkg_7fef4df63bbc34ef"
     },
     {
@@ -134,7 +134,7 @@
       "id": "12",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_95b87591ef7128fb/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_95b87591ef7128fb/download",
       "packageId": "pkg_95b87591ef7128fb"
     },
     {
@@ -144,7 +144,7 @@
       "id": "13",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_fc7d33a6b1d893f0/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_fc7d33a6b1d893f0/download",
       "packageId": "pkg_fc7d33a6b1d893f0"
     },
     {
@@ -154,7 +154,7 @@
       "id": "14",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_0439106a3d9de3bd/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_0439106a3d9de3bd/download",
       "packageId": "pkg_0439106a3d9de3bd"
     },
     {
@@ -164,7 +164,7 @@
       "id": "15",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_97de84fa4da60955/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_97de84fa4da60955/download",
       "packageId": "pkg_97de84fa4da60955"
     },
     {
@@ -174,7 +174,7 @@
       "id": "16",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_54240853ab145f25/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_54240853ab145f25/download",
       "packageId": "pkg_54240853ab145f25"
     },
     {
@@ -184,7 +184,7 @@
       "id": "17",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_860f351105aedb26/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_860f351105aedb26/download",
       "packageId": "pkg_860f351105aedb26"
     },
     {
@@ -194,7 +194,7 @@
       "id": "18",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_43293f2afbcdfd46/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_43293f2afbcdfd46/download",
       "packageId": "pkg_43293f2afbcdfd46"
     },
     {
@@ -204,7 +204,7 @@
       "id": "19",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_6ce2e744fbd98874/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_6ce2e744fbd98874/download",
       "packageId": "pkg_6ce2e744fbd98874"
     },
     {
@@ -214,7 +214,7 @@
       "id": "20",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_022be722617b7680/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_022be722617b7680/download",
       "packageId": "pkg_022be722617b7680"
     },
     {
@@ -224,7 +224,7 @@
       "id": "21",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_d6c45d46ca57449a/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_d6c45d46ca57449a/download",
       "packageId": "pkg_d6c45d46ca57449a"
     },
     {
@@ -234,7 +234,7 @@
       "id": "22",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_766b4bed4a4b7b14/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_766b4bed4a4b7b14/download",
       "packageId": "pkg_766b4bed4a4b7b14"
     },
     {
@@ -244,7 +244,7 @@
       "id": "23",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_2e19518dc98a14f5/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_2e19518dc98a14f5/download",
       "packageId": "pkg_2e19518dc98a14f5"
     },
     {
@@ -254,7 +254,7 @@
       "id": "24",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_89b3f87c8e91b664/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_89b3f87c8e91b664/download",
       "packageId": "pkg_89b3f87c8e91b664"
     },
     {
@@ -264,7 +264,7 @@
       "id": "25",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_fb832c895ae84faa/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_fb832c895ae84faa/download",
       "packageId": "pkg_fb832c895ae84faa"
     },
     {
@@ -274,7 +274,7 @@
       "id": "26",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_c7f0c0ba1c90b407/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_c7f0c0ba1c90b407/download",
       "packageId": "pkg_c7f0c0ba1c90b407"
     },
     {
@@ -284,7 +284,7 @@
       "id": "27",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_74482b1ded45f08e/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_74482b1ded45f08e/download",
       "packageId": "pkg_74482b1ded45f08e"
     },
     {
@@ -294,7 +294,7 @@
       "id": "28",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_8a361521e058b1f6/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_8a361521e058b1f6/download",
       "packageId": "pkg_8a361521e058b1f6"
     },
     {
@@ -304,7 +304,7 @@
       "id": "29",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_8a361521e058b1f6/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_8a361521e058b1f6/download",
       "packageId": "pkg_8a361521e058b1f6"
     },
     {
@@ -314,7 +314,7 @@
       "id": "30",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_8a361521e058b1f6/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_8a361521e058b1f6/download",
       "packageId": "pkg_8a361521e058b1f6"
     },
     {
@@ -324,7 +324,7 @@
       "id": "31",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_8a361521e058b1f6/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_8a361521e058b1f6/download",
       "packageId": "pkg_8a361521e058b1f6"
     },
     {
@@ -334,7 +334,7 @@
       "id": "32",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_8a361521e058b1f6/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_8a361521e058b1f6/download",
       "packageId": "pkg_8a361521e058b1f6"
     },
     {
@@ -344,7 +344,7 @@
       "id": "33",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_8a361521e058b1f6/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_8a361521e058b1f6/download",
       "packageId": "pkg_8a361521e058b1f6"
     },
     {
@@ -354,7 +354,7 @@
       "id": "34",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_756c7fd9d8600f9b/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_756c7fd9d8600f9b/download",
       "packageId": "pkg_756c7fd9d8600f9b"
     },
     {
@@ -364,7 +364,7 @@
       "id": "35",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_b5dc5524a1dd7de9/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_b5dc5524a1dd7de9/download",
       "packageId": "pkg_b5dc5524a1dd7de9"
     },
     {
@@ -374,7 +374,7 @@
       "id": "36",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_c0ad655f9d037f97/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_c0ad655f9d037f97/download",
       "packageId": "pkg_c0ad655f9d037f97"
     },
     {
@@ -384,7 +384,7 @@
       "id": "37",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_992d31af4714d1d6/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_992d31af4714d1d6/download",
       "packageId": "pkg_992d31af4714d1d6"
     },
     {
@@ -394,7 +394,7 @@
       "id": "38",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_14bf30fc64dc2809/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_14bf30fc64dc2809/download",
       "packageId": "pkg_14bf30fc64dc2809"
     },
     {
@@ -404,7 +404,7 @@
       "id": "39",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_57f4d18d74122135/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_57f4d18d74122135/download",
       "packageId": "pkg_57f4d18d74122135"
     },
     {
@@ -424,7 +424,7 @@
       "id": "41",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_e77bf66824043483/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_e77bf66824043483/download",
       "packageId": "pkg_e77bf66824043483"
     },
     {
@@ -434,7 +434,7 @@
       "id": "42",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_b035ad51ead901b6/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_b035ad51ead901b6/download",
       "packageId": "pkg_b035ad51ead901b6"
     },
     {
@@ -445,7 +445,7 @@
       "role": "doctor",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_b819d0ae84fe45b8/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_b819d0ae84fe45b8/download",
       "packageId": "pkg_b819d0ae84fe45b8"
     },
     {
@@ -456,7 +456,7 @@
       "role": "doctor",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_a1fd5bb011df7bb7/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_a1fd5bb011df7bb7/download",
       "packageId": "pkg_a1fd5bb011df7bb7"
     },
     {
@@ -466,7 +466,7 @@
       "role": "helper",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_a8de67682fb63ab1/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_a8de67682fb63ab1/download",
       "packageId": "pkg_a8de67682fb63ab1"
     }
   ],
@@ -476,11 +476,11 @@
       "package": "xyx-reader",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_2259ae062928bed5/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_2259ae062928bed5/download",
       "skillIds": [
         "02"
       ],
-      "sha256": "34ddfb509b9151ce73dcff2a0340ec10ad50f36450defe805697881b58478024",
+      "sha256": "e3a47b9ae507eda430f502898d17ce6320f6f4b6518ed4ac0e61358bee2da821",
       "sizeBytes": 2451,
       "buildKind": "blueprint",
       "latest": false
@@ -490,11 +490,11 @@
       "package": "xyx-story",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_6d6483911de8c003/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_6d6483911de8c003/download",
       "skillIds": [
         "03"
       ],
-      "sha256": "8179e171bed25055c6a05a9eb5c0fb4fcdd0e63c1bb0516291c538c8beb726d4",
+      "sha256": "92c56da5a7cfff905173ab884ebe990598ed49d8bc8bc22aba7e192fa479c7e4",
       "sizeBytes": 2407,
       "buildKind": "blueprint",
       "latest": false
@@ -504,11 +504,11 @@
       "package": "xyx-echo",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_a505620fa6086cf6/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_a505620fa6086cf6/download",
       "skillIds": [
         "04"
       ],
-      "sha256": "c7a956a9b888b93e4ba49c7592271bfa82e6ecc3109a0359b36ee8e0937262ff",
+      "sha256": "e61bab45a505e31a835e05df5865a808be97034e7748b2572489ff2643eab9d3",
       "sizeBytes": 2442,
       "buildKind": "blueprint",
       "latest": false
@@ -518,11 +518,11 @@
       "package": "xyx-lens",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_a5028e21f28dfbfa/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_a5028e21f28dfbfa/download",
       "skillIds": [
         "05"
       ],
-      "sha256": "49405edaad82425be226b124af1d40bfdb4c2878b46721030e12da381615e970",
+      "sha256": "5ba7ae26a6ba30c9762a00f29aa6abc032974076ae13e52cf4cfb9b4249a5686",
       "sizeBytes": 2520,
       "buildKind": "blueprint",
       "latest": false
@@ -532,11 +532,11 @@
       "package": "xyx-humanizer",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_ca3fc293fc13b486/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_ca3fc293fc13b486/download",
       "skillIds": [
         "06"
       ],
-      "sha256": "8672d3f85156b7a685813288aa2c97821e64a62f45bba8378377e64388cd1e29",
+      "sha256": "fba0d9abd0436a45bc52a1bcd3a2b002d547c4e3fb10ce8b7f5c5549d7f8a102",
       "sizeBytes": 2485,
       "buildKind": "blueprint",
       "latest": false
@@ -546,11 +546,11 @@
       "package": "xyx-researcher",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_b9ed7143fcb0f2bf/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_b9ed7143fcb0f2bf/download",
       "skillIds": [
         "07"
       ],
-      "sha256": "b2ac98d0fc3623a398962cad4dee6c969a434853d0f342afaa17ebf83f7c07bc",
+      "sha256": "5e1e551ce4051039afb4ccd7948267b09a9ed6b66aa8566a583f38a56a4f39e1",
       "sizeBytes": 2490,
       "buildKind": "blueprint",
       "latest": false
@@ -560,11 +560,11 @@
       "package": "xyx-writer",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_73ee19f108959256/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_73ee19f108959256/download",
       "skillIds": [
         "08"
       ],
-      "sha256": "54ab940b23b9d77a592cbe6f1de11ee1eb8bde0d521a49d80e369a3316c542a1",
+      "sha256": "7c8c9efad75d167fdfad1bfb2448aef65685a4696f1d5c2d57eac1c245d442b9",
       "sizeBytes": 2467,
       "buildKind": "blueprint",
       "latest": false
@@ -574,11 +574,11 @@
       "package": "xyx-translator",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_1f5b8b45e637c008/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_1f5b8b45e637c008/download",
       "skillIds": [
         "09"
       ],
-      "sha256": "d45d3a9f2666392cb56b1b53e17ecc2f054ed06f8f6af011f825ecdc86632ce0",
+      "sha256": "317d8998b90a1ca1080de5fca0b93a9dae10ec76f0a9f17a7e6e2d15aacfa5e1",
       "sizeBytes": 2514,
       "buildKind": "blueprint",
       "latest": false
@@ -588,11 +588,11 @@
       "package": "xyx-adwriter",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_59f04c027fe4858c/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_59f04c027fe4858c/download",
       "skillIds": [
         "10"
       ],
-      "sha256": "84eec250b3b33ddf6ea49e33392becfa9ca5adb314836d43e9461e7b6952103a",
+      "sha256": "281231f5358caa27945bf5982f2868124d5aca242d718769b8966691c0f9e433",
       "sizeBytes": 2541,
       "buildKind": "blueprint",
       "latest": false
@@ -602,11 +602,11 @@
       "package": "xyx-cards",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_7fef4df63bbc34ef/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_7fef4df63bbc34ef/download",
       "skillIds": [
         "11"
       ],
-      "sha256": "f6fc20e6620ee76ed7f9be558707b73fd4646aca7c134a675531d4da013a7b11",
+      "sha256": "d37e0228ec2e7a4fec1f5a5211cb69f09164b54e51d5603347c208c2967a8b4b",
       "sizeBytes": 2557,
       "buildKind": "blueprint",
       "latest": false
@@ -616,11 +616,11 @@
       "package": "xyx-onepage",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_95b87591ef7128fb/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_95b87591ef7128fb/download",
       "skillIds": [
         "12"
       ],
-      "sha256": "a342a8e781af36eedbf440b58a21384f88eceaf0cbc29a3f4d8b3543b0687690",
+      "sha256": "31b7eddab04eeae0d99e185916f9d571bd9aea4d7e17ae94a5ab1a62f0cd3613",
       "sizeBytes": 2480,
       "buildKind": "blueprint",
       "latest": false
@@ -630,11 +630,11 @@
       "package": "xyx-comic",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_fc7d33a6b1d893f0/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_fc7d33a6b1d893f0/download",
       "skillIds": [
         "13"
       ],
-      "sha256": "5e9c300875a09551f631ad0ce0af94b04628dc99ebf2030c1121a2b93b53c0b0",
+      "sha256": "32577827565a4fcb4f4489563d078c8176cf92588e511501e1688325d0f812e1",
       "sizeBytes": 2480,
       "buildKind": "blueprint",
       "latest": false
@@ -644,11 +644,11 @@
       "package": "xyx-illustrator",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_0439106a3d9de3bd/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_0439106a3d9de3bd/download",
       "skillIds": [
         "14"
       ],
-      "sha256": "5c77c026e7d1a88c6b47ccd84fc2999ba44c024bc94851728b9ae42fbb118695",
+      "sha256": "cd72d4eda70ed96a2b7dd323f1310b719d9ef753199831dbff8ef9c30ec3b5b4",
       "sizeBytes": 2462,
       "buildKind": "blueprint",
       "latest": false
@@ -658,11 +658,11 @@
       "package": "xyx-poster",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_97de84fa4da60955/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_97de84fa4da60955/download",
       "skillIds": [
         "15"
       ],
-      "sha256": "b42d76dd7fc9cc5ee1a32af5d1f684a906b4d516ea74776a1d9a85dc406c804c",
+      "sha256": "ae8b9524dae260b746486b71b428f5577af3501a1786305df2998adf46233044",
       "sizeBytes": 2512,
       "buildKind": "blueprint",
       "latest": false
@@ -672,7 +672,7 @@
       "package": "xyx-brand",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_54240853ab145f25/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_54240853ab145f25/download",
       "skillIds": [
         "16"
       ],
@@ -686,11 +686,11 @@
       "package": "xyx-product-photo",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_860f351105aedb26/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_860f351105aedb26/download",
       "skillIds": [
         "17"
       ],
-      "sha256": "fe1549fce120e9bb5704ccfbae863160555d52838f257923b02cb68adb0c6c03",
+      "sha256": "409dc51c707495e95dfdcbe2e9497644d9d1d03952775584789887b4261b7ba2",
       "sizeBytes": 2582,
       "buildKind": "blueprint",
       "latest": false
@@ -700,11 +700,11 @@
       "package": "xyx-character",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_43293f2afbcdfd46/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_43293f2afbcdfd46/download",
       "skillIds": [
         "18"
       ],
-      "sha256": "5d28defa3f63022e6c3b02b87ad5c8f0ada59feee5231df326f38a0b6ae3874e",
+      "sha256": "055d9adf07b7d3a2ab1538eddfb32e2542c1b04fd160a28f203acd9fa32ce819",
       "sizeBytes": 2517,
       "buildKind": "blueprint",
       "latest": false
@@ -714,11 +714,11 @@
       "package": "xyx-retouch",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_6ce2e744fbd98874/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_6ce2e744fbd98874/download",
       "skillIds": [
         "19"
       ],
-      "sha256": "8fbbca6d58259cc4ba0405afe3816a8e8efbd5c9a3c1fe39eea39e1dddd74c01",
+      "sha256": "05333a0fb776a8d38f7a66234bdba532f2293c1b175358dd07756957ced853fb",
       "sizeBytes": 2513,
       "buildKind": "blueprint",
       "latest": false
@@ -728,11 +728,11 @@
       "package": "xyx-charts",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_022be722617b7680/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_022be722617b7680/download",
       "skillIds": [
         "20"
       ],
-      "sha256": "de8abee68096715dfbcc14a95ef05bd685192b6b442795189ef1dba1dd02c8a3",
+      "sha256": "add16bf5b9a49424421a24ecde3ab81eb583dd20c804cabb2c3e9b6aedb1aff6",
       "sizeBytes": 2376,
       "buildKind": "blueprint",
       "latest": false
@@ -742,11 +742,11 @@
       "package": "xyx-shot-translator",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_d6c45d46ca57449a/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_d6c45d46ca57449a/download",
       "skillIds": [
         "21"
       ],
-      "sha256": "9d21b9345efebd9c09a294105767ac3a882f637848539cdf7048a602bf78deb3",
+      "sha256": "cb5b61503ff78af46579058ada3e8a5e66a0d0fad6e00ab24da3b1e4d419291f",
       "sizeBytes": 2567,
       "buildKind": "blueprint",
       "latest": false
@@ -756,11 +756,11 @@
       "package": "xyx-drama-director",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_766b4bed4a4b7b14/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_766b4bed4a4b7b14/download",
       "skillIds": [
         "22"
       ],
-      "sha256": "89921dc1b6c805877632e1b6bea03289852e9ffa04d6e4f50c7a41928705210d",
+      "sha256": "fd55069ff2b177e14980a2b535f2302ec6a8a26214061dc92942e61ade8c31b9",
       "sizeBytes": 2565,
       "buildKind": "blueprint",
       "latest": false
@@ -770,11 +770,11 @@
       "package": "xyx-motion-director",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_2e19518dc98a14f5/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_2e19518dc98a14f5/download",
       "skillIds": [
         "23"
       ],
-      "sha256": "1b8ae4cd0a5951441bb423253a03500b3b2f46bdd0e99e75e400b9b73ba12acf",
+      "sha256": "75e5f35de733eb05e2e2eb10b9c49c7a503d650d7c390670468078d6e413b52a",
       "sizeBytes": 2613,
       "buildKind": "blueprint",
       "latest": false
@@ -784,11 +784,11 @@
       "package": "xyx-digital-presenter",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_89b3f87c8e91b664/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_89b3f87c8e91b664/download",
       "skillIds": [
         "24"
       ],
-      "sha256": "800db8e617c138610b86c99cacf9f8957356008c86c77ad2b7544b0c96a9e957",
+      "sha256": "90beafabb9144b59d35491f46a130abbe10078b56077bde3f9fae6df5260d1f5",
       "sizeBytes": 2529,
       "buildKind": "blueprint",
       "latest": false
@@ -798,11 +798,11 @@
       "package": "xyx-video-editor",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_fb832c895ae84faa/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_fb832c895ae84faa/download",
       "skillIds": [
         "25"
       ],
-      "sha256": "e44d3800a5c5f37a0f3bbe97d854de398b7feb1e28b5e0598120ef7f0fe189e6",
+      "sha256": "7d50cd5a50c791e2fb3ac64aca4dcd17c189321b06914fb4ab8cdc8fe7f489e6",
       "sizeBytes": 2553,
       "buildKind": "blueprint",
       "latest": false
@@ -812,11 +812,11 @@
       "package": "xyx-highlight",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_c7f0c0ba1c90b407/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_c7f0c0ba1c90b407/download",
       "skillIds": [
         "26"
       ],
-      "sha256": "f72bb32d2a537330e7feca7e95cd590c7a237862948c20317449d097c09ad053",
+      "sha256": "43398cf10fb7b43c920a9fa130951e13a5f4845f20c577fc3c98c6d4b8be0db9",
       "sizeBytes": 2587,
       "buildKind": "blueprint",
       "latest": false
@@ -826,11 +826,11 @@
       "package": "xyx-video-localizer",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_74482b1ded45f08e/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_74482b1ded45f08e/download",
       "skillIds": [
         "27"
       ],
-      "sha256": "b6c100b8cc36ca06d118a4b41b1af835c2033346d0d6eac7e4b1d8a2cccfe669",
+      "sha256": "0920205129f0c0a39a6e72da4a7fbac4075ad379422af2e6894eb2375c7a441e",
       "sizeBytes": 2594,
       "buildKind": "blueprint",
       "latest": false
@@ -840,7 +840,7 @@
       "package": "xyx-audio-studio",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_8a361521e058b1f6/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_8a361521e058b1f6/download",
       "skillIds": [
         "28",
         "29",
@@ -849,7 +849,7 @@
         "32",
         "33"
       ],
-      "sha256": "14353e25b1fe9217bb8b1b8f8788a2e95e5ee512e579843c60ab669dd3432fe3",
+      "sha256": "423f6d0d06626e23a2f58013a314e1f526616d023d27a111946aea3a91cadad6",
       "sizeBytes": 4929,
       "buildKind": "blueprint",
       "latest": false
@@ -859,11 +859,11 @@
       "package": "xyx-ppt-master",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_756c7fd9d8600f9b/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_756c7fd9d8600f9b/download",
       "skillIds": [
         "34"
       ],
-      "sha256": "958aaccb62c1891bba885a73d6d372f61698f7e42672cfbd1afba289a020e999",
+      "sha256": "eb8cb03ceffb7b479cf0bfebaff586a0b3b0b1b15254da45ed85fc421735b30d",
       "sizeBytes": 2517,
       "buildKind": "blueprint",
       "latest": false
@@ -873,11 +873,11 @@
       "package": "xyx-coursekit",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_b5dc5524a1dd7de9/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_b5dc5524a1dd7de9/download",
       "skillIds": [
         "35"
       ],
-      "sha256": "f27de96a165d1e3bb07395739b815baac670b7eccd3b51ad7c0af304e3919d0f",
+      "sha256": "cd2bd2511e6e6a7494e6b67a3aef62d24ae5bb88a4f8a44bf2d6c8df238d0cb3",
       "sizeBytes": 2544,
       "buildKind": "blueprint",
       "latest": false
@@ -887,11 +887,11 @@
       "package": "xyx-interactive",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_c0ad655f9d037f97/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_c0ad655f9d037f97/download",
       "skillIds": [
         "36"
       ],
-      "sha256": "42040574d107153362827a4aa1695efe61e94040b276971ed49559ea9a7ac39e",
+      "sha256": "2aea6c7c11f1cefdfe907859ecbb7ba69c5912664720121b7aa0db1138b3ec60",
       "sizeBytes": 2690,
       "buildKind": "blueprint",
       "latest": false
@@ -901,11 +901,11 @@
       "package": "xyx-generative-art",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_992d31af4714d1d6/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_992d31af4714d1d6/download",
       "skillIds": [
         "37"
       ],
-      "sha256": "1d5006aae9a5c9b6e142e357f9d10f660d8eff451733f2a4de7fcabefbcfc48e",
+      "sha256": "4a1b5cb0a49084a5d3faddb8005603cd4a2185654dbeae94532e56cc948c8ae8",
       "sizeBytes": 2640,
       "buildKind": "blueprint",
       "latest": false
@@ -915,11 +915,11 @@
       "package": "xyx-wechat-layout",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_14bf30fc64dc2809/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_14bf30fc64dc2809/download",
       "skillIds": [
         "38"
       ],
-      "sha256": "64b2c4e9dae2631a5382a2c4727860e920cc2f2fccbcfc051d9e49135abe1a36",
+      "sha256": "fa672b7fcb8c4cd084b42a8ad8d939491a3958d8307fa77879deb3f98a4960c5",
       "sizeBytes": 2568,
       "buildKind": "blueprint",
       "latest": false
@@ -929,11 +929,11 @@
       "package": "xyx-ad-risk-reviewer",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_57f4d18d74122135/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_57f4d18d74122135/download",
       "skillIds": [
         "39"
       ],
-      "sha256": "96a9a3d6fdd2a3b625591250eec2f07ec5e40c762ab3b0c3455891a02a95db27",
+      "sha256": "8b99258b2670bb89cc277cba04d759a150fd9244507efc04c1378e3627cd8a50",
       "sizeBytes": 2674,
       "buildKind": "blueprint",
       "latest": false
@@ -943,11 +943,11 @@
       "package": "xyx-landing-editor",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_e77bf66824043483/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_e77bf66824043483/download",
       "skillIds": [
         "41"
       ],
-      "sha256": "3b83a906aee573508e31ad5685e9e2c206d4dab78da1b7143c3b4ebe42ebec4a",
+      "sha256": "1a5a06280ae727803e90d5ee7db66727379eb4ed1daaca6e6efd707f0847baf5",
       "sizeBytes": 2720,
       "buildKind": "blueprint",
       "latest": false
@@ -957,11 +957,11 @@
       "package": "xyx-grounded-support",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_b035ad51ead901b6/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_b035ad51ead901b6/download",
       "skillIds": [
         "42"
       ],
-      "sha256": "6ddc0e00586cfd5a8f61db5c0cbd677d1d865bc1590706d44ebbc662e4eb2caa",
+      "sha256": "8a34133607c44a5c12ec37a5e816a287aa1b43f3498c7f03f03eb867822ffdbc",
       "sizeBytes": 2636,
       "buildKind": "blueprint",
       "latest": false
@@ -971,7 +971,7 @@
       "package": "xyx-track-doctor",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_b819d0ae84fe45b8/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_b819d0ae84fe45b8/download",
       "skillIds": [
         "D01"
       ],
@@ -985,7 +985,7 @@
       "package": "xyx-copy-doctor",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_a1fd5bb011df7bb7/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_a1fd5bb011df7bb7/download",
       "skillIds": [
         "D02"
       ],
@@ -999,7 +999,7 @@
       "package": "xyx-help",
       "version": "1.0",
       "releasedAt": "2026-12-18",
-      "downloadUrl": "http://127.0.0.1:0/s/pkg_a8de67682fb63ab1/download",
+      "downloadUrl": "http://127.0.0.1:8790/s/pkg_a8de67682fb63ab1/download",
       "skillIds": [
         "helper"
       ],

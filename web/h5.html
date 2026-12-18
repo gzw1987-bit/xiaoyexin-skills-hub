@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="theme-color" content="#FFF9EF">
+  <meta name="description" content="小野心 · 创作桌搭 H5：面向 25–40 岁女性的 42 间温暖 AI 灵感工坊，一键复制并前往 WorkBuddy 使用。">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <title>小野心 · 创作桌搭 H5</title>
+  <link rel="stylesheet" href="assets/tokens.css">
+  <link rel="stylesheet" href="assets/h5.css">
+</head>
+<body class="h5-body">
+  <div class="h5-shell">
+    <!-- 顶部吸顶栏 -->
+    <header class="h5-topbar">
+      <div class="h5-topbar-row">
+        <a class="h5-brand" href="h5.html">
+          <img src="favicon.svg" alt="" width="30" height="30">
+          <span>
+            <strong>小野心 · 创作桌搭</strong>
+            <small id="h5Greeting">午后好 · 慢慢挑</small>
+          </span>
+        </a>
+        <div class="h5-top-actions">
+          <button type="button" class="h5-icon-btn" id="h5SearchToggle" aria-label="搜索工坊">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          </button>
+          <a class="h5-mini-link" href="compass.html">罗盘</a>
+          <a class="h5-mini-link" href="graph.html">星图</a>
+        </div>
+      </div>
+
+      <!-- 折叠式检索条 -->
+      <form class="h5-search-wrap" id="h5SearchForm" hidden role="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input id="h5SearchInput" type="search" placeholder="搜场景、工坊名或编号（如：小红书、16、播客）" autocomplete="off">
+        <button type="button" class="h5-search-clear" id="h5SearchClear" hidden>清空</button>
+      </form>
+
+      <!-- 横向滑动亚麻章节标签 -->
+      <nav class="h5-tabs" id="h5Tabs" role="tablist" aria-label="工坊篇章"></nav>
+    </header>
+
+    <!-- 主内容区 -->
+    <main class="h5-main" id="h5Main" aria-live="polite"></main>
+
+    <!-- 底部柔和版权与探针状态 -->
+    <footer class="h5-foot">
+      <p id="h5ProbeNote">正在同步最新版本…</p>
+      <p><a href="index.html">切换桌面端完整书桌版 →</a></p>
+    </footer>
+
+    <!-- 底部单手拇指操作栏 -->
+    <div class="h5-dock">
+      <button type="button" class="h5-dock-basket" id="h5BasketBtn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M5 11h14l-1.5 8.5a2 2 0 0 1-2 1.5h-7a2 2 0 0 1-2-1.5L5 11z"/><path d="M9 11l3-6 3 6"/></svg>
+        <span>灵感篮</span>
+        <b id="h5BasketCount">0</b>
+      </button>
+      <button type="button" class="h5-dock-go" id="h5GoWorkbuddyAll">
+        一键复制并去 WorkBuddy ↗
+      </button>
+    </div>
+  </div>
+
+  <!-- 底部抽屉 1：我的灵感篮 -->
+  <div class="h5-mask" id="h5BasketMask" hidden></div>
+  <section class="h5-sheet" id="h5BasketSheet" role="dialog" aria-modal="true" aria-labelledby="h5BasketTitle" hidden>
+    <div class="sheet-handle"></div>
+    <div class="sheet-head">
+      <h2 id="h5BasketTitle">我的灵感篮</h2>
+      <button type="button" class="sheet-close" data-close-sheets aria-label="关闭">×</button>
+    </div>
+    <div class="sheet-scroll" id="h5BasketList"></div>
+    <div class="sheet-foot">
+      <p class="sheet-dedupe" id="h5DedupeNote" hidden></p>
+      <button type="button" class="btn-warm-full" id="h5BasketGoBtn">复制全部口令并前往 WorkBuddy ↗</button>
+      <div class="sheet-foot-row">
+        <span id="h5BasketSummary">已选 0 间</span>
+        <button type="button" class="text-btn" id="h5ClearBasketBtn">清空灵感篮</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 底部抽屉 2：前往 WorkBuddy 小程序安装引导 -->
+  <div class="h5-mask" id="h5WbMask" hidden></div>
+  <section class="h5-sheet h5-wb-sheet" id="h5WbSheet" role="dialog" aria-modal="true" aria-labelledby="h5WbTitle" hidden>
+    <div class="sheet-handle"></div>
+    <div class="sheet-head">
+      <h2 id="h5WbTitle">前往 WorkBuddy 安装使用</h2>
+      <button type="button" class="sheet-close" data-close-sheets aria-label="关闭">×</button>
+    </div>
+    <div class="sheet-scroll" id="h5WbBody"></div>
+  </section>
+
+  <div class="h5-toast" id="h5Toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/fallback-data.js"></script>
+  <script src="assets/h5.js"></script>
+</body>
+</html>

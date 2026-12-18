@@ -194,6 +194,23 @@ class TestXiaoYeXinEndToEnd(unittest.TestCase):
             self.assertGreaterEqual(len(d2_doc["clicheHits"]), 3)
             self.assertEqual(len(d2_doc["suggestedAngles"]), 3)
 
+    def test_06_h5_mobile_route_and_workbuddy_config(self) -> None:
+        with urllib.request.urlopen(f"{self.base_url}/h5", timeout=5) as resp:
+            self.assertEqual(resp.status, 200)
+            html = resp.read().decode("utf-8")
+        self.assertIn("WorkBuddy", html)
+        self.assertIn("assets/h5.js", html)
+
+        with urllib.request.urlopen(f"{self.base_url}/config/workbuddy.json", timeout=5) as resp:
+            self.assertEqual(resp.status, 200)
+            wb = json.loads(resp.read().decode("utf-8"))
+        self.assertEqual(wb["schemaVersion"], 1)
+        self.assertEqual(wb["appName"], "WorkBuddy")
+        self.assertGreaterEqual(len(wb.get("guideSteps", [])), 3)
+
+        fallback_js = (ROOT / "web" / "assets" / "fallback-data.js").read_text(encoding="utf-8")
+        self.assertIn('"workbuddy":', fallback_js)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -3,6 +3,7 @@
 
 路由：
 - GET  /                                       -> web/index.html
+- GET  /h5      | /h5.html                     -> web/h5.html（移动端 H5 + WorkBuddy 引导）
 - GET  /compass | /compass.html                -> web/compass.html
 - GET  /graph   | /graph.html                  -> web/graph.html
 - GET  /config/<file>.json                     -> config/<file>.json
@@ -115,6 +116,8 @@ class XiaoYeXinHandler(SimpleHTTPRequestHandler):
             self.path = "/compass.html"
         elif path in ("/graph", "/skills/graph"):
             self.path = "/graph.html"
+        elif path in ("/h5", "/mobile"):
+            self.path = "/h5.html"
         elif path in ("/skills", "/"):
             self.path = "/index.html"
 
@@ -139,7 +142,8 @@ def main() -> int:
     args = parser.parse_args()
     srv = create_server(args.host, args.port)
     print(f"小野心门户已启动：http://{args.host}:{args.port}/")
-    print(f"  - 灵感工坊目录：http://{args.host}:{args.port}/")
+    print(f"  - 桌面创作桌搭：http://{args.host}:{args.port}/")
+    print(f"  - 手机 H5 版 ：http://{args.host}:{args.port}/h5.html")
     print(f"  - 六维跃迁罗盘：http://{args.host}:{args.port}/compass.html")
     print(f"  - 技能赋能星图：http://{args.host}:{args.port}/graph.html")
     print(f"  - 权威探针 API：http://{args.host}:{args.port}/api/series/xiaoyexin-42/manifest")
