@@ -35,7 +35,27 @@ python3 -m unittest discover -s tests -v
 
 > 注意：跑完 `unittest` 后需再次执行带真实公网 `--base-url` 的 `build_series.py`，确保 `dist/manifest.json` 与 `web/assets/fallback-data.js` 中的下载链接为正式 HTTPS 地址。
 
-## 3. 验收标准
+## 3. 正式线上架构与一键更新（已上线）
+
+- **线上永久入口**：
+  - 手机 H5 版：`https://xyx.gezhengwen.com/h5.html`（短链 `https://xyx.gezhengwen.com/h5`）
+  - 桌面创作桌搭：`https://xyx.gezhengwen.com/`
+  - 六维跃迁罗盘：`https://xyx.gezhengwen.com/compass.html`
+  - 技能赋能星图：`https://xyx.gezhengwen.com/graph.html`
+- **托管组合**：阿里云 DNS（`gezhengwen.com` → `xyx CNAME gzw1987-bit.github.io`）+ GitHub Pages（`gzw1987-bit/xiaoyexin-skills-hub` `gh-pages` 分支 + 自动 Let's Encrypt HTTPS）。
+- **避坑经验（2026-12-18 实测）**：
+  1. 阿里云国内大陆 ECS（如杭州 `8.136.138.244`）在域名未完成 ICP 备案前会对 80/443 拦截返回 `Non-compliance ICP Filing`；使用海外静态托管（GitHub Pages）+ 阿里云子域名 CNAME 可免备案当天获得正式 HTTPS。
+  2. 手机热点 + 本地代理环境下不要依赖 `cloudflared` 临时隧道（代理节点切换会导致 Fake-IP 断链报 `Error 1033`）。
+  3. 微信 WebView 中 `navigator.clipboard.writeText` 可能偶发挂起阻塞，必须先同步展开 WorkBuddy 弹层再异步执行带超时竞速与 `execCommand('copy')` 兜底的剪贴板写入；同时在 H5 首页保留常驻小程序码卡片，保证零点击也能肉眼看到。
+- **后续改完代码一键更新线上站点**：
+  ```bash
+  cd /home/gezhengewen/projects/xiaoyexin-skills-hub
+  python3 runtime/scripts/build_pages.py --domain xyx.gezhengwen.com
+  cd dist/gh-pages && git init -b gh-pages && git add -A && git commit -m "deploy: update" \
+    && git push --force https://github.com/gzw1987-bit/xiaoyexin-skills-hub.git gh-pages:gh-pages && rm -rf .git
+  ```
+
+## 4. 验收标准
 
 - [ ] 微信内打开 `https://你的公网域名/h5` 或 `/h5.html`，390px 视口无横向滚动条、控制台零报错。
 - [ ] 点击任意工坊「去 WorkBuddy 安装使用 ↗」，剪贴板自动写入 HTTPS 安装口令，弹层清晰展示口令预览与小程序码。
