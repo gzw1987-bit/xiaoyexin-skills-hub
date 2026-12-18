@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>小野心 XiaoYeXin · 独立女性AI创作工坊</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600&amp;family=Noto+Serif+SC:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-primary-container": "#fffbff",
+            "on-tertiary-container": "#fffbff",
+            "surface-bright": "#fff9ef",
+            "surface-variant": "#e7e2d9",
+            "surface-container": "#f3ede4",
+            "outline": "#88726c",
+            "error-container": "#ffdad6",
+            "on-primary": "#ffffff",
+            "on-tertiary-fixed-variant": "#504535",
+            "inverse-primary": "#ffb59f",
+            "surface-dim": "#dfd9d1",
+            "background": "#fff9ef",
+            "tertiary-fixed-dim": "#d5c4af",
+            "on-secondary-fixed-variant": "#2c4d3d",
+            "tertiary-fixed": "#f2e0ca",
+            "secondary-fixed-dim": "#aacfb9",
+            "surface-tint": "#97472e",
+            "on-background": "#1d1b16",
+            "on-tertiary-fixed": "#231a0d",
+            "secondary-fixed": "#c5ebd4",
+            "surface-container-high": "#ede7df",
+            "on-tertiary": "#ffffff",
+            "primary-fixed-dim": "#ffb59f",
+            "on-secondary-fixed": "#002113",
+            "secondary": "#436654",
+            "inverse-surface": "#32302a",
+            "error": "#ba1a1a",
+            "on-primary-fixed-variant": "#793019",
+            "surface-container-lowest": "#ffffff",
+            "tertiary-container": "#807260",
+            "on-secondary": "#ffffff",
+            "surface-container-highest": "#e7e2d9",
+            "tertiary": "#675a49",
+            "primary-fixed": "#ffdbd0",
+            "surface": "#fff9ef",
+            "on-error": "#ffffff",
+            "on-surface-variant": "#55433e",
+            "primary": "#94452c",
+            "on-primary-fixed": "#3a0a00",
+            "secondary-container": "#c2e9d2",
+            "surface-container-low": "#f9f3ea",
+            "on-error-container": "#93000a",
+            "primary-container": "#b35c41",
+            "on-surface": "#1d1b16",
+            "outline-variant": "#dbc1ba",
+            "on-secondary-container": "#476a58",
+            "inverse-on-surface": "#f6f0e7"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-md": "1rem",
+            "space-xs": "0.25rem",
+            "space-sm": "0.5rem",
+            "gutter": "1.25rem",
+            "space-lg": "1.5rem",
+            "margin": "1.5rem",
+            "space-xl": "2.5rem"
+          },
+          "fontFamily": {
+            "display-lg-mobile": ["Noto Serif SC"],
+            "body-md": ["Noto Sans SC"],
+            "display-lg": ["Noto Serif SC"],
+            "headline-lg": ["Noto Serif SC"],
+            "headline-lg-mobile": ["Noto Serif SC"],
+            "label-lg": ["Noto Sans SC"],
+            "title-lg": ["Noto Sans SC"],
+            "headline-md": ["Noto Serif SC"],
+            "body-sm": ["Noto Sans SC"],
+            "label-md": ["Noto Sans SC"],
+            "headline-sm": ["Noto Serif SC"],
+            "body-lg": ["Noto Sans SC"],
+            "label-sm": ["Noto Sans SC"],
+            "title-md": ["Noto Sans SC"]
+          },
+          "fontSize": {
+            "display-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "body-md": ["14px", { "lineHeight": "22px", "fontWeight": "400" }],
+            "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+            "headline-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "600" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500" }],
+            "title-lg": ["18px", { "lineHeight": "26px", "fontWeight": "600" }],
+            "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+            "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "500" }],
+            "body-lg": ["16px", { "lineHeight": "26px", "fontWeight": "400" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+            "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "500" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .warm-shadow {
+      box-shadow: 0 12px 32px -4px rgba(59, 42, 34, 0.06), 0 4px 12px -2px rgba(59, 42, 34, 0.03);
+    }
+    .warm-shadow-sm {
+      box-shadow: 0 6px 20px -4px rgba(59, 42, 34, 0.05);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md text-body-md antialiased min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<header class="docked full-width top-0 sticky z-50 bg-surface/80 backdrop-blur-md dark:bg-inverse-surface/80 shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center w-full max-w-7xl mx-auto px-6 md:px-12 py-4">
+<a class="text-headline-md font-headline-md text-primary dark:text-inverse-primary tracking-tight" href="#">
+        小野心 XiaoYeXin
+      </a>
+<nav aria-label="主导航" class="hidden md:flex items-center gap-8">
+<a class="text-primary dark:text-inverse-primary font-label-lg text-label-lg border-b-2 border-primary dark:border-inverse-primary pb-1 hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">
+          42工坊
+        </a>
+<a class="text-on-surface-variant dark:text-surface-variant font-label-lg text-label-lg hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">
+          AI工具箱
+        </a>
+<a class="text-on-surface-variant dark:text-surface-variant font-label-lg text-label-lg hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">
+          创作指南
+        </a>
+<a class="text-on-surface-variant dark:text-surface-variant font-label-lg text-label-lg hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">
+          灵感社区
+        </a>
+</nav>
+<div class="flex items-center gap-3">
+<span class="hidden sm:inline-block font-label-lg text-label-lg text-on-surface-variant">
+          早安，创作者
+        </span>
+<div class="w-9 h-9 rounded-full overflow-hidden ring-2 ring-primary-fixed bg-tertiary-fixed shrink-0">
+<img alt="创作者头像" class="w-full h-full object-cover" data-alt="A serene, warm editorial portrait of a 30-year-old East Asian woman creator in a sunlit afternoon studio, wearing a soft oat-linen shirt, bathed in gentle golden window light. The palette echoes warm cream, terracotta, and eucalyptus sage, evoking calm confidence and Kinfolk magazine aesthetics." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAP0S32aVZlf94E2qLCzI74sdTx3TI4seJbWHzypCliXYg2W8lUmfUEoquYZZS1mWFLlbcGEZuCMmzMP1U5pxuhPbs13x9821mFGtly5TyS0fuUJmXFCMghrhNfaWQqSqe-wJ9iMHVR73a6notfck-ZxlYztg5xGJpTTyPBF0BtCfQGyieptp10W4_kLQ59xByoZw2H0wEHcayb1Zq4m1KWxvw1nXAQIImtoyoRgLj0bDvW88epnQtHjs1Ekf2DBUQ"/>
+</div>
+</div>
+</div>
+</header>
+<!-- Main Asymmetric 2-Column Living Studio -->
+<main class="flex-1 w-full max-w-7xl mx-auto px-6 md:px-12 py-8">
+<div class="flex flex-col lg:flex-row gap-8 items-start">
+<!-- Left Sidebar (34% width on desktop, warm oat-linen surface) -->
+<aside class="w-full lg:w-[34%] bg-surface-container-low rounded-[20px] p-6 lg:p-7 warm-shadow flex flex-col gap-6 border border-outline-variant/30">
+<!-- Brand Mark & Greeting -->
+<div class="space-y-3">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-md text-label-md">
+<span class="material-symbols-outlined text-[16px]" data-icon="spa">spa</span>
+<span>小野心 · 午后客厅</span>
+</div>
+<h1 class="font-headline-md text-headline-md text-on-surface leading-snug">
+            午后好，今天想把哪件小事做好？
+          </h1>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            不必急着完成全部，选一个此刻最贴近你心境的起点。
+          </p>
+</div>
+<!-- 4 Selectable Mood State Cards -->
+<div aria-label="今日创作心境" class="flex flex-col gap-3" role="radiogroup">
+<button class="mood-card group w-full text-left p-4 rounded-xl bg-surface-container-lowest border border-outline-variant/30 hover:border-primary/40 transition-all duration-200 flex items-center gap-3.5" type="button">
+<span class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center text-on-surface-variant shrink-0">
+<span class="material-symbols-outlined text-[20px]" data-icon="explore">explore</span>
+</span>
+<span class="font-title-md text-title-md text-on-surface">有点迷茫，想先定方向</span>
+</button>
+<button class="mood-card group w-full text-left p-4 rounded-xl bg-surface-container-lowest border border-outline-variant/30 hover:border-primary/40 transition-all duration-200 flex items-center gap-3.5" type="button">
+<span class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center text-on-surface-variant shrink-0">
+<span class="material-symbols-outlined text-[20px]" data-icon="edit_note">edit_note</span>
+</span>
+<span class="font-title-md text-title-md text-on-surface">有了想法，想写成好文章</span>
+</button>
+<button aria-pressed="true" class="mood-card active-mood group w-full text-left p-4 rounded-xl bg-primary-fixed border border-primary/25 warm-shadow-sm transition-all duration-200 flex items-center gap-3.5" type="button">
+<span class="w-9 h-9 rounded-lg bg-surface-container-lowest flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[20px]" data-icon="palette" style="font-variation-settings: 'FILL' 1;">palette</span>
+</span>
+<span class="font-title-md text-title-md text-on-primary-fixed">想让主页变好看有质感</span>
+</button>
+<button class="mood-card group w-full text-left p-4 rounded-xl bg-surface-container-lowest border border-outline-variant/30 hover:border-primary/40 transition-all duration-200 flex items-center gap-3.5" type="button">
+<span class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center text-on-surface-variant shrink-0">
+<span class="material-symbols-outlined text-[20px]" data-icon="volunteer_activism">volunteer_activism</span>
+</span>
+<span class="font-title-md text-title-md text-on-surface">准备体面变现与收款</span>
+</button>
+</div>
+<!-- Cozy Bottom Basket Card -->
+<div class="mt-2 p-5 rounded-xl bg-tertiary-fixed/70 border border-outline-variant/30 flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<span class="font-title-md text-title-md text-on-surface">我的今日桌搭 (已选 3 间)</span>
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]" data-icon="inventory_2">inventory_2</span>
+</div>
+<div class="flex flex-wrap gap-2">
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-lowest text-on-surface font-label-md text-label-md border border-outline-variant/30">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+              01 个人定位教练
+            </span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-lowest text-on-surface font-label-md text-label-md border border-outline-variant/30">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+              16 品牌审美管家
+            </span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-lowest text-on-surface font-label-md text-label-md border border-outline-variant/30">
+<span class="w-1.5 h-1.5 rounded-full bg-outline"></span>
+              11 小红书图文坊
+            </span>
+</div>
+<button class="w-full py-3 px-4 rounded-xl bg-primary text-on-primary font-label-lg text-label-lg hover:bg-primary-container active:scale-[0.98] transition-all duration-200 flex items-center justify-center gap-2 warm-shadow-sm" onclick="showToast('已将 3 间工坊的完整提示词打包复制到剪贴板')" type="button">
+<span class="material-symbols-outlined text-[18px]" data-icon="content_copy">content_copy</span>
+<span>一键打包复制全部命令</span>
+</button>
+</div>
+</aside>
+<!-- Right Focus Canvas (66% width on desktop) -->
+<section class="w-full lg:w-[66%] flex flex-col gap-7">
+<!-- 1. Top Curated 3-Step Gentle Recipe Path Card -->
+<div class="bg-surface-container-lowest rounded-[20px] p-6 lg:p-7 warm-shadow border border-outline-variant/25">
+<div class="flex flex-wrap items-center justify-between gap-3 mb-6">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-primary text-[22px]" data-icon="route">route</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">
+                今日推荐 3 步轻链路 · 约 20 分钟
+              </h2>
+</div>
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-md text-label-md">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+              进行中 · 第 2 步
+            </span>
+</div>
+<!-- 3 Connected Nodes with Dotted Golden Line -->
+<div class="relative flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-4 sm:gap-2">
+<!-- Dotted connecting line (desktop) -->
+<div class="hidden sm:block absolute top-1/2 left-12 right-12 -translate-y-1/2 border-t-2 border-dotted border-tertiary-fixed-dim z-0"></div>
+<!-- Step 1: Completed (Sage) -->
+<div class="relative z-10 flex-1 flex items-center gap-3 p-3.5 rounded-xl bg-surface-container-low border border-secondary/20">
+<span class="w-8 h-8 rounded-full bg-secondary text-on-secondary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[18px]" data-icon="check">check</span>
+</span>
+<div>
+<div class="font-label-sm text-label-sm text-secondary">已完成</div>
+<div class="font-title-md text-title-md text-on-surface">01 个人定位教练</div>
+</div>
+</div>
+<!-- Step 2: Active (Roasted Apricot / Peach) -->
+<div class="relative z-10 flex-1 flex items-center gap-3 p-3.5 rounded-xl bg-primary-fixed border border-primary/30 warm-shadow-sm">
+<span class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center font-label-lg text-label-lg shrink-0">
+                2
+              </span>
+<div>
+<div class="font-label-sm text-label-sm text-primary">当前焦点</div>
+<div class="font-title-md text-title-md text-on-primary-fixed">16 品牌审美管家</div>
+</div>
+</div>
+<!-- Step 3: Upcoming -->
+<div class="relative z-10 flex-1 flex items-center gap-3 p-3.5 rounded-xl bg-surface-container-low border border-outline-variant/30 opacity-85">
+<span class="w-8 h-8 rounded-full bg-surface-variant text-on-surface-variant flex items-center justify-center font-label-lg text-label-lg shrink-0">
+                3
+              </span>
+<div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">下一步</div>
+<div class="font-title-md text-title-md text-on-surface-variant">11 小红书图文坊</div>
+</div>
+</div>
+</div>
+</div>
+<!-- 2. Middle Spacious Spotlight Showcase Card -->
+<article class="bg-surface-container-lowest rounded-[20px] p-6 lg:p-8 warm-shadow border border-outline-variant/25 grid grid-cols-1 md:grid-cols-12 gap-7 items-center">
+<!-- Left: Moodboard Image -->
+<div class="md:col-span-5">
+<div class="aspect-[3/4] w-full rounded-xl overflow-hidden bg-surface-container-low">
+<img alt="16 品牌审美管家陶瓷色卡情绪板" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrCKJMFtMG8lq6JJYVSaXzMCUxBasJAqyYpGku350N0xsyCAK03IgWC-HxXrVxfWXfwBsngt3cMsvdPGJLnCzUSTZYZr5vGxrvjAF6tcZCGZFtl0EY9lEemS6INCJmXYs7SjIc6MrZt67xRkE8n2NiG4O_-f_mB-kY-Fqf1Pno-pyoOCvsjhjoBsk5rCEJtiGq0eE_a6Z2U7WQpF3ALlW892x-55jAURM5QGgz1gXWRkbw"/>
+</div>
+</div>
+<!-- Right: Editorial Details & Actions -->
+<div class="md:col-span-7 flex flex-col gap-5">
+<div class="space-y-2.5">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-md text-label-md">
+<span class="material-symbols-outlined text-[15px]" data-icon="auto_awesome">auto_awesome</span>
+                审美与视觉 · v1.3
+              </span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+                16 品牌审美管家
+              </h2>
+</div>
+<!-- Warm Color Swatches Row -->
+<div class="flex items-center gap-3">
+<span class="font-label-md text-label-md text-on-surface-variant">推荐色盘</span>
+<div class="flex items-center gap-2">
+<span class="w-6 h-6 rounded-full bg-surface border border-outline-variant/50" title="#FFF9EF 暖乳白"></span>
+<span class="w-6 h-6 rounded-full bg-primary-fixed border border-outline-variant/30" title="#FFDBD0 蜜桃腮红"></span>
+<span class="w-6 h-6 rounded-full bg-tertiary-fixed border border-outline-variant/30" title="#F2E0CA 蜂蜜黄油"></span>
+<span class="w-6 h-6 rounded-full bg-primary" title="#94452C 烤杏色"></span>
+<span class="w-6 h-6 rounded-full bg-secondary" title="#436654 尤加利鼠尾草"></span>
+</div>
+</div>
+<!-- Why Recommended Section -->
+<div class="p-4 rounded-xl bg-surface-container-low border border-outline-variant/25 space-y-1.5">
+<h3 class="font-title-md text-title-md text-on-surface">为什么此刻推荐它</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                不需要懂复杂的设计术语，只需告诉我你喜欢的器物、光线或杂志氛围，它就能为你梳理出一套克制、统一且耐看的个人视觉规范——让你的主页第一眼就让人安心停留。
+              </p>
+</div>
+<!-- Action Row -->
+<div class="flex flex-wrap items-center gap-3 pt-1">
+<button class="px-6 py-3 rounded-xl bg-primary text-on-primary font-label-lg text-label-lg hover:bg-primary-container active:scale-[0.98] transition-all duration-200 flex items-center gap-2 warm-shadow-sm" onclick="showToast('正在准备「16 品牌审美管家」工坊文件…')" type="button">
+<span class="material-symbols-outlined text-[18px]" data-icon="download">download</span>
+<span>立即下载工坊</span>
+</button>
+<button class="px-5 py-3 rounded-xl bg-tertiary-fixed text-on-tertiary-fixed font-label-lg text-label-lg hover:bg-tertiary-fixed-dim/60 active:scale-[0.98] transition-all duration-200 flex items-center gap-2" onclick="showToast('已复制「16 品牌审美管家」启动命令')" type="button">
+<span class="material-symbols-outlined text-[18px]" data-icon="content_copy">content_copy</span>
+<span>复制命令</span>
+</button>
+</div>
+</div>
+</article>
+<!-- 3. Bottom Horizontal Row of 3 Gentle Companion Workshop Chips/Cards -->
+<div class="space-y-3">
+<div class="flex items-center justify-between">
+<h3 class="font-title-lg text-title-lg text-on-surface">温柔伴随工坊</h3>
+<span class="font-label-md text-label-md text-on-surface-variant">可随时加入你的今日桌搭</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+<button class="group text-left p-4 rounded-xl bg-surface-container-lowest border border-outline-variant/25 hover:border-primary/40 warm-shadow-sm transition-all duration-200 flex items-center justify-between gap-3" onclick="showToast('已将「08 播客逐字稿炼金术」加入今日桌搭')" type="button">
+<div class="flex items-center gap-3">
+<span class="w-9 h-9 rounded-lg bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed-variant shrink-0">
+<span class="material-symbols-outlined text-[18px]" data-icon="mic">mic</span>
+</span>
+<span class="font-title-md text-title-md text-on-surface">08 播客逐字稿炼金术</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary text-[18px]" data-icon="add">add</span>
+</button>
+<button class="group text-left p-4 rounded-xl bg-surface-container-lowest border border-outline-variant/25 hover:border-primary/40 warm-shadow-sm transition-all duration-200 flex items-center justify-between gap-3" onclick="showToast('已将「12 电子手账排版师」加入今日桌搭')" type="button">
+<div class="flex items-center gap-3">
+<span class="w-9 h-9 rounded-lg bg-primary-fixed flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[18px]" data-icon="menu_book">menu_book</span>
+</span>
+<span class="font-title-md text-title-md text-on-surface">12 电子手账排版师</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary text-[18px]" data-icon="add">add</span>
+</button>
+<button class="group text-left p-4 rounded-xl bg-surface-container-lowest border border-outline-variant/25 hover:border-primary/40 warm-shadow-sm transition-all duration-200 flex items-center justify-between gap-3" onclick="showToast('已将「24 温柔变现报价单」加入今日桌搭')" type="button">
+<div class="flex items-center gap-3">
+<span class="w-9 h-9 rounded-lg bg-secondary-fixed flex items-center justify-center text-secondary shrink-0">
+<span class="material-symbols-outlined text-[18px]" data-icon="receipt_long">receipt_long</span>
+</span>
+<span class="font-title-md text-title-md text-on-surface">24 温柔变现报价单</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary text-[18px]" data-icon="add">add</span>
+</button>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- Footer -->
+<footer class="docked full-width bg-surface-container-low dark:bg-inverse-surface mt-12">
+<div class="flex flex-col md:flex-row justify-between items-center w-full max-w-7xl mx-auto px-6 md:px-12 py-8 gap-4">
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant">
+        © 2025 小野心 XiaoYeXin · 独立女性AI创作工坊
+      </p>
+<div class="flex flex-wrap items-center gap-6">
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">使用条款</a>
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">隐私政策</a>
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">联系我们</a>
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">更新日志</a>
+</div>
+</div>
+</footer>
+<!-- Gentle Toast Notification -->
+<div class="fixed bottom-6 right-6 z-50 pointer-events-none opacity-0 translate-y-2 transition-all duration-300" id="toast">
+<div class="px-5 py-3 rounded-xl bg-inverse-surface text-inverse-on-surface font-label-lg text-label-lg warm-shadow flex items-center gap-2.5">
+<span class="material-symbols-outlined text-secondary-fixed text-[18px]" data-icon="check_circle">check_circle</span>
+<span id="toast-message">操作成功</span>
+</div>
+</div>
+<script>
+    // Mood card selection interaction
+    const moodCards = document.querySelectorAll('.mood-card');
+    moodCards.forEach(card => {
+      card.addEventListener('click', () => {
+        moodCards.forEach(c => {
+          c.classList.remove('bg-primary-fixed', 'border-primary/25', 'warm-shadow-sm', 'active-mood');
+          c.classList.add('bg-surface-container-lowest', 'border-outline-variant/30');
+          c.setAttribute('aria-pressed', 'false');
+        });
+        card.classList.remove('bg-surface-container-lowest', 'border-outline-variant/30');
+        card.classList.add('bg-primary-fixed', 'border-primary/25', 'warm-shadow-sm', 'active-mood');
+        card.setAttribute('aria-pressed', 'true');
+      });
+    });
+
+    // Toast feedback
+    let toastTimer;
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      const toastMessage = document.getElementById('toast-message');
+      toastMessage.textContent = message;
+      toast.classList.remove('opacity-0', 'translate-y-2');
+      toast.classList.add('opacity-100', 'translate-y-0');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.remove('opacity-100', 'translate-y-0');
+        toast.classList.add('opacity-0', 'translate-y-2');
+      }, 2600);
+    }
+  </script>
+</body></html>

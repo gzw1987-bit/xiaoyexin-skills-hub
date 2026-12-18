@@ -1,0 +1,310 @@
+{
+  "schemaVersion": 2,
+  "title": "小野心 · 三大内容增长板块",
+  "usageTip": "看成品挑配方，一键自动复制口令，长按进 WorkBuddy 微信小程序粘贴即装",
+  "pillars": [
+    {
+      "id": "persona",
+      "numeral": "一",
+      "name": "人设内容",
+      "shortName": "人设内容",
+      "badge": "人设与信任 · 4 套现成配方",
+      "goal": "立住你是谁，让读者一眼记住并信任你",
+      "coverSubtitle": "从专属配色主页、真人感专栏到治愈播客，发哪里都像同一个高级品牌",
+      "coverImage": "assets/editorial/pillar-1-persona.jpg",
+      "featuredId": "16",
+      "featuredReason": "先把配色、字体和封面调性定死，发任何内容都像同一个高级品牌。",
+      "recipes": [
+        {
+          "id": "persona-brand-home",
+          "scenarioTag": "高辨识度主页",
+          "title": "高辨识度品牌主页配方",
+          "resultPromise": "一次锁死专属配色、字体、底纹肌理与 IP 形象，全平台主页高级统一。",
+          "specimenType": "brand-home",
+          "specimenLabel": "成品样张 · 统一视觉主页 + 品牌色卡",
+          "backdrop": "assets/editorial/pillar-1-persona.jpg",
+          "combo": [
+            { "id": "16", "step": "定配色字体" },
+            { "id": "18", "step": "锁形象三视图" },
+            { "id": "37", "step": "出专属底纹" }
+          ]
+        },
+        {
+          "id": "persona-column-essay",
+          "scenarioTag": "真人感深度长文",
+          "title": "真人感公众号专栏配方",
+          "resultPromise": "把零散感悟写成有温度的代表作，洗掉生硬 AI 腔，一键排成疏朗克制的版面。",
+          "specimenType": "column-essay",
+          "specimenLabel": "成品样张 · 去 AI 味公众号深度专栏",
+          "backdrop": "assets/editorial/recipe-xhs-editorial.jpg",
+          "combo": [
+            { "id": "08", "step": "搭骨架成文" },
+            { "id": "06", "step": "洗掉 AI 腔" },
+            { "id": "38", "step": "公众号排版" }
+          ]
+        },
+        {
+          "id": "persona-podcast-show",
+          "scenarioTag": "治愈双人播客",
+          "title": "温暖双人播客与金句卡",
+          "resultPromise": "把日常录音或文章变成有来有回的双人治愈播客音频，顺手提炼访谈高光金句。",
+          "specimenType": "podcast-show",
+          "specimenLabel": "成品样张 · 双人播客音频 + 访谈金句卡",
+          "backdrop": "assets/editorial/recipe-video-reel.jpg",
+          "combo": [
+            { "id": "32", "step": "录音转精校稿" },
+            { "id": "33", "step": "生成双人播客" },
+            { "id": "03", "step": "提炼人物金句" }
+          ]
+        },
+        {
+          "id": "persona-track-audit",
+          "scenarioTag": "定位与变现体检",
+          "title": "赛道变现体检与数据图解",
+          "resultPromise": "先倒推账号靠什么体面赚钱、砍掉无效人设，再用一手出处和高级图表立住专业度。",
+          "specimenType": "track-audit",
+          "specimenLabel": "成品样张 · 变现路径体检单 + 数据美学图",
+          "backdrop": "assets/editorial/pillar-1-persona.jpg",
+          "combo": [
+            { "id": "D01", "step": "倒推变现路径" },
+            { "id": "07", "step": "查清一手出处" },
+            { "id": "20", "step": "画高级统计图" }
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "title": "定位与视觉调性",
+          "skillIds": ["01", "D01", "16", "18"]
+        },
+        {
+          "title": "个人观点与深度专栏",
+          "skillIds": ["08", "06", "02", "03", "07", "14", "38"]
+        },
+        {
+          "title": "亲密播客与审美资产",
+          "skillIds": ["33", "32", "37", "20", "09"]
+        }
+      ]
+    },
+    {
+      "id": "traffic",
+      "numeral": "二",
+      "name": "流量内容",
+      "shortName": "流量内容",
+      "badge": "爆款与涨粉 · 4 套现成配方",
+      "goal": "抓准前 3 秒与高收藏形式，让同频的人刷到你",
+      "coverSubtitle": "小红书高收藏多图笔记、9:16 黄金钩子竖屏切片与沉浸式温润配音",
+      "coverImage": "assets/editorial/pillar-2-traffic.jpg",
+      "featuredId": "11",
+      "featuredReason": "把写好的文字直接拆成 6–9 张呼吸感小红书图文卡，收藏率最高。",
+      "recipes": [
+        {
+          "id": "traffic-xhs-carousel",
+          "scenarioTag": "小红书高收藏图文",
+          "title": "小红书高收藏多图笔记",
+          "resultPromise": "把长文或碎碎念一键拆成 6–9 张呼吸感封面、一图流清单与四格治愈轻漫画。",
+          "specimenType": "xhs-carousel",
+          "specimenLabel": "成品样张 · 6–9 张小红书杂志感图文卡",
+          "backdrop": "assets/editorial/recipe-xhs-editorial.jpg",
+          "combo": [
+            { "id": "11", "step": "拆 6–9 张图文" },
+            { "id": "12", "step": "浓缩一图清单" },
+            { "id": "13", "step": "配四格轻条漫" }
+          ]
+        },
+        {
+          "id": "traffic-short-reel",
+          "scenarioTag": "9:16 爆款竖屏",
+          "title": "9:16 黄金钩子竖屏切片",
+          "resultPromise": "拆解对标爆款前 3 秒留人节奏，从长视频切出高光竖屏，自动剪掉口误气口与废话。",
+          "specimenType": "short-reel",
+          "specimenLabel": "成品样张 · 9:16 黄金钩子竖屏成片",
+          "backdrop": "assets/editorial/recipe-video-reel.jpg",
+          "combo": [
+            { "id": "05", "step": "拆前 3 秒节奏" },
+            { "id": "26", "step": "切 9:16 竖屏" },
+            { "id": "25", "step": "剪除卡壳废话" }
+          ]
+        },
+        {
+          "id": "traffic-hook-rescue",
+          "scenarioTag": "救活平淡稿",
+          "title": "评论区挖选题与开口抢救",
+          "resultPromise": "从评论区挖出读者最痛的话题，体检平淡初稿，改出 3 组让人停下手指的真人开头。",
+          "specimenType": "hook-rescue",
+          "specimenLabel": "成品样张 · 3 组高点击率爆款开头改稿",
+          "backdrop": "assets/editorial/pillar-2-traffic.jpg",
+          "combo": [
+            { "id": "04", "step": "挖评论区痛点" },
+            { "id": "D02", "step": "抢救前 3 秒开头" },
+            { "id": "06", "step": "润色真人语感" }
+          ]
+        },
+        {
+          "id": "traffic-healing-voice",
+          "scenarioTag": "温润配音与白噪音",
+          "title": "沉浸式温润配音与白噪音",
+          "resultPromise": "装 1 次解锁整间声音工作室：净除底噪，配上温润旁白、原创背景乐与翻书落雨声。",
+          "specimenType": "healing-voice",
+          "specimenLabel": "成品样张 · 温润人声 + 定制配乐多轨成片",
+          "backdrop": "assets/editorial/recipe-video-reel.jpg",
+          "combo": [
+            { "id": "28", "step": "温润自然旁白" },
+            { "id": "29", "step": "定制氛围 BGM" },
+            { "id": "30", "step": "补白噪音与降噪" }
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "title": "爆款选题与前 3 秒钩子",
+          "skillIds": ["D02", "04", "05"]
+        },
+        {
+          "title": "高赞高收藏图文",
+          "skillIds": ["11", "12", "13"]
+        },
+        {
+          "title": "吸睛短视频与多平台切片",
+          "skillIds": ["25", "26", "21", "22", "24", "27"]
+        },
+        {
+          "title": "氛围配音与声音美化（装 1 次解锁全部）",
+          "skillIds": ["28", "29", "30", "31"]
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "numeral": "三",
+      "name": "带货内容",
+      "shortName": "带货内容",
+      "badge": "种草与变现 · 4 套现成配方",
+      "goal": "把流量体面转化成收入，交付扎实不踩违规线",
+      "coverSubtitle": "不逼单不硬广，把好物静物大片、7 段式成交页与高客单课程做体面",
+      "coverImage": "assets/editorial/pillar-3-commerce.jpg",
+      "featuredId": "41",
+      "featuredReason": "不靠逼单焦虑，用真实证据把产品/课程写成高转化成交长页。",
+      "recipes": [
+        {
+          "id": "commerce-product-photo",
+          "scenarioTag": "商品大片与软种草",
+          "title": "好物静物大片与软种草",
+          "resultPromise": "手机实拍也能规划出杂志级静物光影，精修且锁死 Logo 零变形，配齐自然软种草文案。",
+          "specimenType": "product-photo",
+          "specimenLabel": "成品样张 · 杂志级商品图 + 软种草笔记",
+          "backdrop": "assets/editorial/recipe-product-studio.jpg",
+          "combo": [
+            { "id": "17", "step": "规划棚拍光影" },
+            { "id": "19", "step": "精修锁死 Logo" },
+            { "id": "10", "step": "写不硬广种草稿" }
+          ]
+        },
+        {
+          "id": "commerce-landing-page",
+          "scenarioTag": "高转化成交长页",
+          "title": "7 段式成交长页与发售海报",
+          "resultPromise": "不靠倒计时逼单，用真实证据编排 7 段式高转化详情页，同步出齐发售海报与合规体检。",
+          "specimenType": "landing-page",
+          "specimenLabel": "成品样张 · 7 段式成交长页 + 发售海报",
+          "backdrop": "assets/editorial/pillar-3-commerce.jpg",
+          "combo": [
+            { "id": "41", "step": "编排 7 段成交页" },
+            { "id": "15", "step": "出发售邀请海报" },
+            { "id": "39", "step": "扫清违规极限词" }
+          ]
+        },
+        {
+          "id": "commerce-course-kit",
+          "scenarioTag": "高客单课件交付",
+          "title": "高客单课程 PPT 与互动交付",
+          "resultPromise": "把课程提纲做成随时能改字的高定 PPT，同步出齐学员作业纸与可点击的自测小工具。",
+          "specimenType": "course-kit",
+          "specimenLabel": "成品样张 · 16:9 高定课件 + 练习册 + 测评卡",
+          "backdrop": "assets/editorial/pillar-1-persona.jpg",
+          "combo": [
+            { "id": "34", "step": "出可改字高级 PPT" },
+            { "id": "35", "step": "出教案与作业纸" },
+            { "id": "36", "step": "做互动自测工具" }
+          ]
+        },
+        {
+          "id": "commerce-demo-support",
+          "scenarioTag": "产品演示与私域答疑",
+          "title": "产品聚光演示与私域温柔助教",
+          "resultPromise": "把服务或产品做成带聚光引导的质感演示片，私域咨询按手册温柔答疑，退改自动转本人。",
+          "specimenType": "demo-support",
+          "specimenLabel": "成品样张 · 聚光演示短片 + 私域答疑卡片",
+          "backdrop": "assets/editorial/pillar-3-commerce.jpg",
+          "combo": [
+            { "id": "23", "step": "做聚光演示短片" },
+            { "id": "42", "step": "私域有据自动答疑" },
+            { "id": "39", "step": "承诺话术合规把关" }
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "title": "种草脚本与商品视觉",
+          "skillIds": ["10", "17", "19", "40"]
+        },
+        {
+          "title": "成交页与发售物料",
+          "skillIds": ["41", "15", "23"]
+        },
+        {
+          "title": "高客单交付与私域承接",
+          "skillIds": ["34", "35", "36", "39", "42"]
+        }
+      ]
+    }
+  ],
+  "plainSummaries": {
+    "help": "帮你挑该装哪几个、随时查更新升级",
+    "01": "理清经历与边界，定好第一阶段定位",
+    "02": "把书里好观点提炼成带出处的谈资卡",
+    "03": "从长访谈里提炼动人转折与原话金句",
+    "04": "从评论区挖出读者最关心的爆款选题",
+    "05": "拆解对标爆款视频第几秒留人怎么借",
+    "06": "洗掉 AI 腔和汇报味，像真人自然开口",
+    "07": "交叉查清事实与一手出处，开口不翻车",
+    "08": "把零散素材写成有温度的深度代表作",
+    "09": "把文章和字幕地道精译成英文出海",
+    "10": "写出高级不硬广的种草与轻剧情带货稿",
+    "11": "长文一键拆成多张高收藏小红书图文",
+    "12": "复杂干货浓缩成一张高收藏路线图",
+    "13": "把日常感悟画成角色统一的四格条漫",
+    "14": "给深度长文配齐风格统一的杂志插图",
+    "15": "沙龙、直播、新课发售单页邀请海报",
+    "16": "一次定好专属配色与字体，全平台统一",
+    "17": "用手机实拍规划高级商品白底与氛围图",
+    "18": "锁定原创 IP 形象三视图，多期不走形",
+    "19": "照片精修调色，锁死品牌 Logo 零变形",
+    "20": "用真实数据画出克制高级的统计图表",
+    "21": "把画面想象写成专业镜头与生视频词",
+    "22": "从故事核到逐场分镜，拍出剧情短片",
+    "23": "把产品录屏做成带聚光引导的演示片",
+    "24": "不想化妆出镜时，用本人授权分身口播",
+    "25": "删掉口误卡壳和废话，剪出流畅口播片",
+    "26": "从长对谈直播里切出 9:16 爆款竖屏",
+    "27": "给中文视频配双语字幕与海外版配音",
+    "28": "生成温润自然的旁白，告别生硬播音腔",
+    "29": "按视频情绪起伏定制不撞曲的背景乐",
+    "30": "补齐雨声、翻书、落杯等沉浸白噪音",
+    "31": "清掉录音底噪与咖啡馆杂音，人声干净",
+    "32": "长录音转成区分说话人与时间码的底稿",
+    "33": "把长文改编成温暖有来回的双人播客",
+    "34": "把课程提纲做成可随时改字的高级 PPT",
+    "35": "一份底稿同步出教案、作业纸与评分表",
+    "36": "做成读者可点可测的计算器或自测页",
+    "37": "生成专属丝绸水纹与几何品牌肌理底图",
+    "38": "长文一键排成疏朗克制的公众号版面",
+    "39": "发前扫清极限词与违规承诺，保护账号",
+    "40": "对接外部选品数据看清价格带与差评",
+    "41": "用真实证据编排 7 段式高转化成交页",
+    "42": "按确认手册自动答疑，退改及时转本人",
+    "D01": "倒推账号靠什么赚钱，砍掉无效人设",
+    "D02": "体检前 3 秒钩子与切口，救活平淡稿"
+  }
+}

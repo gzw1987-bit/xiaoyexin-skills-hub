@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "appName": "WorkBuddy",
+  "appSubtitle": "腾讯 WorkBuddy AI 助手小程序",
+  "miniProgramQrImage": "assets/workbuddy-qr.png",
+  "qrSetupHint": "已内置 WorkBuddy 官方微信小程序码（430×430 PNG），手机微信内长按图片即可直接识别进入。",
+  "urlSchemeOrShortLink": "",
+  "openLaunchWeapp": {
+    "enabled": false,
+    "username": "",
+    "path": "pages/index/index",
+    "jsSdkSignEndpoint": "/api/wechat/jssdk-sign"
+  },
+  "guideSteps": [
+    "安装口令已自动复制到手机剪贴板",
+    "长按上方 WorkBuddy 小程序码，1 秒进入小程序",
+    "在 WorkBuddy 对话框长按粘贴并发送，AI 会自动帮你装好"
+  ]
+}
