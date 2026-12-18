@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="小野心 · 手账工具桌：面向 25–40 岁独立女性创作者的 42 间温暖 AI 灵感工坊手账。">
+  <meta name="description" content="小野心 · 创作桌搭：面向 25–40 岁独立女性创作者的 42 间温暖 AI 灵感工坊自由组合台。">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <title>小野心 · 手账工具桌 | 42 间灵感工坊</title>
+  <title>小野心 · 创作桌搭 | 42 间灵感工坊</title>
   <link rel="stylesheet" href="assets/tokens.css">
   <link rel="stylesheet" href="assets/portal.css">
   <link rel="stylesheet" href="assets/journal.css">
@@ -17,8 +17,8 @@
       <a class="desk-brand" href="index.html" id="brandHomeLink">
         <img src="favicon.svg" alt="" width="38" height="38">
         <span class="desk-brand-text">
-          <strong>小野心 · 手账工具桌</strong>
-          <small>42 间灵感工坊 · 独立女性 AI 创作台</small>
+          <strong>小野心 · 创作桌搭</strong>
+          <small>42 间灵感工坊 · 自由搭配你的 AI 创作流</small>
         </span>
       </a>
 
@@ -37,7 +37,7 @@
             <path d="M5 11h14l-1.5 8.5a2 2 0 0 1-2 1.5h-7a2 2 0 0 1-2-1.5L5 11z"/>
             <path d="M9 11l3-6 3 6"/>
           </svg>
-          <span>我的文具篮</span>
+          <span>我的灵感篮</span>
           <span class="basket-count" id="basketCount">0</span>
         </button>
       </div>
@@ -47,7 +47,7 @@
   <!-- 实体手账书桌主舞台 -->
   <main class="desk-stage">
     <!-- 顶部 8 只亚麻标签文件夹（封面午后心境速选 + 7 大篇章） -->
-    <nav class="folder-tabs-row" id="folderTabs" role="tablist" aria-label="手账文件夹篇章"></nav>
+    <nav class="folder-tabs-row" id="folderTabs" role="tablist" aria-label="创作桌搭篇章"></nav>
 
     <!-- 活页手账本外壳 -->
     <div class="binder-shell">
@@ -86,17 +86,17 @@
     </section>
 
     <footer class="desk-footer">
-      <span>小野心 XiaoYeXin · 温暖而笃定的女性 AI 创作手账（42 间工坊 + 2 间主理人诊断室 + 领路管家）</span>
+      <span>小野心 · 创作桌搭（42 间灵感工坊 + 2 间主理人诊断室 + 领路管家）</span>
       <span>数据与事实仍由主理人亲自确认 · 实时探针自动同步</span>
     </footer>
   </main>
 
-  <!-- 滑出式「我的文具篮」一键打包抽屉 -->
+  <!-- 滑出式「我的灵感篮」一键打包抽屉 -->
   <div class="basket-backdrop" id="basketBackdrop" hidden></div>
   <aside class="basket-drawer" id="basketDrawer" role="dialog" aria-modal="true" aria-labelledby="basketDrawerTitle" hidden>
     <div class="drawer-head">
-      <h2 id="basketDrawerTitle">我的今日文具篮</h2>
-      <button type="button" class="drawer-close-btn" id="basketCloseBtn" aria-label="关闭文具篮">×</button>
+      <h2 id="basketDrawerTitle">我的灵感篮</h2>
+      <button type="button" class="drawer-close-btn" id="basketCloseBtn" aria-label="关闭灵感篮">×</button>
     </div>
     <div class="drawer-list" id="basketList"></div>
     <div class="drawer-foot">
@@ -104,7 +104,7 @@
       <button type="button" class="btn-full-warm" id="copyAllBasketBtn">一键打包复制全部安装命令</button>
       <div class="drawer-foot-sub">
         <span id="basketSummary">已选 0 间工坊</span>
-        <button type="button" class="link-btn" id="clearBasketBtn">清空文具篮</button>
+        <button type="button" class="link-btn" id="clearBasketBtn">清空灵感篮</button>
       </div>
     </div>
   </aside>

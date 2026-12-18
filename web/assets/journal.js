@@ -1,4 +1,4 @@
-/* 小野心 · 手账工具桌（方案 C 实体手账文件夹 × 方案 A 午后心境速选与文具篮一键打包） */
+/* 小野心 · 创作桌搭（自由组合灵感工坊 × 午后心境速选 × 我的灵感篮一键打包） */
 (function () {
   'use strict';
 
@@ -258,10 +258,10 @@
     const idx = basketIds.indexOf(id);
     if (idx >= 0) {
       basketIds.splice(idx, 1);
-      showToast(`已从文具篮移出「${s.name}」`);
+      showToast(`已从灵感篮移出「${s.name}」`);
     } else {
       basketIds.push(id);
-      showToast(`已将「${s.name}」放入今日文具篮`);
+      showToast(`已将「${s.name}」收入我的灵感篮`);
     }
     saveBasket();
     updateBasketBadge(true);
@@ -282,7 +282,7 @@
     saveBasket();
     updateBasketBadge(true);
     renderCurrentSpread();
-    showToast(added ? `已为你收入 ${added} 间可下载工坊进文具篮` : '这几间工坊都在你的文具篮里啦');
+    showToast(added ? `已为你收入 ${added} 间可下载工坊进灵感篮` : '这几间工坊都在你的灵感篮里啦');
   }
 
   function buildBatchCommand(ids) {
@@ -355,7 +355,7 @@
     const verText = s._state === 'builtin' ? '核心基座' : s._state === 'referral' ? '外站合作位' : `v${s._version || '1.0'}`;
 
     const rightBtn = isOpen
-      ? `<button type="button" class="basket-add-btn ${inBasket ? 'is-in' : ''}" data-toggle-basket="${esc(s.id)}">${inBasket ? '✓ 已在篮中' : '+ 放入篮子'}</button>`
+      ? `<button type="button" class="basket-add-btn ${inBasket ? 'is-in' : ''}" data-toggle-basket="${esc(s.id)}">${inBasket ? '✓ 已在篮中' : '+ 收入灵感篮'}</button>`
       : `<a class="basket-add-btn" href="${esc(s.actionHref || 'compass.html')}" style="text-decoration:none">${s._state === 'builtin' ? '去六维罗盘 →' : '查看配置 →'}</a>`;
 
     const metaChips = [];
@@ -432,10 +432,10 @@
       <div class="mood-list">${moodBtns}</div>
       ${helper ? `
         <div class="sticky-note">
-          <div class="sticky-head">✦ 新手偷懒贴士 · 先装领路管家（${esc(helper.package)} v${esc(helper._version)}）</div>
-          <p class="sticky-body">不知道装哪个、或想一键检查本机 42 间工坊是不是最新版？先把「${esc(helper.name)}」放进文具篮，以后问它就够啦。</p>
+          <div class="sticky-head">✦ 新手偷懒便签 · 先装领路管家（${esc(helper.package)} v${esc(helper._version)}）</div>
+          <p class="sticky-body">不知道装哪个、或想一键检查本机 42 间工坊是不是最新版？先把「${esc(helper.name)}」收入灵感篮，以后问它就够啦。</p>
           <div class="sticky-actions">
-            <button type="button" class="basket-add-btn ${helpIn ? 'is-in' : ''}" data-toggle-basket="help">${helpIn ? '✓ 管家已在文具篮' : '+ 领路管家放入篮子'}</button>
+            <button type="button" class="basket-add-btn ${helpIn ? 'is-in' : ''}" data-toggle-basket="help">${helpIn ? '✓ 管家已在灵感篮' : '+ 领路管家收入灵感篮'}</button>
             ${helper._downloadUrl ? `<a class="tear-dl" href="${esc(helper._downloadUrl)}" download="${esc(helper.package)}.zip">直接下载管家 ↓</a>` : ''}
           </div>
         </div>` : ''}`;
@@ -467,7 +467,7 @@
       <div class="recipe-panel">
         <div class="recipe-head">
           <h3>今日推荐 3 步轻链路 · ${esc(mood.duration)}</h3>
-          <button type="button" class="basket-add-btn" data-add-recipe="${esc(mood.steps.join(','))}">+ 整条链路收入文具篮</button>
+          <button type="button" class="basket-add-btn" data-add-recipe="${esc(mood.steps.join(','))}">+ 整条链路收入灵感篮</button>
         </div>
         <div class="recipe-steps">${stepsHtml}</div>
       </div>
@@ -501,7 +501,7 @@
           <div style="display:flex;gap:8px;flex-wrap:wrap">
             ${spotIsOpen && spot._downloadUrl
               ? `<a class="btn-primary" href="${esc(spot._downloadUrl)}" download="${esc(spot.package)}.zip">立即下载工坊 ↓</a>
-                 <button type="button" class="basket-add-btn ${spotIn ? 'is-in' : ''}" data-toggle-basket="${esc(spot.id)}">${spotIn ? '✓ 已在文具篮' : '+ 放入文具篮'}</button>`
+                 <button type="button" class="basket-add-btn ${spotIn ? 'is-in' : ''}" data-toggle-basket="${esc(spot.id)}">${spotIn ? '✓ 已在灵感篮' : '+ 收入灵感篮'}</button>`
               : `<a class="btn-primary is-sage" href="compass.html#dim-01">进入六维定位罗盘 →</a>`}
           </div>
           ${spotCmd ? `<button type="button" class="tear-copy-btn" data-copy-cmd="${esc(spotCmd)}">✂ 撕下复制命令</button>` : ''}
@@ -510,8 +510,8 @@
 
       <div class="quick-basket-bar">
         <div class="quick-basket-chips">
-          <strong style="font-size:12.5px;color:var(--xyx-ink)">我的今日桌搭：</strong>
-          ${basketChips || '<span style="font-size:12px;color:var(--xyx-ink-3)">还没有放入工坊，点上面「+ 放入文具篮」试试</span>'}
+          <strong style="font-size:12.5px;color:var(--xyx-ink)">我的灵感篮：</strong>
+          ${basketChips || '<span style="font-size:12px;color:var(--xyx-ink-3)">还没有放入工坊，点上面「+ 收入灵感篮」试试</span>'}
         </div>
         <button type="button" class="btn-primary" style="padding:7px 14px;font-size:12.5px" id="quickCopyBasketBtn">一键打包复制全部命令</button>
       </div>`;
@@ -547,11 +547,11 @@
       <p class="left-subtitle">${esc(group.desc)}</p>
 
       <div class="sticky-note">
-        <div class="sticky-head">✦ 主理人手写贴士</div>
+        <div class="sticky-head">✦ 主理人便签</div>
         <p class="sticky-body">${esc(meta.sticky)}</p>
         ${openIds.length ? `
           <div class="sticky-actions">
-            <button type="button" class="basket-add-btn" data-add-recipe="${esc(openIds.join(','))}">+ 本篇章全部可下载工坊收入篮中（${inCount}/${openIds.length}）</button>
+            <button type="button" class="basket-add-btn" data-add-recipe="${esc(openIds.join(','))}">+ 本篇章全部可下载工坊收入灵感篮（${inCount}/${openIds.length}）</button>
           </div>` : ''}
       </div>
 
@@ -559,7 +559,7 @@
 
       <div class="workflow-box">
         <div class="workflow-title">
-          <span>✦ 推荐创作动线 · 手账路线图</span>
+          <span>✦ 推荐桌搭动线</span>
           <a href="graph.html" style="font-size:12px;color:var(--xyx-primary)">完整 57 边星图 →</a>
         </div>
         <div class="workflow-map">${flowHtml}</div>
@@ -567,8 +567,8 @@
 
     document.getElementById('rightPage').innerHTML = `
       <div class="right-head">
-        <h3><span>📖 工坊索引卡 · Library Index</span></h3>
-        <span class="badge-sage">共 ${skills.length} 枚工具卡</span>
+        <h3><span>✦ 灵感卡片 · Workshop Index</span></h3>
+        <span class="badge-sage">共 ${skills.length} 间工坊</span>
       </div>
       <div class="index-list">
         ${skills.map(renderIndexCard).join('')}
@@ -595,13 +595,13 @@
         <span>SEARCH INDEX · 全书检索</span>
         <span>命中 ${hits.length} 枚</span>
       </div>
-      <h1 class="left-title">正在手账里找「${esc(searchQuery.trim())}」</h1>
-      <p class="left-subtitle">已为你扫描全部 42 间灵感工坊、2 间主理人诊断室与领路管家，直接挑趁手的放入文具篮吧。</p>
+      <h1 class="left-title">正在创作桌搭里找「${esc(searchQuery.trim())}」</h1>
+      <p class="left-subtitle">已为你扫描全部 42 间灵感工坊、2 间主理人诊断室与领路管家，直接挑趁手的收入灵感篮吧。</p>
       <div class="sticky-note">
-        <div class="sticky-head">✦ 检索小贴士</div>
+        <div class="sticky-head">✦ 检索小便签</div>
         <p class="sticky-body">可以搜场景词（如「小红书」「播客」「海报」「去班味」「变现」），也可以直接输入编号（如「16」「D01」）。</p>
         <div class="sticky-actions">
-          <button type="button" class="basket-add-btn" id="clearSearchInlineBtn">返回手账翻页视图</button>
+          <button type="button" class="basket-add-btn" id="clearSearchInlineBtn">返回创作桌搭视图</button>
         </div>
       </div>`;
 
@@ -633,7 +633,7 @@
     const copyBtn = document.getElementById('copyAllBasketBtn');
 
     if (!basketIds.length) {
-      listEl.innerHTML = '<p class="pack-banner" style="text-align:center;margin-top:24px">你的今日文具篮还是空的。<br>去手账里点任意工坊右上角「+ 放入篮子」，就能在这里一键打包复制安装命令哦。</p>';
+      listEl.innerHTML = '<p class="pack-banner" style="text-align:center;margin-top:24px">你的灵感篮还是空的。<br>点任意工坊右上角「+ 收入灵感篮」，就能在这里一键打包复制全部安装命令哦。</p>';
       summaryEl.textContent = '已选 0 间工坊';
       dedupeEl.hidden = true;
       copyBtn.disabled = true;
@@ -716,7 +716,7 @@
       st.textContent = `权威探针实时同步中 · 38 个活跃技能包就绪 · 数据日期 ${updated} · 最近核对 ${hm}${isManual ? '（已刷新）' : ''}`;
     } else {
       dot.classList.add('is-fallback');
-      st.textContent = `离线手账模式（内置快照 ${updated}）· 启动 runtime/scripts/serve.py 即可启用实时探针与本地下载`;
+      st.textContent = `离线桌搭模式（内置快照 ${updated}）· 启动 runtime/scripts/serve.py 即可启用实时探针与本地下载`;
     }
   }
 
@@ -821,7 +821,7 @@
     if (e.target.closest('#quickCopyBasketBtn') || e.target.closest('#copyAllBasketBtn')) {
       const batch = buildBatchCommand(basketIds);
       if (!batch.text) {
-        showToast('文具篮里还没有可下载的工坊哦');
+        showToast('灵感篮里还没有可下载的工坊哦');
         return;
       }
       copyText(batch.text, () => {
@@ -855,7 +855,7 @@
     saveBasket();
     renderBasketDrawer();
     renderCurrentSpread();
-    showToast('已清空今日文具篮');
+    showToast('已清空我的灵感篮');
   });
   document.getElementById('refreshProbeBtn').addEventListener('click', () => loadAll(true));
 
