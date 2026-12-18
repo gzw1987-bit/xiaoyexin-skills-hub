@@ -151,6 +151,8 @@ def build_all(base_url: str, download_layout: str = "server") -> dict:
     compass = json.loads((CONFIG_DIR / "compass.json").read_text(encoding="utf-8"))
     wb_path = CONFIG_DIR / "workbuddy.json"
     workbuddy = json.loads(wb_path.read_text(encoding="utf-8")) if wb_path.is_file() else {}
+    pillars_path = CONFIG_DIR / "pillars.json"
+    pillars = json.loads(pillars_path.read_text(encoding="utf-8")) if pillars_path.is_file() else {}
 
     # Sync latest catalog into xyx-help BEFORE packaging xyx-help!
     help_catalog_dst = SKILLS_SRC_DIR / "xyx-help" / "catalog" / "skills-42.json"
@@ -276,6 +278,7 @@ def build_all(base_url: str, download_layout: str = "server") -> dict:
         "compass": compass,
         "manifest": manifest,
         "workbuddy": workbuddy,
+        "pillars": pillars,
     }
     WEB_ASSETS_DIR.mkdir(parents=True, exist_ok=True)
     fallback_js = (

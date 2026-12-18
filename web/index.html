@@ -6,6 +6,11 @@
   <meta name="description" content="小野心 · 创作桌搭：面向 25–40 岁独立女性创作者的 42 间温暖 AI 灵感工坊自由组合台。">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <title>小野心 · 创作桌搭 | 42 间灵感工坊</title>
+  <script>
+    if (window.innerWidth <= 768 && !/[?&]desktop=1\b/.test(location.search)) {
+      location.replace('h5.html' + location.hash);
+    }
+  </script>
   <link rel="stylesheet" href="assets/tokens.css">
   <link rel="stylesheet" href="assets/portal.css">
   <link rel="stylesheet" href="assets/journal.css">

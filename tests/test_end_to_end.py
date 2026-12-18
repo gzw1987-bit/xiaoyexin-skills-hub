@@ -250,6 +250,22 @@ class TestXiaoYeXinEndToEnd(unittest.TestCase):
             # Restore port 0 build for isolation if anything runs after
             self.assertEqual(m["counts"]["packages"], 38)
 
+    def test_08_three_pillars_complete_42_plus_2_coverage(self) -> None:
+        with urllib.request.urlopen(f"{self.base_url}/config/pillars.json", timeout=5) as resp:
+            self.assertEqual(resp.status, 200)
+            p_doc = json.loads(resp.read().decode("utf-8"))
+        self.assertEqual([p["name"] for p in p_doc["pillars"]], ["人设内容", "流量内容", "带货内容"])
+        seen: list[str] = []
+        for p in p_doc["pillars"]:
+            for g in p["groups"]:
+                seen.extend(g["skillIds"])
+        expected = [f"{i:02d}" for i in range(1, 43)] + ["D01", "D02"]
+        self.assertEqual(len(seen), len(expected), "存在重复或遗漏的工坊编号")
+        self.assertEqual(sorted(seen), sorted(expected))
+        summaries = p_doc["plainSummaries"]
+        for sid in expected + ["help"]:
+            self.assertTrue(summaries.get(sid), f"缺少大白话简介：{sid}")
+
 
 if __name__ == "__main__":
     unittest.main()
