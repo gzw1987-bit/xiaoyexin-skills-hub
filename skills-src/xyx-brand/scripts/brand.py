@@ -12,8 +12,18 @@ import subprocess
 import sys
 
 PRESETS = {
+    "sunlit-studio": {
+        "label": "午后暖阳 · Google Stitch Sunlit Studio（小野心 v2 默认）",
+        "oklchAccent": [0.49, 0.118, 38.0],
+        "canvas": "#FFF9EF",
+        "surface": "#F9F3EA",
+        "ink": "#2C211B",
+        "inkMuted": "#55433E",
+        "secondary": "#436654",
+        "champagne": "#8C633B",
+    },
     "silk-mulberry": {
-        "label": "桑葚瓷白 · 当代东方画廊（小野心默认）",
+        "label": "桑葚瓷白 · 当代东方画廊",
         "oklchAccent": [0.46, 0.125, 10.0],
         "canvas": "#FAF7F5",
         "surface": "#F2ECEB",
@@ -281,7 +291,7 @@ def main() -> int:
 
     p_b = sub.add_parser("build", help="生成 brand-lock.json + design-tokens.css + 预览页")
     p_b.add_argument("--brand", default="小野心")
-    p_b.add_argument("--preset", default="silk-mulberry", choices=list(PRESETS.keys()))
+    p_b.add_argument("--preset", default="sunlit-studio", choices=list(PRESETS.keys()))
     p_b.add_argument("--out", required=True)
     p_b.add_argument("--json", action="store_true")
 

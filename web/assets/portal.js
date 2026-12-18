@@ -1,4 +1,4 @@
-/* 小野心 · 灵感工坊目录实时探针渲染、搜索、依赖定位与一键复制引擎 */
+/* 小野心 · Sunlit Studio 温暖版目录渲染、实时探针轮询、检索与一键复制引擎 */
 (function () {
   'use strict';
 
@@ -11,6 +11,17 @@
     return String(str ?? '').replace(/[&<>"']/g, (c) => ({
       '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
     }[c]));
+  }
+
+  function setWarmGreeting() {
+    const el = document.getElementById('warmGreeting');
+    if (!el) return;
+    const h = new Date().getHours();
+    if (h >= 5 && h < 11) el.textContent = '早安 · 慢慢挑，不赶路';
+    else if (h >= 11 && h < 14) el.textContent = '午间好 · 喝杯热茶慢慢看';
+    else if (h >= 14 && h < 18) el.textContent = '午后好 · 慢慢挑';
+    else if (h >= 18 && h < 23) el.textContent = '晚间好 · 慢享灵感时刻';
+    else el.textContent = '夜深了 · 记得早点休息';
   }
 
   function nowHM() {
@@ -33,9 +44,7 @@
     liveMode = false;
 
     if (location.protocol === 'http:' || location.protocol === 'https:') {
-      try {
-        loadedCatalog = await fetchJsonSafe('/config/catalog.json');
-      } catch (_) {}
+      try { loadedCatalog = await fetchJsonSafe('/config/catalog.json'); } catch (_) {}
       try {
         loadedManifest = await fetchJsonSafe('/api/series/xiaoyexin-42/manifest');
         liveMode = true;
@@ -70,8 +79,11 @@
         <code class="cmd-code" id="${esc(cmdId)}">${esc(cmdText)}</code>
         <span class="copy-wrap">
           <button type="button" class="copy-btn" data-copy-target="${esc(cmdId)}"
-                  data-label="${esc(btnLabel || '复制命令')}"
-                  data-tip="${esc(doneTip || '已复制，直接发给你的 AI Agent 即可')}">${esc(btnLabel || '复制命令')}</button>
+                  data-label="${esc(btnLabel || '复制')}"
+                  data-tip="${esc(doneTip || '已复制，粘给你的 AI Agent 即可')}">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            <span>${esc(btnLabel || '复制')}</span>
+          </button>
           <span class="copy-tip" role="status"></span>
         </span>
       </div>`;
@@ -87,27 +99,31 @@
 
     const el = document.getElementById('helperCard');
     el.innerHTML = `
-      <div>
-        <div class="helper-head">
-          <h2 id="helperTitle">${esc(h.name)}</h2>
-          <span class="badge-soft">${esc(h.badge)}</span>
+      <div class="helper-left">
+        <div class="helper-icon-tile" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 4v2M4 18h16M6 18a6 6 0 0 1 12 0"/><circle cx="12" cy="9" r="1.2" fill="currentColor"/>
+          </svg>
         </div>
-        <p class="pkg-slug">${esc(h.package)}</p>
-        <p class="helper-desc">${esc(h.what)}</p>
+        <div>
+          <div class="helper-meta-row">
+            <span class="badge-sage">${esc(h.badge)}</span>
+            <span class="ver-pill">v${esc(ver)} · ${esc(rel)}</span>
+          </div>
+          <h2 id="helperTitle">${esc(h.name)}（${esc(h.package)}）</h2>
+          <p class="helper-desc">${esc(h.what)}</p>
+        </div>
       </div>
-      <div>
-        <div class="release-line">
-          <span class="ver-pill">v${esc(ver)}</span>
-          <span>${esc(rel)} 发布</span>
+      <div class="helper-right">
+        <div class="action-split">
+          <span class="release-date">不知道先装哪一间？先找它聊聊</span>
+          <a class="btn-primary" href="${esc(dl)}" download="${esc(h.package)}.zip">下载领路管家 ↓</a>
         </div>
-        <div class="action-row">
-          <a class="btn-primary" href="${esc(dl)}" download="${esc(h.package)}.zip">下载技能包 ↓</a>
-        </div>
-        ${copyBlockHtml('cmd-help', cmd, '复制命令', '已复制，粘给 Agent 即可自动安装')}
+        ${copyBlockHtml('cmd-help', cmd, '复制命令', '已复制，发给 Agent 即可自动安装')}
       </div>`;
   }
 
-  function renderSkillCard(skill, mMap, isDoctor) {
+  function renderSkillCard(skill, chapterLabel, mMap, isDoctor) {
     const live = mMap[skill.id] || {};
     const state = live.state || skill.state || 'open';
     const ver = live.version || skill.version;
@@ -115,15 +131,22 @@
     const dl = live.downloadUrl || null;
     const cmdPrefix = catalogData.brand.commandPrefix || '请安装以下技能：';
 
-    let stateLabel = skill.stateLabel || (state === 'open' ? '可下载' : state === 'builtin' ? '核心基座' : '外站合作位');
-    if (isDoctor) stateLabel = '独立诊断室';
+    const topRightBadge = state === 'builtin'
+      ? '核心基座'
+      : state === 'referral'
+        ? '外站合作位'
+        : `v${ver || '1.0'}`;
 
-    const depHtml = skill.dep
-      ? `<a class="dep-chip" href="#card-${esc(skill.dep)}" data-jump-card="${esc(skill.dep)}">${esc(skill.depLabel)}</a>`
-      : '';
-    const warnHtml = skill.warn
-      ? `<span class="warn-chip">${esc(skill.warn)}</span>`
-      : '';
+    const metaChips = [];
+    if (skill.dep) {
+      metaChips.push(`<a class="dep-chip" href="#card-${esc(skill.dep)}" data-jump-card="${esc(skill.dep)}">↳ ${esc(skill.depLabel)}</a>`);
+    }
+    if (skill.warn) {
+      metaChips.push(`<span class="warn-chip">！${esc(skill.warn)}</span>`);
+    }
+    if (skill.packTag) {
+      metaChips.push(`<span class="pack-pill">${esc(skill.packTag)}</span>`);
+    }
 
     const builtinHtml = skill.builtinNote
       ? `<p class="builtin-note">${esc(skill.builtinNote)}</p>`
@@ -133,8 +156,8 @@
     if (state === 'builtin') {
       footerHtml = `
         <div class="card-footer">
-          <div class="action-row" style="margin-bottom:0">
-            <span class="pack-pill">核心基座 · 六维定位源头</span>
+          <div class="action-split">
+            <span class="release-date">六维定位源头 · 离线源码已就绪</span>
             <a class="btn-primary is-sage" href="${esc(skill.actionHref || 'compass.html#dim-01')}">${esc(skill.actionLabel || '进入六维罗盘')} →</a>
           </div>
         </div>`;
@@ -144,10 +167,10 @@
       footerHtml = `
         <div class="card-footer">
           <div class="referral-box">
-            <div class="release-line" style="margin-bottom:0">
-              <span class="ver-pill" style="color:var(--xyx-gold);background:var(--xyx-gold-soft)">${esc(ref.badgeText || '可配置生态入口')}</span>
+            <div class="action-split">
+              <span class="release-date">${esc(ref.badgeText || '可配置生态合作入口')}</span>
+              <a class="btn-primary is-honey" href="${esc(ref.ctaHref || 'compass.html')}">${esc(ref.ctaText || '查看接入说明')} →</a>
             </div>
-            <a class="btn-primary is-gold" href="${esc(ref.ctaHref || 'compass.html')}">${esc(ref.ctaText || '查看配置说明')} →</a>
             ${steps ? `<ol class="referral-steps">${steps}</ol>` : ''}
           </div>
         </div>`;
@@ -156,41 +179,52 @@
       const cmdText = cmdPrefix + (dl || '');
       footerHtml = `
         <div class="card-footer">
-          <div class="release-line">
-            <span class="ver-pill">v${esc(ver || '1.0')}</span>
-            <span>${esc(rel || '2026-12-18')} 发布</span>
-            ${skill.packTag ? `<span class="pack-pill">${esc(skill.packTag)}</span>` : ''}
-          </div>
-          <div class="action-row">
-            <a class="btn-primary ${isDoctor ? 'is-gold' : ''}" href="${esc(dl || '#')}" download="${esc(skill.package)}.zip">下载技能包 ↓</a>
+          <div class="action-split">
+            <span class="release-date">${esc(rel || '2026-12-18')} 更新</span>
+            <a class="btn-primary ${isDoctor ? 'is-honey' : ''}" href="${esc(dl || '#')}" download="${esc(skill.package)}.zip">下载工坊 ↓</a>
           </div>
           ${copyBlockHtml(cmdId, cmdText)}
         </div>`;
     }
 
     const searchBlob = [
-      skill.id, skill.name, skill.package, skill.what, skill.scene, skill.prepare, skill.reminder, skill.depLabel, skill.warn
+      skill.id, skill.name, skill.package, chapterLabel, skill.what, skill.scene, skill.prepare, skill.reminder, skill.depLabel, skill.warn
     ].filter(Boolean).join(' ').toLowerCase();
 
     return `
       <article class="skill-card" id="card-${esc(skill.id)}" data-id="${esc(skill.id)}"
                data-state="${esc(state)}" ${isDoctor ? 'data-role="doctor"' : ''}
                data-search="${esc(searchBlob)}">
-        <header class="card-header">
-          <span class="num-badge">${esc(skill.id)}</span>
-          <h3>${esc(skill.name)}</h3>
-          <span class="state-tag">${esc(stateLabel)}</span>
-          ${depHtml}${warnHtml}
-        </header>
+        <div class="card-top-badges">
+          <span class="chapter-chip">${esc(chapterLabel)}</span>
+          <span class="ver-pill">${esc(topRightBadge)}</span>
+        </div>
+
+        <div class="card-title-row">
+          <h3><span class="card-title-num">${esc(skill.id)}</span>${esc(skill.name)}</h3>
+        </div>
         <p class="pkg-slug">${esc(skill.package)}</p>
+        ${metaChips.length ? `<div class="meta-chips">${metaChips.join('')}</div>` : ''}
+
         <p class="card-what">${esc(skill.what)}</p>
         ${builtinHtml}
-        <p class="scene-box"><b>什么时候用</b>${esc(skill.scene)}</p>
+
+        <div class="scene-box">
+          <div class="scene-label">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21c4.5-2.6 7-6.3 7-11a7 7 0 0 0-14 0c0 4.7 2.5 8.4 7 11z"/><path d="M12 10v6"/></svg>
+            <span>适用场景</span>
+          </div>
+          <p class="scene-text">${esc(skill.scene)}</p>
+        </div>
+
         <details>
-          <summary>准备什么 · 边界提醒</summary>
-          <p><b>你需要准备：</b>${esc(skill.prepare)}</p>
-          <p><b>边界提醒：</b>${esc(skill.reminder)}</p>
+          <summary>展开准备清单与边界提醒</summary>
+          <div class="details-body">
+            <p><b>你需要准备：</b>${esc(skill.prepare)}</p>
+            <p><b>温柔提醒：</b>${esc(skill.reminder)}</p>
+          </div>
         </details>
+
         ${footerHtml}
       </article>`;
   }
@@ -199,7 +233,6 @@
     const b = catalogData.brand;
     const mMap = manifestByKey();
 
-    document.getElementById('heroKicker').textContent = b.kicker;
     const parts = (b.tagline || '').split('，');
     if (parts.length >= 2) {
       document.getElementById('heroTitle').innerHTML =
@@ -209,26 +242,27 @@
 
     renderHelper(mMap);
 
-    // Category nav
     const navHtml = [
-      '<a class="cat-pill is-active" href="#top" data-clear-search>全部 42 间</a>',
-      ...catalogData.categories.map((c) => `<a class="cat-pill" href="#${esc(c.id)}" data-clear-search>${esc(c.name)}</a>`),
+      '<a class="cat-pill is-active" href="#workshops" data-clear-search>全部工坊</a>',
+      ...catalogData.categories.map((c) => `<a class="cat-pill" href="#${esc(c.id)}" data-clear-search>${esc(c.numeral)}｜${esc(c.name)}</a>`),
       catalogData.doctors ? `<a class="cat-pill is-doctor" href="#${esc(catalogData.doctors.id)}" data-clear-search>${esc(catalogData.doctors.title)}</a>` : ''
     ].join('');
     document.getElementById('catNav').innerHTML = navHtml;
 
-    // Sections
-    const sections = catalogData.categories.map((cat) => `
-      <section class="cat-section" id="${esc(cat.id)}" aria-labelledby="${esc(cat.id)}-title">
-        <div class="cat-head">
-          <h2 id="${esc(cat.id)}-title">${esc(cat.numeral)}｜${esc(cat.name)}<small>${esc(cat.range)}</small></h2>
-          <p>${esc(cat.desc)}</p>
-        </div>
-        ${cat.banner ? `<p class="pack-banner">${esc(cat.banner)}</p>` : ''}
-        <div class="card-grid">
-          ${cat.skills.map((s) => renderSkillCard(s, mMap, false)).join('')}
-        </div>
-      </section>`).join('');
+    const sections = catalogData.categories.map((cat) => {
+      const chapShort = `${cat.numeral}｜${cat.name}`;
+      return `
+        <section class="cat-section" id="${esc(cat.id)}" aria-labelledby="${esc(cat.id)}-title">
+          <div class="cat-head">
+            <h2 id="${esc(cat.id)}-title">${esc(chapShort)}<small>${esc(cat.range)}</small></h2>
+            <p>${esc(cat.desc)}</p>
+          </div>
+          ${cat.banner ? `<p class="pack-banner">${esc(cat.banner)}</p>` : ''}
+          <div class="card-grid">
+            ${cat.skills.map((s) => renderSkillCard(s, chapShort, mMap, false)).join('')}
+          </div>
+        </section>`;
+    }).join('');
 
     const doc = catalogData.doctors;
     const docSection = doc ? `
@@ -239,13 +273,12 @@
         </div>
         ${doc.banner ? `<p class="pack-banner">${esc(doc.banner)}</p>` : ''}
         <div class="card-grid">
-          ${doc.skills.map((s) => renderSkillCard(s, mMap, true)).join('')}
+          ${doc.skills.map((s) => renderSkillCard(s, doc.title, mMap, true)).join('')}
         </div>
       </section>` : '';
 
     document.getElementById('catalogRoot').innerHTML = sections + docSection;
 
-    // Live stat counter
     const allMainCards = document.querySelectorAll('.cat-section:not(.is-doctor) .skill-card');
     let builtinCount = 0;
     let openCount = 0;
@@ -254,8 +287,9 @@
       if (c.dataset.state === 'open') openCount++;
     });
     const pkgCount = manifestData?.counts?.packages ?? 38;
-    document.getElementById('openStat').innerHTML =
-      `已内置 <b>${builtinCount}</b> · 可下载 <b>${openCount}</b>（含管家与诊断室共 <b>${pkgCount}</b> 个唯一包）`;
+    document.getElementById('openStat').innerHTML = `
+      <svg viewBox="0 0 24 24" fill="none" stroke="#8C633B" stroke-width="1.8"><path d="M12 3l7 3v5c0 4.5-3 8.4-7 10-4-1.6-7-5.5-7-10V6l7-3z"/></svg>
+      已内置 <b>${builtinCount}</b> · 可下载 <b>${openCount}</b>（共 <b>${pkgCount}</b> 个唯一包）`;
 
     document.getElementById('pageFoot').innerHTML = `
       <p>${esc(b.footerNote)}</p>
@@ -271,10 +305,10 @@
     const updated = manifestData?.updatedAt ? manifestData.updatedAt.slice(0, 10) : '2026-12-18';
     if (liveMode) {
       dot.classList.remove('is-fallback');
-      status.textContent = `版本与下载链接由权威探针实时驱动 · 数据日期 ${updated} · 最近核对 ${nowHM()}${isManual ? '（已刷新）' : ''} · 停留每 5 分钟自动同步`;
+      status.textContent = `权威探针实时同步中 · 数据更新于 ${updated} · 最近核对 ${nowHM()}${isManual ? '（已刷新）' : ''} · 停留时每 5 分钟静默同步`;
     } else {
       dot.classList.add('is-fallback');
-      status.textContent = `当前为离线本地模式（使用内置快照 ${updated}）· 启动 runtime/scripts/serve.py 即可启用实时探针与本地 zip 下载`;
+      status.textContent = `当前为离线暖阳预览模式（快照 ${updated}）· 启动 runtime/scripts/serve.py 即可启用实时探针与本地 zip 下载`;
     }
   }
 
@@ -307,8 +341,8 @@
     } else {
       note.hidden = false;
       note.innerHTML = hits
-        ? `<span>找到 <b>${hits}</b> 间匹配工坊</span><button type="button" class="reset-btn" id="clearSearchBtn">清空筛选</button>`
-        : `<span>未找到与「${esc(input.value.trim())}」匹配的工坊，换个关键词试试</span><button type="button" class="reset-btn" id="clearSearchBtn">显示全部</button>`;
+        ? `<span>为你找到 <b>${hits}</b> 间契合的灵感工坊</span><button type="button" class="reset-btn" id="clearSearchBtn">清空筛选</button>`
+        : `<span>暂时没找到与「${esc(input.value.trim())}」匹配的工坊，换个场景词试试吧</span><button type="button" class="reset-btn" id="clearSearchBtn">查看全部</button>`;
     }
   }
 
@@ -322,21 +356,21 @@
     setTimeout(() => target.classList.remove('is-highlighted'), 2600);
   }
 
-  // Copy handler
   const copyTimers = new WeakMap();
   function showCopyFeedback(btn, ok) {
     const tip = btn.nextElementSibling;
-    const orig = btn.dataset.label || '复制命令';
+    const labelSpan = btn.querySelector('span');
+    const orig = btn.dataset.label || '复制';
     clearTimeout(copyTimers.get(btn));
     btn.removeAttribute('data-copied');
     btn.removeAttribute('data-failed');
     btn.setAttribute(ok ? 'data-copied' : 'data-failed', '');
-    btn.textContent = ok ? '已复制' : '重试';
+    if (labelSpan) labelSpan.textContent = ok ? '已复制' : '重试';
     if (tip) tip.textContent = ok ? (btn.dataset.tip || '已复制') : '复制失败，请手动选中命令';
     copyTimers.set(btn, setTimeout(() => {
       btn.removeAttribute('data-copied');
       btn.removeAttribute('data-failed');
-      btn.textContent = orig;
+      if (labelSpan) labelSpan.textContent = orig;
       if (tip) tip.textContent = '';
     }, 2200));
   }
@@ -373,10 +407,7 @@
 
     if (e.target.closest('#clearSearchBtn') || e.target.closest('[data-clear-search]')) {
       const input = document.getElementById('searchInput');
-      if (input.value) {
-        input.value = '';
-        applySearch();
-      }
+      if (input.value) { input.value = ''; applySearch(); }
       const pill = e.target.closest('.cat-pill');
       if (pill) {
         document.querySelectorAll('.cat-pill').forEach((p) => p.classList.remove('is-active'));
@@ -404,6 +435,7 @@
   document.getElementById('refreshProbeBtn').addEventListener('click', () => loadData(true));
   window.addEventListener('hashchange', highlightHashTarget);
 
+  setWarmGreeting();
   loadData(false);
   setInterval(() => loadData(false), POLL_MS);
 })();

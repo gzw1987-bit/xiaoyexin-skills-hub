@@ -142,12 +142,12 @@
     const svg = document.getElementById('galaxySvg');
     svg.innerHTML = '';
 
-    // Defs: 中心柔和渐变与箭头标记
+    // Defs: 暖阳陶土柔光中心渐变与箭头标记
     const defs = svgEl('defs');
-    const grad = svgEl('radialGradient', { id: 'centerGlow', cx: '38%', cy: '32%', r: '70%' });
-    grad.appendChild(svgEl('stop', { offset: '0%', 'stop-color': isDark() ? '#F1B0BE' : '#B34B65' }));
-    grad.appendChild(svgEl('stop', { offset: '55%', 'stop-color': '#8E354A' }));
-    grad.appendChild(svgEl('stop', { offset: '100%', 'stop-color': '#561E2C' }));
+    const grad = svgEl('radialGradient', { id: 'centerGlow', cx: '38%', cy: '30%', r: '72%' });
+    grad.appendChild(svgEl('stop', { offset: '0%', 'stop-color': isDark() ? '#F4B69F' : '#E39A7E' }));
+    grad.appendChild(svgEl('stop', { offset: '55%', 'stop-color': '#B35C41' }));
+    grad.appendChild(svgEl('stop', { offset: '100%', 'stop-color': '#853C25' }));
     defs.appendChild(grad);
 
     for (const tk of Object.keys(graphData.types)) {
@@ -167,7 +167,7 @@
       rootG.appendChild(svgEl('circle', {
         cx: 0, cy: 0, r: rad.toFixed(1),
         fill: 'none',
-        stroke: isDark() ? 'rgba(232,206,216,0.08)' : 'rgba(142,53,74,0.09)',
+        stroke: isDark() ? 'rgba(242,224,202,0.1)' : 'rgba(148,69,44,0.11)',
         'stroke-width': 1,
         'stroke-dasharray': i === 2 ? 'none' : '3 5'
       }));
@@ -276,10 +276,10 @@
       updateLegendUI();
       renderGalaxy();
     });
-    centerG.appendChild(svgEl('circle', { cx: 0, cy: 0, r: 58, fill: isDark() ? 'rgba(229,142,158,0.12)' : 'rgba(142,53,74,0.09)' }));
-    centerG.appendChild(svgEl('circle', { cx: 0, cy: 0, r: 44, fill: 'url(#centerGlow)', stroke: isDark() ? '#F3CCD6' : '#FAF7F5', 'stroke-width': 1.5 }));
-    centerG.appendChild(svgEl('text', { x: 0, y: -5, 'text-anchor': 'middle', fill: '#FAF7F5', 'font-size': 15, 'font-weight': 700, 'font-family': 'var(--font-display)' }, '小野心'));
-    centerG.appendChild(svgEl('text', { x: 0, y: 15, 'text-anchor': 'middle', fill: 'rgba(250,247,245,0.88)', 'font-size': 11, 'letter-spacing': '0.12em' }, '四十二坊'));
+    centerG.appendChild(svgEl('circle', { cx: 0, cy: 0, r: 58, fill: isDark() ? 'rgba(232,150,123,0.14)' : 'rgba(255,219,208,0.65)' }));
+    centerG.appendChild(svgEl('circle', { cx: 0, cy: 0, r: 44, fill: 'url(#centerGlow)', stroke: isDark() ? '#F6D4C6' : '#FFF9EF', 'stroke-width': 1.8 }));
+    centerG.appendChild(svgEl('text', { x: 0, y: -5, 'text-anchor': 'middle', fill: '#FFF9EF', 'font-size': 15.5, 'font-weight': 700, 'font-family': 'var(--font-display)' }, '小野心'));
+    centerG.appendChild(svgEl('text', { x: 0, y: 15, 'text-anchor': 'middle', fill: 'rgba(255,249,239,0.9)', 'font-size': 11, 'letter-spacing': '0.12em' }, '四十二坊'));
     rootG.appendChild(centerG);
 
     // 节点度数统计（核心枢纽放大显示）
@@ -322,7 +322,7 @@
       }
       g.appendChild(svgEl('circle', {
         cx: p.x.toFixed(1), cy: p.y.toFixed(1), r: radius,
-        fill: col, stroke: isDark() ? '#130F13' : '#FAF7F5', 'stroke-width': 1.8
+        fill: col, stroke: isDark() ? '#1E1714' : '#FFF9EF', 'stroke-width': 1.8
       }));
 
       // 放射状外侧文字标签（自动翻转保持可读）
@@ -335,7 +335,7 @@
         x: txLabel.toFixed(1), y: tyLabel.toFixed(1),
         'text-anchor': leftHalf ? 'end' : 'start',
         'dominant-baseline': 'middle',
-        fill: lockedNodeId === n.id ? col : (isDark() ? '#EAE0E4' : '#2E2226'),
+        fill: lockedNodeId === n.id ? col : (isDark() ? '#F3E8DF' : '#3B2A22'),
         'font-size': deg >= 8 ? 11.8 : 10.6,
         'font-weight': deg >= 8 || lockedNodeId === n.id ? 700 : 500,
         transform: `rotate(${textRot.toFixed(1)} ${txLabel.toFixed(1)} ${tyLabel.toFixed(1)})`
@@ -472,7 +472,7 @@
   function setTheme(theme) {
     document.documentElement.setAttribute('data-theme', theme);
     try { localStorage.setItem('xyx-graph-theme', theme); } catch (_) {}
-    document.getElementById('themeToggleBtn').textContent = theme === 'dark' ? '☀ 暖昼' : '☾ 暗夜';
+    document.getElementById('themeToggleBtn').textContent = theme === 'dark' ? '☀ 暖阳' : '☾ 烛火';
     if (graphData) {
       buildLegend();
       renderGalaxy();
@@ -636,7 +636,7 @@
       const saved = localStorage.getItem('xyx-graph-theme');
       if (saved === 'light' || saved === 'dark') {
         document.documentElement.setAttribute('data-theme', saved);
-        document.getElementById('themeToggleBtn').textContent = saved === 'dark' ? '☀ 暖昼' : '☾ 暗夜';
+        document.getElementById('themeToggleBtn').textContent = saved === 'dark' ? '☀ 暖阳' : '☾ 烛火';
       }
     } catch (_) {}
 

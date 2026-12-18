@@ -3,19 +3,19 @@
   "title": "小野心 · 技能赋能星图",
   "centerLabel": "小野心\n四十二坊",
   "groups": [
-    {"id": "g1", "short": "自我定位与灵感采风", "name": "一 · 自我定位与灵感采风", "color": "#B34B65", "darkColor": "#E58E9E"},
-    {"id": "g2", "short": "清醒表达与跨语写作", "name": "二 · 清醒表达与跨语写作", "color": "#A67942", "darkColor": "#E3B778"},
-    {"id": "g3", "short": "美学图文与视觉资产", "name": "三 · 美学图文与视觉资产", "color": "#3D6B59", "darkColor": "#7EC4A6"},
-    {"id": "g4", "short": "影像叙事与短片工坊", "name": "四 · 影像叙事与短片工坊", "color": "#4A5C8A", "darkColor": "#9EA5E8"},
-    {"id": "g5", "short": "情绪声音与播客空间", "name": "五 · 情绪声音与播客空间", "color": "#7B4F7C", "darkColor": "#C996D8"},
-    {"id": "g6", "short": "知识作品与互动沙龙", "name": "六 · 知识作品与互动沙龙", "color": "#A85E44", "darkColor": "#E49B7F"},
-    {"id": "g7", "short": "商业变现与信任承接", "name": "七 · 商业变现与信任承接", "color": "#4F5D66", "darkColor": "#98AAB8"}
+    {"id": "g1", "short": "自我定位与灵感采风", "name": "一 · 自我定位与灵感采风", "color": "#B35C41", "darkColor": "#F0A28A"},
+    {"id": "g2", "short": "清醒表达与跨语写作", "name": "二 · 清醒表达与跨语写作", "color": "#AD793D", "darkColor": "#E9BF82"},
+    {"id": "g3", "short": "美学图文与视觉资产", "name": "三 · 美学图文与视觉资产", "color": "#436654", "darkColor": "#8BC9A8"},
+    {"id": "g4", "short": "影像叙事与短片工坊", "name": "四 · 影像叙事与短片工坊", "color": "#5E6B8A", "darkColor": "#A8B8E0"},
+    {"id": "g5", "short": "情绪声音与播客空间", "name": "五 · 情绪声音与播客空间", "color": "#8E5E76", "darkColor": "#D6A1BA"},
+    {"id": "g6", "short": "知识作品与互动沙龙", "name": "六 · 知识作品与互动沙龙", "color": "#B86B43", "darkColor": "#EBA882"},
+    {"id": "g7", "short": "商业变现与信任承接", "name": "七 · 商业变现与信任承接", "color": "#6E5D50", "darkColor": "#C4B1A2"}
   ],
   "types": {
-    "profile": {"name": "档案赋能", "color": "#B34B65", "darkColor": "#E58E9E"},
-    "flow":    {"name": "产物衔接", "color": "#4A5C8A", "darkColor": "#8FB2EA"},
-    "spec":    {"name": "规范赋能", "color": "#3D6B59", "darkColor": "#7EC4A6"},
-    "review":  {"name": "质量把关", "color": "#A67942", "darkColor": "#E3B778"}
+    "profile": {"name": "档案赋能", "color": "#B35C41", "darkColor": "#F0A28A"},
+    "flow":    {"name": "产物衔接", "color": "#5E6B8A", "darkColor": "#9CB8DE"},
+    "spec":    {"name": "规范赋能", "color": "#436654", "darkColor": "#8BC9A8"},
+    "review":  {"name": "质量把关", "color": "#AD793D", "darkColor": "#E9BF82"}
   },
   "sharedPackBracket": {
     "label": "xyx-audio-studio · 一包六景",

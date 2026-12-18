@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>小野心 XiaoYeXin · 四十二间灵感工坊</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&amp;family=Noto+Serif+SC:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-container": "#f3ede4",
+            "error-container": "#ffdad6",
+            "on-secondary-fixed-variant": "#2c4d3d",
+            "on-error-container": "#93000a",
+            "primary-fixed": "#ffdbd0",
+            "surface-dim": "#dfd9d1",
+            "on-background": "#1d1b16",
+            "on-secondary-fixed": "#002113",
+            "inverse-primary": "#ffb59f",
+            "surface-container-low": "#f9f3ea",
+            "surface-container-lowest": "#ffffff",
+            "on-tertiary-fixed": "#231a0d",
+            "on-primary-fixed-variant": "#793019",
+            "on-primary-fixed": "#3a0a00",
+            "tertiary-container": "#807260",
+            "primary-fixed-dim": "#ffb59f",
+            "on-surface-variant": "#55433e",
+            "on-tertiary": "#ffffff",
+            "outline-variant": "#dbc1ba",
+            "error": "#ba1a1a",
+            "outline": "#88726c",
+            "inverse-on-surface": "#f6f0e7",
+            "primary": "#94452c",
+            "surface-bright": "#fff9ef",
+            "secondary": "#436654",
+            "on-tertiary-fixed-variant": "#504535",
+            "secondary-fixed-dim": "#aacfb9",
+            "on-tertiary-container": "#fffbff",
+            "primary-container": "#b35c41",
+            "tertiary": "#675a49",
+            "on-primary": "#ffffff",
+            "on-primary-container": "#fffbff",
+            "secondary-fixed": "#c5ebd4",
+            "background": "#fff9ef",
+            "on-secondary": "#ffffff",
+            "surface-container-highest": "#e7e2d9",
+            "tertiary-fixed-dim": "#d5c4af",
+            "surface-tint": "#97472e",
+            "on-surface": "#1d1b16",
+            "secondary-container": "#c2e9d2",
+            "inverse-surface": "#32302a",
+            "on-error": "#ffffff",
+            "on-secondary-container": "#476a58",
+            "surface": "#fff9ef",
+            "surface-variant": "#e7e2d9",
+            "tertiary-fixed": "#f2e0ca",
+            "surface-container-high": "#ede7df"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-md": "1rem",
+            "space-xl": "2.5rem",
+            "space-sm": "0.5rem",
+            "space-xs": "0.25rem",
+            "margin": "1.5rem",
+            "gutter": "1.25rem",
+            "space-lg": "1.5rem"
+          },
+          "fontFamily": {
+            "display-lg-mobile": ["Noto Serif SC"],
+            "body-sm": ["Noto Sans SC"],
+            "headline-lg-mobile": ["Noto Serif SC"],
+            "body-lg": ["Noto Sans SC"],
+            "display-lg": ["Noto Serif SC"],
+            "title-lg": ["Noto Sans SC"],
+            "body-md": ["Noto Sans SC"],
+            "title-md": ["Noto Sans SC"],
+            "label-md": ["Noto Sans SC"],
+            "headline-md": ["Noto Serif SC"],
+            "label-sm": ["Noto Sans SC"],
+            "headline-lg": ["Noto Serif SC"],
+            "label-lg": ["Noto Sans SC"],
+            "headline-sm": ["Noto Serif SC"]
+          },
+          "fontSize": {
+            "display-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "600" }],
+            "body-lg": ["16px", { "lineHeight": "26px", "fontWeight": "400" }],
+            "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+            "title-lg": ["18px", { "lineHeight": "26px", "fontWeight": "600" }],
+            "body-md": ["14px", { "lineHeight": "22px", "fontWeight": "400" }],
+            "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "500" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+            "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+            "headline-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "500" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .warm-shadow {
+      box-shadow: 0 8px 28px rgba(59, 42, 34, 0.06);
+    }
+    .warm-shadow-hover:hover {
+      box-shadow: 0 14px 36px rgba(59, 42, 34, 0.10);
+    }
+    .sunlit-glow {
+      background: radial-gradient(circle at 50% 0%, rgba(255, 219, 208, 0.38) 0%, rgba(255, 249, 239, 0) 68%);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md text-body-md antialiased selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- 1. Warm Frosted Top Navigation Bar -->
+<header class="docked full-width top-0 sticky z-50 bg-surface/80 backdrop-blur-md shadow-sm">
+<div class="flex justify-between items-center w-full max-w-7xl mx-auto px-6 md:px-12 py-4">
+<!-- Brand Logo -->
+<a class="flex items-center gap-2.5 group" href="#">
+<span class="w-9 h-9 rounded-full bg-primary-fixed flex items-center justify-center text-primary transition-transform duration-200 group-hover:scale-105">
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;">wb_sunny</span>
+</span>
+<span class="font-headline-md text-headline-md text-primary tracking-tight font-bold">小野心</span>
+</a>
+<!-- Navigation Links -->
+<nav class="hidden md:flex items-center gap-8">
+<a class="font-label-lg text-label-lg text-primary pb-1 transition-colors duration-200" href="#workshops">灵感工坊目录</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-200" href="#compass">六维跃迁罗盘</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-200" href="#starmap">技能赋能星图</a>
+</nav>
+<!-- Warm Greeting Badge -->
+<div class="flex items-center gap-2 bg-surface-container-low px-4 py-2 rounded-full warm-shadow">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="font-label-lg text-label-lg text-on-surface-variant">午后好·慢慢挑</span>
+</div>
+</div>
+</header>
+<main class="sunlit-glow">
+<!-- 2. Sunlit Warm Hero Section -->
+<section class="max-w-7xl mx-auto px-6 md:px-12 pt-14 pb-12 text-center">
+<div class="max-w-3xl mx-auto">
+<div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-md text-label-md mb-6">
+<span class="material-symbols-outlined text-base">auto_awesome</span>
+<span>专为 25–40 岁独立女性创作者打造</span>
+</div>
+<h1 class="font-display-lg text-display-lg text-on-surface mb-6">
+          四十二间灵感工坊，陪你把每个小念头慢慢养大。
+        </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-2xl mx-auto">
+          不追赶焦虑的效率神话，只提供温柔而笃定的创作工具。从自我定位到内容变现，在午后阳光里，按自己的节奏搭建属于你的独立表达空间。
+        </p>
+<!-- Soft Stats Pills -->
+<div class="flex flex-wrap justify-center items-center gap-3 mb-10">
+<div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-surface-container-lowest warm-shadow font-label-lg text-label-lg text-on-surface">
+<span class="material-symbols-outlined text-primary text-lg">palette</span>
+<span>42 间灵感工坊</span>
+</div>
+<div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-surface-container-lowest warm-shadow font-label-lg text-label-lg text-on-surface">
+<span class="material-symbols-outlined text-secondary text-lg">explore</span>
+<span>6 大跃迁维度</span>
+</div>
+<div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-surface-container-lowest warm-shadow font-label-lg text-label-lg text-on-surface">
+<span class="material-symbols-outlined text-tertiary text-lg">shield_lock</span>
+<span>100% 本地隐私</span>
+</div>
+</div>
+<!-- Primary / Secondary Action Buttons -->
+<div class="flex flex-wrap justify-center items-center gap-4">
+<a class="inline-flex items-center gap-2 px-7 py-3.5 rounded-xl bg-primary text-on-primary font-label-lg text-label-lg warm-shadow hover:bg-primary-container transition-all duration-200 active:scale-95" href="#workshops">
+<span>浏览全部工坊</span>
+<span class="material-symbols-outlined text-lg">arrow_downward</span>
+</a>
+<a class="inline-flex items-center gap-2 px-7 py-3.5 rounded-xl bg-tertiary-fixed text-on-tertiary-fixed font-label-lg text-label-lg hover:bg-surface-container-high transition-all duration-200 active:scale-95" href="#starter">
+<span class="material-symbols-outlined text-lg">local_cafe</span>
+<span>从领路管家开始</span>
+</a>
+</div>
+</div>
+</section>
+<!-- 3. Cozy Featured Starter Card -->
+<section class="max-w-5xl mx-auto px-6 md:px-12 pb-14" id="starter">
+<div class="bg-surface-container-lowest rounded-xl p-6 md:p-8 warm-shadow border border-outline-variant/40 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
+<div class="flex items-start gap-4 max-w-xl">
+<div class="w-12 h-12 rounded-xl bg-primary-fixed text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">concierge</span>
+</div>
+<div>
+<div class="flex items-center gap-2.5 mb-1.5">
+<span class="px-2.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">新手推荐起点</span>
+<span class="font-label-md text-label-md text-on-surface-variant">v1.2.0</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface mb-1.5">小野心领路管家 (xyx-help)</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              不知道从哪一间工坊开始？让领路管家先听听你此刻的创作阶段与困惑，为你温柔匹配最适合的第一步。
+            </p>
+</div>
+</div>
+<div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 w-full lg:w-auto">
+<!-- Copy Command Box -->
+<div class="flex items-center justify-between gap-3 bg-surface-container-low px-4 py-2.5 rounded-xl border border-outline-variant/40">
+<code class="font-body-sm text-body-sm text-on-surface select-all">npx xyx-cli install xyx-help</code>
+<button class="inline-flex items-center gap-1 text-primary hover:text-primary-container font-label-md text-label-md transition-colors shrink-0" onclick="copyCommand('npx xyx-cli install xyx-help', this)" type="button">
+<span class="material-symbols-outlined text-base">content_copy</span>
+<span>复制</span>
+</button>
+</div>
+<!-- Primary Download Button -->
+<button class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-primary text-on-primary font-label-lg text-label-lg hover:bg-primary-container transition-all duration-200 active:scale-95 shrink-0" type="button">
+<span class="material-symbols-outlined text-lg">download</span>
+<span>立即下载</span>
+</button>
+</div>
+</div>
+</section>
+<!-- 4. Soft Oat-Linen Filter Bar + 3-Column Workshop Cards -->
+<section class="max-w-7xl mx-auto px-6 md:px-12 pb-20" id="workshops">
+<!-- Oat-Linen Filter Bar -->
+<div class="bg-surface-container-low rounded-xl p-4 md:p-5 mb-10 flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-4">
+<div class="flex flex-wrap items-center gap-2" id="filter-pills">
+<button class="filter-btn px-4 py-2 rounded-full bg-primary text-on-primary font-label-md text-label-md transition-colors" data-category="all" type="button">全部工坊</button>
+<button class="filter-btn px-4 py-2 rounded-full bg-surface-container-lowest text-on-surface-variant hover:text-primary font-label-md text-label-md transition-colors" data-category="cat-1" type="button">一｜自我定位与灵感采风</button>
+<button class="filter-btn px-4 py-2 rounded-full bg-surface-container-lowest text-on-surface-variant hover:text-primary font-label-md text-label-md transition-colors" data-category="cat-2" type="button">二｜内容结构与表达</button>
+<button class="filter-btn px-4 py-2 rounded-full bg-surface-container-lowest text-on-surface-variant hover:text-primary font-label-md text-label-md transition-colors" data-category="cat-3" type="button">三｜视觉与排版美学</button>
+<button class="filter-btn px-4 py-2 rounded-full bg-surface-container-lowest text-on-surface-variant hover:text-primary font-label-md text-label-md transition-colors" data-category="cat-4" type="button">四｜产品化与变现</button>
+</div>
+<!-- Search Input -->
+<div class="relative w-full lg:w-72 shrink-0">
+<span class="material-symbols-outlined text-on-surface-variant text-lg absolute left-3.5 top-1/2 -translate-y-1/2">search</span>
+<input class="w-full pl-10 pr-4 py-2 rounded-xl bg-surface-container-lowest border border-outline-variant/60 text-body-md font-body-md text-on-surface placeholder:text-on-surface-variant/70 focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary-fixed" id="workshop-search" placeholder="搜索工坊名称或适用场景..." type="text"/>
+</div>
+</div>
+<!-- 3-Column Grid of Warm Rounded Workshop Cards -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="workshop-grid">
+<!-- Card 01 -->
+<article class="workshop-card bg-surface-container-lowest rounded-xl p-6 warm-shadow warm-shadow-hover transition-all duration-200 flex flex-col justify-between" data-category="cat-1" data-keywords="01 个人定位教练 自我定位 灵感采风 转型">
+<div>
+<!-- Header Badges -->
+<div class="flex items-center justify-between gap-2 mb-4">
+<span class="px-3 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-sm text-label-sm">一｜自我定位与灵感采风</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant bg-surface-container-low px-2.5 py-0.5 rounded-full">v1.0.4</span>
+</div>
+<!-- Title & Description -->
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">01 个人定位教练</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">
+              通过温和的深度对话，帮你梳理过往经验、热爱与独特视角，提炼出不迎合流量却自带吸引力的个人表达坐标。
+            </p>
+<!-- Soft Scenario Box -->
+<div class="bg-surface-container-low rounded-lg p-3.5 mb-4">
+<div class="flex items-center gap-1.5 text-primary font-label-md text-label-md mb-1">
+<span class="material-symbols-outlined text-base">spa</span>
+<span>适用场景</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                准备开启独立写作、播客或自媒体，却卡在“我该写什么、我是谁”的迷茫期。
+              </p>
+</div>
+<!-- Expandable Details -->
+<div class="details-panel hidden bg-surface-container rounded-lg p-3.5 mb-4 font-body-sm text-body-sm text-on-surface-variant">
+              包含 3 轮引导式定位问卷、个人优势词云提炼，以及 5 条可直接落地的首篇内容选题建议。
+            </div>
+</div>
+<div class="pt-2">
+<div class="flex items-center justify-between mb-3">
+<button class="inline-flex items-center gap-1 text-primary hover:text-primary-container font-label-md text-label-md transition-colors" onclick="toggleDetails(this)" type="button">
+<span>展开详情</span>
+<span class="material-symbols-outlined text-base">expand_more</span>
+</button>
+<button class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container transition-all duration-200 active:scale-95" type="button">
+<span class="material-symbols-outlined text-base">download</span>
+<span>下载工坊</span>
+</button>
+</div>
+<!-- Copy Command Box -->
+<div class="flex items-center justify-between gap-2 bg-surface-container-low px-3.5 py-2 rounded-lg border border-outline-variant/40">
+<code class="font-body-sm text-body-sm text-on-surface truncate">npx xyx-cli install 01-positioning</code>
+<button class="inline-flex items-center gap-1 text-primary hover:text-primary-container font-label-sm text-label-sm shrink-0" onclick="copyCommand('npx xyx-cli install 01-positioning', this)" type="button">
+<span class="material-symbols-outlined text-sm">content_copy</span>
+<span>复制</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Card 02 -->
+<article class="workshop-card bg-surface-container-lowest rounded-xl p-6 warm-shadow warm-shadow-hover transition-all duration-200 flex flex-col justify-between" data-category="cat-1" data-keywords="02 读书采撷馆 读书笔记 灵感采风 书摘">
+<div>
+<div class="flex items-center justify-between gap-2 mb-4">
+<span class="px-3 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-sm text-label-sm">一｜自我定位与灵感采风</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant bg-surface-container-low px-2.5 py-0.5 rounded-full">v1.1.2</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">02 读书采撷馆</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">
+              把零散的划线、书边批注与深夜感悟，温柔地编织成结构化的主题卡片，让每一本读过的书都成为创作的活水。
+            </p>
+<div class="bg-surface-container-low rounded-lg p-3.5 mb-4">
+<div class="flex items-center gap-1.5 text-primary font-label-md text-label-md mb-1">
+<span class="material-symbols-outlined text-base">menu_book</span>
+<span>适用场景</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                读完好书却留不下输出，想把阅读积累转化为有温度的书评、随笔或观点长文。
+              </p>
+</div>
+<div class="details-panel hidden bg-surface-container rounded-lg p-3.5 mb-4 font-body-sm text-body-sm text-on-surface-variant">
+              支持导入 Kindle/微信读书笔记，自动提取金句脉络并生成 3 种不同风格的书单推荐文案。
+            </div>
+</div>
+<div class="pt-2">
+<div class="flex items-center justify-between mb-3">
+<button class="inline-flex items-center gap-1 text-primary hover:text-primary-container font-label-md text-label-md transition-colors" onclick="toggleDetails(this)" type="button">
+<span>展开详情</span>
+<span class="material-symbols-outlined text-base">expand_more</span>
+</button>
+<button class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container transition-all duration-200 active:scale-95" type="button">
+<span class="material-symbols-outlined text-base">download</span>
+<span>下载工坊</span>
+</button>
+</div>
+<div class="flex items-center justify-between gap-2 bg-surface-container-low px-3.5 py-2 rounded-lg border border-outline-variant/40">
+<code class="font-body-sm text-body-sm text-on-surface truncate">npx xyx-cli install 02-reading-salon</code>
+<button class="inline-flex items-center gap-1 text-primary hover:text-primary-container font-label-sm text-label-sm shrink-0" onclick="copyCommand('npx xyx-cli install 02-reading-salon', this)" type="button">
+<span class="material-symbols-outlined text-sm">content_copy</span>
+<span>复制</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Card 03 -->
+<article class="workshop-card bg-surface-container-lowest rounded-xl p-6 warm-shadow warm-shadow-hover transition-all duration-200 flex flex-col justify-between" data-category="cat-2" data-keywords="03 人物故事匣 内容结构 表达 访谈">
+<div>
+<div class="flex items-center justify-between gap-2 mb-4">
+<span class="px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">二｜内容结构与表达</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant bg-surface-container-low px-2.5 py-0.5 rounded-full">v1.0.8</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">03 人物故事匣</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">
+              从琐碎的访谈逐字稿或日常回忆里，打捞起真正动人的人物细节与转折弧光，写出有呼吸感的人物特写。
+            </p>
+<div class="bg-surface-container-low rounded-lg p-3.5 mb-4">
+<div class="flex items-center gap-1.5 text-secondary font-label-md text-label-md mb-1">
+<span class="material-symbols-outlined text-base">history_edu</span>
+<span>适用场景</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                撰写人物专访、女性成长故事、品牌创始人传记，或梳理自己的人生转折片段。
+              </p>
+</div>
+<div class="details-panel hidden bg-surface-container rounded-lg p-3.5 mb-4 font-body-sm text-body-sm text-on-surface-variant">
+              内置“起承转合情绪曲线”模板，协助提炼核心冲突与金句，保留受访者原声质感。
+            </div>
+</div>
+<div class="pt-2">
+<div class="flex items-center justify-between mb-3">
+<button class="inline-flex items-center gap-1 text-primary hover:text-primary-container font-label-md text-label-md transition-colors" onclick="toggleDetails(this)" type="button">
+<span>展开详情</span>
+<span class="material-symbols-outlined text-base">expand_more</span>
+</button>
+<button class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container transition-all duration-200 active:scale-95" type="button">
+<span class="material-symbols-outlined text-base">download</span>
+<span>下载工坊</span>
+</button>
+</div>
+<div class="flex items-center justify-between gap-2 bg-surface-container-low px-3.5 py-2 rounded-lg border border-outline-variant/40">
+<code class="font-body-sm text-body-sm text-on-surface truncate">npx xyx-cli install 03-story-box</code>
+<button class="inline-flex items-center gap-1 text-primary hover:text-primary-container font-label-sm text-label-sm shrink-0" onclick="copyCommand('npx xyx-cli install 03-story-box', this)" type="button">
+<span class="material-symbols-outlined text-sm">content_copy</span>
+<span>复制</span>
+</button>
+</div>
+</div>
+</article>
+</div>
+</section>
+</main>
+<!-- 5. Clean Footer -->
+<footer class="docked full-width bg-surface-container-low">
+<div class="flex flex-col md:flex-row justify-between items-center w-full max-w-7xl mx-auto px-6 md:px-12 py-8 gap-4">
+<p class="font-body-md text-body-md text-on-surface-variant">© 2025 小野心 XiaoYeXin · 独立女性AI创作工坊</p>
+<div class="flex flex-wrap items-center gap-6">
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">使用条款</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">隐私政策</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">联系我们</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">更新日志</a>
+</div>
+</div>
+</footer>
+<script>
+    function copyCommand(text, btn) {
+      navigator.clipboard.writeText(text).then(() => {
+        const label = btn.querySelector('span:last-child');
+        const original = label.textContent;
+        label.textContent = '已复制';
+        setTimeout(() => {
+          label.textContent = original;
+        }, 1600);
+      });
+    }
+
+    function toggleDetails(btn) {
+      const card = btn.closest('.workshop-card');
+      const panel = card.querySelector('.details-panel');
+      const icon = btn.querySelector('.material-symbols-outlined');
+      const label = btn.querySelector('span:first-child');
+      const isHidden = panel.classList.contains('hidden');
+      panel.classList.toggle('hidden');
+      icon.textContent = isHidden ? 'expand_less' : 'expand_more';
+      label.textContent = isHidden ? '收起详情' : '展开详情';
+    }
+
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const searchInput = document.getElementById('workshop-search');
+    const cards = document.querySelectorAll('.workshop-card');
+    let activeCategory = 'all';
+
+    function filterWorkshops() {
+      const query = searchInput.value.trim().toLowerCase();
+      cards.forEach(card => {
+        const matchesCat = activeCategory === 'all' || card.dataset.category === activeCategory;
+        const keywords = (card.dataset.keywords || '').toLowerCase();
+        const matchesQuery = !query || keywords.includes(query);
+        card.style.display = (matchesCat && matchesQuery) ? 'flex' : 'none';
+      });
+    }
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        activeCategory = btn.dataset.category;
+        filterButtons.forEach(b => {
+          b.classList.remove('bg-primary', 'text-on-primary');
+          b.classList.add('bg-surface-container-lowest', 'text-on-surface-variant');
+        });
+        btn.classList.remove('bg-surface-container-lowest', 'text-on-surface-variant');
+        btn.classList.add('bg-primary', 'text-on-primary');
+        filterWorkshops();
+      });
+    });
+
+    searchInput.addEventListener('input', filterWorkshops);
+  </script>
+</body></html>

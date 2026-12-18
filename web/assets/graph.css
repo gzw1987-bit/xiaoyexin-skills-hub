@@ -1,30 +1,30 @@
-/* 小野心 · 技能赋能星图（黑曜梅紫暗夜 × 丝绸瓷白暖昼双主题） */
+/* 小野心 · Google Stitch "Sunlit Studio" 暖阳客厅（默认） × 烛火晚茶（暗夜）双主题星图 */
 html[data-theme="dark"] {
-  --g-bg: #130F13;
-  --g-bg-radial: radial-gradient(circle at 50% 48%, #251722 0%, #130F13 68%);
-  --g-panel: rgba(27, 21, 27, 0.88);
-  --g-panel-solid: #1B151B;
-  --g-border: rgba(232, 206, 216, 0.14);
-  --g-ink: #F5EDF0;
-  --g-ink-2: #BFAFB6;
-  --g-ink-3: #8A7A82;
-  --g-accent: #E58E9E;
-  --g-accent-soft: rgba(229, 142, 158, 0.16);
-  --g-ring-guide: rgba(232, 206, 216, 0.11);
+  --g-bg: #1E1714;
+  --g-bg-radial: radial-gradient(circle at 50% 46%, #31231C 0%, #1E1714 68%);
+  --g-panel: rgba(36, 27, 23, 0.9);
+  --g-panel-solid: #241B17;
+  --g-border: rgba(242, 224, 202, 0.16);
+  --g-ink: #FBF5EC;
+  --g-ink-2: #D4C1B4;
+  --g-ink-3: #9F8A7D;
+  --g-accent: #E8967B;
+  --g-accent-soft: rgba(232, 150, 123, 0.16);
+  --g-ring-guide: rgba(242, 224, 202, 0.12);
 }
 
 html[data-theme="light"] {
-  --g-bg: #FAF7F5;
-  --g-bg-radial: radial-gradient(circle at 50% 48%, #F6EAEF 0%, #FAF7F5 70%);
-  --g-panel: rgba(255, 255, 255, 0.92);
+  --g-bg: #FFF9EF;
+  --g-bg-radial: radial-gradient(circle at 50% 44%, rgba(255, 219, 208, 0.45) 0%, rgba(242, 224, 202, 0.16) 44%, #FFF9EF 76%);
+  --g-panel: rgba(255, 252, 246, 0.9);
   --g-panel-solid: #FFFFFF;
-  --g-border: #E4D9DD;
-  --g-ink: #231A1D;
-  --g-ink-2: #5A4D52;
-  --g-ink-3: #887A7F;
-  --g-accent: #8E354A;
-  --g-accent-soft: #F7EAEF;
-  --g-ring-guide: rgba(142, 53, 74, 0.12);
+  --g-border: rgba(219, 193, 186, 0.52);
+  --g-ink: #2C211B;
+  --g-ink-2: #55433E;
+  --g-ink-3: #88726C;
+  --g-accent: #94452C;
+  --g-accent-soft: #FFDBD0;
+  --g-ring-guide: rgba(148, 69, 44, 0.11);
 }
 
 body {
@@ -130,7 +130,7 @@ body {
 
 .seg-btn.is-active {
   color: #fff;
-  background: var(--xyx-accent);
+  background: var(--xyx-primary);
 }
 
 .graph-search {
@@ -279,8 +279,8 @@ body {
 }
 
 .drawer-btn.is-solid {
-  background: var(--xyx-accent);
-  border-color: var(--xyx-accent);
+  background: var(--xyx-primary);
+  border-color: var(--xyx-primary);
   color: #fff;
 }
 

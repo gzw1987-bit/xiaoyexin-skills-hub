@@ -94,17 +94,17 @@ def render_report_html(result: dict) -> str:
 <html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>小野心 D01 赛道与人设诊断报告 · {esc(result['account'])}</title>
 <style>
-body{{margin:0;background:#FAF7F5;color:#231A1D;font-family:"PingFang SC","Noto Sans SC",sans-serif;line-height:1.75;}}
-.sheet{{max-width:920px;margin:32px auto;background:#fff;border:1px solid #E4D9DD;border-radius:18px;padding:40px 44px;box-shadow:0 12px 36px rgba(35,26,29,.06);}}
-.tag{{display:inline-block;font-size:12px;font-weight:600;color:#8E354A;background:#F7EAEF;border:1px solid #E4C7D0;border-radius:999px;padding:4px 12px;}}
+body{{margin:0;background:#FFF9EF;color:#2C211B;font-family:"PingFang SC","Noto Sans SC",sans-serif;line-height:1.78;}}
+.sheet{{max-width:920px;margin:32px auto;background:#FFFFFF;border:1px solid rgba(219,193,186,.5);border-radius:22px;padding:40px 44px;box-shadow:0 12px 36px rgba(59,42,34,.07);}}
+.tag{{display:inline-block;font-size:12px;font-weight:600;color:#793019;background:#FFDBD0;border-radius:999px;padding:5px 14px;}}
 h1{{font-family:"Noto Serif SC","Songti SC",serif;font-size:30px;margin:14px 0 6px;}}
-.sub{{color:#64575C;font-size:14px;margin:0 0 28px;}}
+.sub{{color:#55433E;font-size:14px;margin:0 0 28px;}}
 .grid{{display:grid;grid-template-columns:340px 1fr;gap:28px;align-items:start;}}
 @media(max-width:760px){{.grid{{grid-template-columns:1fr;}}}}
-.box{{background:#FAF7F5;border:1px solid #E4D9DD;border-radius:14px;padding:20px;}}
-.arch{{font-size:20px;font-family:"Noto Serif SC",serif;color:#8E354A;margin:0 0 10px;}}
-.handoff{{margin-top:24px;background:#F7EAEF;border-left:4px solid #8E354A;border-radius:10px;padding:18px 22px;}}
-.handoff h3{{margin:0 0 10px;font-size:15px;color:#8E354A;}}
+.box{{background:#F9F3EA;border-radius:16px;padding:20px;}}
+.arch{{font-size:20px;font-family:"Noto Serif SC",serif;color:#94452C;margin:0 0 10px;}}
+.handoff{{margin-top:24px;background:#F2E0CA;border-radius:14px;padding:18px 22px;}}
+.handoff h3{{margin:0 0 10px;font-size:15px;color:#793019;}}
 .handoff ul{{margin:0;padding-left:18px;font-size:14px;}}
 </style></head><body><div class="sheet">
 <span class="tag">小野心 · D01 赛道与人设诊断室</span>
@@ -113,17 +113,17 @@ h1{{font-family:"Noto Serif SC","Songti SC",serif;font-size:30px;margin:14px 0 6
 <div class="grid">
   <div class="box">
     <svg viewBox="0 0 320 320" width="100%" aria-label="赛道商业坐标系">
-      <rect x="40" y="40" width="240" height="240" fill="#fff" stroke="#D9CBD0" stroke-width="1"/>
-      <line x1="160" y1="40" x2="160" y2="280" stroke="#D9CBD0" stroke-dasharray="4 4"/>
-      <line x1="40" y1="160" x2="280" y2="160" stroke="#D9CBD0" stroke-dasharray="4 4"/>
-      <text x="100" y="64" text-anchor="middle" font-size="11" fill="#64575C">免费图书馆</text>
-      <text x="220" y="64" text-anchor="middle" font-size="11" fill="#3D6B59" font-weight="600">高潜主理人</text>
-      <text x="100" y="268" text-anchor="middle" font-size="11" fill="#64575C">模糊泛日记</text>
-      <text x="220" y="268" text-anchor="middle" font-size="11" fill="#A67942">隐形行家</text>
-      <circle cx="{dot_x:.1f}" cy="{dot_y:.1f}" r="14" fill="#8E354A" opacity="0.16"/>
-      <circle cx="{dot_x:.1f}" cy="{dot_y:.1f}" r="6" fill="#8E354A"/>
-      <text x="160" y="304" text-anchor="middle" font-size="12" fill="#231A1D">商业变现力 → ({mx})</text>
-      <text x="16" y="160" text-anchor="middle" font-size="12" fill="#231A1D" transform="rotate(-90 16 160)">信任承接力 → ({ty})</text>
+      <rect x="40" y="40" width="240" height="240" rx="8" fill="#FFFDF9" stroke="#DBC1BA" stroke-width="1"/>
+      <line x1="160" y1="40" x2="160" y2="280" stroke="#DBC1BA" stroke-dasharray="4 4"/>
+      <line x1="40" y1="160" x2="280" y2="160" stroke="#DBC1BA" stroke-dasharray="4 4"/>
+      <text x="100" y="64" text-anchor="middle" font-size="11" fill="#88726C">免费图书馆</text>
+      <text x="220" y="64" text-anchor="middle" font-size="11" fill="#436654" font-weight="600">高潜主理人</text>
+      <text x="100" y="268" text-anchor="middle" font-size="11" fill="#88726C">模糊泛日记</text>
+      <text x="220" y="268" text-anchor="middle" font-size="11" fill="#8C633B">隐形行家</text>
+      <circle cx="{dot_x:.1f}" cy="{dot_y:.1f}" r="14" fill="#C86D51" opacity="0.20"/>
+      <circle cx="{dot_x:.1f}" cy="{dot_y:.1f}" r="6" fill="#94452C"/>
+      <text x="160" y="304" text-anchor="middle" font-size="12" fill="#2C211B">商业变现力 → ({mx})</text>
+      <text x="16" y="160" text-anchor="middle" font-size="12" fill="#2C211B" transform="rotate(-90 16 160)">信任承接力 → ({ty})</text>
     </svg>
   </div>
   <div>

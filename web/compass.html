@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="小野心 × 四十二工坊 × 六维跃迁罗盘：25–40 岁女性创作者成长与 AI 杠杆六维模型。">
+  <meta name="description" content="小野心 × 四十二工坊 × 六维跃迁罗盘：25–40 岁女性创作者温暖成长与 AI 杠杆六维模型。">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <title>小野心 · 六维跃迁罗盘</title>
   <link rel="stylesheet" href="assets/tokens.css">
@@ -13,54 +13,59 @@
   <nav class="site-nav" aria-label="主导航">
     <div class="site-nav-inner">
       <a class="brand-mark" href="index.html">
-        <img src="favicon.svg" alt="" width="28" height="28">
+        <img src="favicon.svg" alt="" width="34" height="34">
         <span class="brand-mark-title">小野心</span>
-        <span class="brand-mark-sub">六维跃迁罗盘</span>
       </a>
       <div class="nav-links">
         <a class="nav-link" href="index.html">灵感工坊目录</a>
         <a class="nav-link" href="compass.html" aria-current="page">六维跃迁罗盘</a>
         <a class="nav-link" href="graph.html">技能赋能星图</a>
       </div>
+      <div class="greeting-pill">
+        <span class="greeting-dot"></span>
+        <span id="warmGreeting">午后好 · 慢慢挑</span>
+      </div>
     </div>
   </nav>
 
-  <main class="shell">
-    <article class="compass-sheet" id="compassRoot">
-      <header class="compass-top">
-        <div>
-          <h1 id="compassTitle">小野心 × 四十二工坊 × 六维跃迁罗盘</h1>
-          <p class="compass-sub" id="compassSub"></p>
+  <main class="sunlit-backdrop">
+    <div class="shell">
+      <article class="compass-sheet" id="compassRoot">
+        <header class="compass-top">
+          <div>
+            <h1 id="compassTitle">小野心 × 四十二工坊 × 六维跃迁罗盘</h1>
+            <p class="compass-sub" id="compassSub"></p>
+          </div>
+          <div class="compass-legend">
+            <div class="legend-item">
+              <svg class="legend-swatch" viewBox="0 0 28 10"><line x1="0" y1="5" x2="28" y2="5" stroke="#94452C" stroke-width="2"/><circle cx="14" cy="5" r="3.2" fill="#94452C"/></svg>
+              <span><b style="color:var(--xyx-primary)">01–03 个人品牌基本面</b> · 实线 · 实心圆 · 稳底盘</span>
+            </div>
+            <div class="legend-item">
+              <svg class="legend-swatch" viewBox="0 0 28 10"><line x1="0" y1="5" x2="28" y2="5" stroke="#436654" stroke-width="1.8" stroke-dasharray="4 3"/><polygon points="14,1.2 17.8,5 14,8.8 10.2,5" fill="#FFF9EF" stroke="#436654" stroke-width="1.6"/></svg>
+              <span><b style="color:var(--xyx-sage)">04–06 AI 杠杆跃迁力</b> · 双虚线 · 空心菱 · 造复利</span>
+            </div>
+          </div>
+        </header>
+
+        <div class="compass-layout">
+          <section class="fig-panel" aria-label="六维平衡场总坐标系">
+            <div class="fig-head">
+              <span><strong id="figCode">FIG. 01</strong> &nbsp;<span id="figTitle">六维平衡场总坐标系</span></span>
+              <span id="figSub">上半稳底盘 · 下半造复利</span>
+            </div>
+            <svg class="main-radar-svg" id="mainRadar" viewBox="-30 0 480 410" role="img" aria-label="小野心六维平衡场总坐标系"></svg>
+            <p class="reading-guide" id="readingGuide"></p>
+          </section>
+
+          <section id="halvesCol" aria-label="六维小倍数切片"></section>
         </div>
-        <div class="compass-legend">
-          <div class="legend-item">
-            <svg class="legend-swatch" viewBox="0 0 28 10"><line x1="0" y1="5" x2="28" y2="5" stroke="#8E354A" stroke-width="2"/><circle cx="14" cy="5" r="3.2" fill="#8E354A"/></svg>
-            <span><b style="color:var(--xyx-accent)">01–03 个人品牌基本面</b> · 实线 · 实心圆 · 稳底盘</span>
-          </div>
-          <div class="legend-item">
-            <svg class="legend-swatch" viewBox="0 0 28 10"><line x1="0" y1="5" x2="28" y2="5" stroke="#3D6B59" stroke-width="1.8" stroke-dasharray="4 3"/><polygon points="14,1.2 17.8,5 14,8.8 10.2,5" fill="#FAF7F5" stroke="#3D6B59" stroke-width="1.6"/></svg>
-            <span><b style="color:var(--xyx-sage)">04–06 AI 杠杆跃迁力</b> · 双虚线 · 空心菱 · 造复利</span>
-          </div>
-        </div>
-      </header>
 
-      <div class="compass-layout">
-        <section class="fig-panel" aria-label="六维平衡场总坐标系">
-          <div class="fig-head">
-            <span><strong id="figCode">FIG. 01</strong> &nbsp;<span id="figTitle">六维平衡场总坐标系</span></span>
-            <span id="figSub">上半稳底盘 · 下半造复利</span>
-          </div>
-          <svg class="main-radar-svg" id="mainRadar" viewBox="-30 0 480 410" role="img" aria-label="小野心六维平衡场总坐标系"></svg>
-          <p class="reading-guide" id="readingGuide"></p>
-        </section>
+        <section class="linked-shelf" id="linkedShelf" aria-live="polite"></section>
 
-        <section id="halvesCol" aria-label="六维小倍数切片"></section>
-      </div>
-
-      <section class="linked-shelf" id="linkedShelf" aria-live="polite"></section>
-
-      <footer class="compass-foot" id="compassFoot"></footer>
-    </article>
+        <footer class="compass-foot" id="compassFoot"></footer>
+      </article>
+    </div>
   </main>
 
   <script src="assets/fallback-data.js"></script>
