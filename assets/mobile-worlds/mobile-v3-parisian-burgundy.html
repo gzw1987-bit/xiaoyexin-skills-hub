@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>小野心 · 创作桌搭</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500&amp;family=Noto+Serif+SC:wght@400;500;600&amp;family=Noto+Serif:wght@400;500&amp;family=Noto+Sans:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "inverse-primary": "#ffb2bf",
+            "on-error-container": "#93000a",
+            "on-secondary": "#ffffff",
+            "surface": "#fbf9f6",
+            "on-secondary-fixed-variant": "#584323",
+            "surface-container-highest": "#e4e2df",
+            "inverse-on-surface": "#f2f0ed",
+            "background": "#fbf9f6",
+            "on-surface-variant": "#554245",
+            "surface-tint": "#a13a55",
+            "primary": "#5c0123",
+            "primary-fixed-dim": "#ffb2bf",
+            "primary-fixed": "#ffd9de",
+            "on-primary": "#ffffff",
+            "secondary-fixed": "#fedeb2",
+            "primary-container": "#7a1c38",
+            "tertiary": "#003317",
+            "error": "#ba1a1a",
+            "surface-dim": "#dbdad7",
+            "on-primary-container": "#ff89a2",
+            "on-tertiary": "#ffffff",
+            "surface-bright": "#fbf9f6",
+            "tertiary-container": "#004c25",
+            "surface-container-high": "#eae8e5",
+            "secondary-fixed-dim": "#e0c298",
+            "on-secondary-container": "#78603e",
+            "secondary-container": "#fedeb2",
+            "error-container": "#ffdad6",
+            "on-primary-fixed": "#3f0015",
+            "surface-container-lowest": "#ffffff",
+            "tertiary-fixed-dim": "#92d6a2",
+            "surface-container": "#efeeeb",
+            "on-primary-fixed-variant": "#82223e",
+            "on-secondary-fixed": "#281800",
+            "on-background": "#1b1c1a",
+            "secondary": "#725b38",
+            "on-error": "#ffffff",
+            "surface-container-low": "#f5f3f0",
+            "tertiary-fixed": "#aef2bc",
+            "on-tertiary-container": "#7abc8a",
+            "outline-variant": "#dbc0c3",
+            "on-tertiary-fixed-variant": "#0a522a",
+            "on-tertiary-fixed": "#00210d",
+            "surface-variant": "#e4e2df",
+            "outline": "#887175",
+            "on-surface": "#1b1c1a",
+            "inverse-surface": "#30312f"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-md": "1rem",
+            "margin": "1.25rem",
+            "gutter": "1rem",
+            "space-xl": "2.5rem",
+            "space-lg": "1.5rem",
+            "space-xs": "0.25rem",
+            "space-sm": "0.5rem"
+          },
+          "fontFamily": {
+            "display-lg": ["Noto Serif", "Noto Serif SC", "serif"],
+            "headline-md": ["Noto Serif", "Noto Serif SC", "serif"],
+            "label-lg": ["Noto Sans", "Noto Sans SC", "sans-serif"],
+            "label-md": ["Noto Sans", "Noto Sans SC", "sans-serif"],
+            "headline-lg": ["Noto Serif", "Noto Serif SC", "serif"],
+            "headline-sm": ["Noto Serif", "Noto Serif SC", "serif"],
+            "body-sm": ["Noto Sans", "Noto Sans SC", "sans-serif"],
+            "body-md": ["Noto Sans", "Noto Sans SC", "sans-serif"],
+            "label-sm": ["Noto Sans", "Noto Sans SC", "sans-serif"],
+            "body-lg": ["Noto Sans", "Noto Sans SC", "sans-serif"]
+          },
+          "fontSize": {
+            "display-lg": ["32px", { "lineHeight": "42px", "letterSpacing": "-0.02em", "fontWeight": "500" }],
+            "headline-md": ["20px", { "lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "500" }],
+            "label-lg": ["13px", { "lineHeight": "18px", "letterSpacing": "0.06em", "fontWeight": "500" }],
+            "label-md": ["11px", { "lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "500" }],
+            "headline-lg": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "headline-sm": ["17px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "500" }],
+            "body-sm": ["12px", { "lineHeight": "18px", "letterSpacing": "0.02em", "fontWeight": "400" }],
+            "body-md": ["14px", { "lineHeight": "22px", "letterSpacing": "0.01em", "fontWeight": "400" }],
+            "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.1em", "fontWeight": "500" }],
+            "body-lg": ["16px", { "lineHeight": "26px", "letterSpacing": "0.01em", "fontWeight": "400" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 20;
+      font-size: 20px;
+      line-height: 1;
+    }
+    body {
+      background-color: #fbf9f6;
+      color: #1b1c1a;
+      -webkit-font-smoothing: antialiased;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col items-center">
+<div class="w-full max-w-md min-h-screen flex flex-col bg-surface relative pb-36">
+<!-- TopAppBar (Shared Component) -->
+<header class="w-full bg-surface">
+<div class="flex justify-between items-center w-full px-margin py-space-md max-w-md mx-auto">
+<button aria-label="菜单" class="text-on-surface-variant hover:text-primary transition-colors duration-200 active:opacity-80 flex items-center justify-center" type="button">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<span class="font-headline-md text-headline-md font-bold tracking-tight text-on-surface">小野心 · 创作桌搭</span>
+<button class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-200 active:opacity-80" type="button">索引</button>
+</div>
+</header>
+<!-- 1) Minimalist Luxury Masthead -->
+<section class="px-margin pt-space-sm">
+<div class="relative flex items-center justify-center py-space-md border-b border-outline-variant">
+<h1 class="font-headline-sm text-headline-sm text-on-surface tracking-widest text-center">小 野 心 · 42 间创作工坊</h1>
+<button class="absolute right-0 font-label-sm text-label-sm text-secondary hover:text-primary transition-colors duration-200" onclick="showToast('小程序码已保存至相册')" type="button">小程序码</button>
+</div>
+</section>
+<!-- 2) Clean 4-Item Text Tab Strip -->
+<nav aria-label="工坊分类" class="px-margin pt-space-lg">
+<div class="flex items-center justify-between border-b border-outline-variant">
+<button class="tab-btn pb-space-sm font-label-lg text-label-lg text-primary-container border-b-2 border-primary-container transition-colors duration-200" data-tab="新手精选" onclick="switchTab(this)" type="button">新手精选</button>
+<button class="tab-btn pb-space-sm font-label-lg text-label-lg text-on-surface-variant border-b-2 border-transparent hover:text-primary transition-colors duration-200" data-tab="写作" onclick="switchTab(this)" type="button">写作</button>
+<button class="tab-btn pb-space-sm font-label-lg text-label-lg text-on-surface-variant border-b-2 border-transparent hover:text-primary transition-colors duration-200" data-tab="视觉" onclick="switchTab(this)" type="button">视觉</button>
+<button class="tab-btn pb-space-sm font-label-lg text-label-lg text-on-surface-variant border-b-2 border-transparent hover:text-primary transition-colors duration-200" data-tab="变现" onclick="switchTab(this)" type="button">变现</button>
+</div>
+</nav>
+<!-- 3) Featured Lookbook Block -->
+<section class="px-margin pt-space-lg">
+<div class="border border-outline-variant rounded-lg p-space-lg bg-surface">
+<div class="flex items-center justify-between mb-space-md">
+<span class="font-label-sm text-label-sm text-secondary tracking-widest">CURATED NO.16</span>
+<span class="w-8 h-px bg-outline-variant"></span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-space-sm">品牌审美管家</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-lg">把你的色彩、字体和封面质感一次定格，告别杂乱。</p>
+<button class="w-full bg-primary-container text-on-primary font-label-lg text-label-lg py-3 px-space-md rounded-lg hover:bg-primary transition-colors duration-200 active:opacity-80 flex items-center justify-center" onclick="showToast('口令已复制，正在前往 WorkBuddy')" type="button">
+<span>复制口令 · 去 WorkBuddy 使用 →</span>
+</button>
+</div>
+</section>
+<!-- 4) Ultra-clean Magazine Index List -->
+<section class="px-margin pt-space-xl">
+<div class="border-t border-outline-variant">
+<!-- Item 11 -->
+<div class="flex items-center justify-between py-space-md border-b border-outline-variant gap-space-sm">
+<div class="flex-1 min-w-0">
+<p class="font-body-md text-body-md text-on-surface truncate">
+<span class="text-secondary font-headline-sm mr-1">11</span>
+<span class="text-outline-variant mx-1">/</span>
+<span class="font-medium">小红书图文坊</span>
+<span class="text-on-surface-variant"> — 长文拆成高级竖版图文</span>
+</p>
+</div>
+<button class="shrink-0 font-label-md text-label-md text-primary-container border border-outline-variant rounded-lg px-2.5 py-1 hover:border-primary-container transition-colors duration-200" onclick="toggleSelect(this)" type="button">[使用]</button>
+</div>
+<!-- Item 06 -->
+<div class="flex items-center justify-between py-space-md border-b border-outline-variant gap-space-sm">
+<div class="flex-1 min-w-0">
+<p class="font-body-md text-body-md text-on-surface truncate">
+<span class="text-secondary font-headline-sm mr-1">06</span>
+<span class="text-outline-variant mx-1">/</span>
+<span class="font-medium">文字去班味</span>
+<span class="text-on-surface-variant"> — 洗掉 AI 腔更有个人语气</span>
+</p>
+</div>
+<button class="shrink-0 font-label-md text-label-md text-primary-container border border-outline-variant rounded-lg px-2.5 py-1 hover:border-primary-container transition-colors duration-200" onclick="toggleSelect(this)" type="button">[使用]</button>
+</div>
+<!-- Item 15 -->
+<div class="flex items-center justify-between py-space-md border-b border-outline-variant gap-space-sm">
+<div class="flex-1 min-w-0">
+<p class="font-body-md text-body-md text-on-surface truncate">
+<span class="text-secondary font-headline-sm mr-1">15</span>
+<span class="text-outline-variant mx-1">/</span>
+<span class="font-medium">活动海报馆</span>
+<span class="text-on-surface-variant"> — 3 分钟出杂志感活动海报</span>
+</p>
+</div>
+<button class="shrink-0 font-label-md text-label-md text-primary-container border border-outline-variant rounded-lg px-2.5 py-1 hover:border-primary-container transition-colors duration-200" onclick="toggleSelect(this)" type="button">[使用]</button>
+</div>
+</div>
+</section>
+<!-- 5) Refined Black-and-Champagne Bottom Sticky Bar -->
+<div class="fixed bottom-16 left-0 right-0 w-full max-w-md mx-auto z-40 px-margin pb-space-sm">
+<div class="bg-on-surface text-surface rounded-lg px-space-md py-space-sm flex items-center justify-between border border-outline-variant">
+<div class="flex items-center gap-space-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+<span class="font-label-lg text-label-lg text-surface" id="selected-count">已选 2 间工坊</span>
+</div>
+<button class="bg-primary-container text-on-primary font-label-lg text-label-lg px-space-md py-2 rounded-lg hover:bg-primary transition-colors duration-200 active:opacity-80" onclick="showToast('已打包 2 间工坊前往 WorkBuddy')" type="button">打包去 WorkBuddy</button>
+</div>
+</div>
+<!-- BottomNavBar (Shared Component) -->
+<nav aria-label="主导航" class="fixed bottom-0 left-0 right-0 w-full z-50 flex justify-around items-center px-margin py-space-sm max-w-md mx-auto bg-surface">
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-3 py-1.5 hover:text-primary transition-colors duration-200 active:opacity-80" href="#desk">
+<span class="material-symbols-outlined">auto_awesome_mosaic</span>
+<span class="font-label-sm text-label-sm mt-0.5">桌搭</span>
+</a>
+<a aria-current="page" class="flex flex-col items-center justify-center bg-primary-container text-on-primary rounded-lg px-3 py-1.5 transition-colors duration-200 active:opacity-80" href="#workshops">
+<span class="material-symbols-outlined">workspaces</span>
+<span class="font-label-sm text-label-sm mt-0.5">工坊</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-3 py-1.5 hover:text-primary transition-colors duration-200 active:opacity-80" href="#list">
+<span class="material-symbols-outlined">bookmarks</span>
+<span class="font-label-sm text-label-sm mt-0.5">清单</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-3 py-1.5 hover:text-primary transition-colors duration-200 active:opacity-80" href="#profile">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label-sm text-label-sm mt-0.5">我的</span>
+</a>
+</nav>
+</div>
+<!-- Minimal Editorial Toast -->
+<div class="fixed top-16 left-1/2 -translate-x-1/2 z-50 bg-on-surface text-surface font-label-md text-label-md px-space-md py-space-sm rounded-lg opacity-0 pointer-events-none transition-opacity duration-200" id="toast">
+    提示信息
+  </div>
+<script>
+    let selectedCount = 2;
+
+    function switchTab(el) {
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        btn.classList.remove('text-primary-container', 'border-primary-container');
+        btn.classList.add('text-on-surface-variant', 'border-transparent');
+      });
+      el.classList.remove('text-on-surface-variant', 'border-transparent');
+      el.classList.add('text-primary-container', 'border-primary-container');
+    }
+
+    function toggleSelect(btn) {
+      const isSelected = btn.textContent.trim() === '[已选]';
+      if (isSelected) {
+        btn.textContent = '[使用]';
+        btn.classList.remove('bg-primary-container', 'text-on-primary', 'border-primary-container');
+        btn.classList.add('text-primary-container', 'border-outline-variant');
+        selectedCount = Math.max(0, selectedCount - 1);
+      } else {
+        btn.textContent = '[已选]';
+        btn.classList.remove('text-primary-container', 'border-outline-variant');
+        btn.classList.add('bg-primary-container', 'text-on-primary', 'border-primary-container');
+        selectedCount += 1;
+      }
+      document.getElementById('selected-count').textContent = `已选 ${selectedCount} 间工坊`;
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      toast.textContent = msg;
+      toast.classList.remove('opacity-0');
+      toast.classList.add('opacity-100');
+      setTimeout(() => {
+        toast.classList.remove('opacity-100');
+        toast.classList.add('opacity-0');
+      }, 2000);
+    }
+  </script>
+</body></html>

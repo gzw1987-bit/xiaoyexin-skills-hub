@@ -1,0 +1,795 @@
+{
+  "schemaVersion": 1,
+  "id": "viral-templates",
+  "name": "爆款流量模板",
+  "shortName": "爆款",
+  "goal": "可直接套拍的竖屏口播版式与分秒骨架，自带合规体检",
+  "package": "xyx-viral-templates",
+  "version": "1.0.0",
+  "downloadUrl": "assets/packages/xyx-viral-templates.zip",
+  "sizeBytes": 373345,
+  "sha256": "20561838de999344",
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "safe_top_px": 140,
+    "safe_bottom_px": 300,
+    "safe_right_px": 150
+  },
+  "archetypes": {
+    "A": {
+      "name": "顶部双层大字 + 中英双语底字幕",
+      "description": "毛笔/楷体/衬线双层大字置于人物头顶上方，底部配黄白描边中英双语字幕，可选片尾圆形头像关注卡。",
+      "header_style": "layered_brush",
+      "subtitle_style": "bilingual_center",
+      "font_role_title": "brush",
+      "font_role_body": "sans"
+    },
+    "B": {
+      "name": "双行招牌标题 + 错落描边大字",
+      "description": "顶部粉/橘/金粗衬线「主标题 + | 副标题 |」双行招牌，底部错落/阶梯大号描边字幕；可选暗角、黑底聚光圆切、评论贴片。",
+      "header_style": "dual_bar_serif",
+      "subtitle_style": "staggered_bold",
+      "font_role_title": "serif_bold",
+      "font_role_body": "sans_bold"
+    },
+    "C": {
+      "name": "极简金句 / 暗黑双行顶标",
+      "description": "克制高级的情绪独白：极简居中纯白衬线短句，或暗色背景配白黄双行粗黑顶标。",
+      "header_style": "minimal_dark",
+      "subtitle_style": "minimal_clean",
+      "font_role_title": "serif",
+      "font_role_body": "serif"
+    },
+    "D": {
+      "name": "黄黑撞色 / 胶囊标签快剪",
+      "description": "强视觉反差与高停顿率：黄黑撞色大字或黄底黑字小胶囊标签，适合快节奏短口播。",
+      "header_style": "high_contrast_yellow",
+      "subtitle_style": "pill_emphasis",
+      "font_role_title": "sans_black",
+      "font_role_body": "sans_bold"
+    }
+  },
+  "skeletons": {
+    "affirmation_year": {
+      "name": "年度/当下状态肯定",
+      "beats": [
+        "0-3s 坚定开场：先用一句话给观众吃定心丸（不用神秘化断言）",
+        "3-9s 重复强化：换角度说出 1 个具体正在变好的日常信号",
+        "9-14s 温暖收口：用一句积极短句收尾，改为自然开放式提问互动"
+      ],
+      "sample_hook": "再跟你说一次，今年真的会慢慢变好"
+    },
+    "self_worth": {
+      "name": "自我肯定与治愈",
+      "beats": [
+        "0-3s 情绪共鸣：点出对方最近的委屈或自我怀疑",
+        "3-7s 核心金句：给出 1 句简单有力、可复述的自我肯定",
+        "7-12s 鼓励收口：把视角拉回具体的当下行动"
+      ],
+      "sample_hook": "你值得被认真对待"
+    },
+    "family_good_news": {
+      "name": "家庭/生活三件好变化",
+      "beats": [
+        "0-3s 总标题钩子：点明即将分享的 3 件具体好变化",
+        "3-20s 分条展开：1、成长/关系；2、工作/现金流；3、生活状态",
+        "20-28s 祝福收口：结合当下季节或月份送出真诚祝愿"
+      ],
+      "sample_hook": "接下来这三个变化，值得好好接住"
+    },
+    "speak_desire": {
+      "name": "把目标大声说出来",
+      "beats": [
+        "0-3s 直接邀请：让观众直面自己真正想要的结果",
+        "3-14s 排比列举：事业、收入、关系、自我成长（改成写实可落地目标）",
+        "14-20s 信念收口：说清“明确目标后，下一步先做哪件小事”"
+      ],
+      "sample_hook": "想要什么，先大方说出来"
+    },
+    "child_blessing": {
+      "name": "写给孩子的祝福",
+      "beats": [
+        "0-4s 人群呼唤：面向有孩子的父母开场",
+        "4-24s 具体祝愿：品格、健康、遇良师益友、独立前行",
+        "24-35s 父母立场收口：表达陪伴与信任，引发家长共鸣留言"
+      ],
+      "sample_hook": "写给家有孩子的你"
+    },
+    "waiting_comfort": {
+      "name": "等待好消息的安慰",
+      "beats": [
+        "0-3s 戳中等待焦虑：你最近是不是也在等一个结果？",
+        "3-8s 情绪接住：告诉对方这段沉默期不是白费",
+        "8-12s 温柔收口：鼓励稳住节奏，好结果需要一点时间"
+      ],
+      "sample_hook": "好消息正在路上"
+    },
+    "life_insight": {
+      "name": "反常识人生感悟",
+      "beats": [
+        "0-2s 提问开场：抛出一个让人想停下来听答案的问题",
+        "2-7s 反转解答：把“吃过的亏/走过的弯路”重新定义为成长资本",
+        "7-10s 留白收口：一句短句收尾，留给观众回味"
+      ],
+      "sample_hook": "什么才是真正的底气"
+    },
+    "turning_point": {
+      "name": "低谷后的转折信号",
+      "beats": [
+        "0-3s 节奏钩子：用温和时间感建立期待（避免绝对期限承诺）",
+        "3-10s 痛点照应：点出之前卡住的难点与松动的迹象",
+        "10-16s 开放收口：问观众“你最期待哪件事先有进展”"
+      ],
+      "sample_hook": "撑过这一段，转机就来了"
+    },
+    "two_good_things": {
+      "name": "两件值得期待的好事",
+      "beats": [
+        "0-3s 双件事预告：抛出一二两件正向变化（去掉迷信/玄学措辞）",
+        "3-9s 第一件：有人愿意拉你一把 / 合作或认可到来",
+        "9-15s 第二件：过去的踏实付出开始有回音 / 节奏变顺"
+      ],
+      "sample_hook": "两件好事正在发生"
+    },
+    "smooth_acceptance": {
+      "name": "从容接纳好生活",
+      "beats": [
+        "0-3s 冷静顶标：克制、笃定地打开情绪空间",
+        "3-11s 三层递进：机会、能量、关系",
+        "11-15s 平静收口：学会安心接住变好的日子"
+      ],
+      "sample_hook": "稳稳接住你的好日子"
+    }
+  },
+  "presets": [
+    {
+      "id": "V01",
+      "index": 1,
+      "name": "今年特别好 · 书架前",
+      "aliases": [
+        "1号",
+        "V01",
+        "书架前",
+        "今年特别好",
+        "片尾关注卡款"
+      ],
+      "theme": "今年特别好",
+      "archetype": "A",
+      "skeleton": "affirmation_year",
+      "target_duration_sec": 14.5,
+      "scene_hint": "室内书架/工作台背景，平视半身近景",
+      "title_line1": "你听好了",
+      "title_line2": "今年特别好",
+      "title_primary_color": "#FFFFFF",
+      "title_accent_color": "#F7D94C",
+      "subtitle_primary_color": "#FFF29C",
+      "subtitle_secondary_color": "#FFFFFF",
+      "bilingual": true,
+      "effects": {
+        "vignette": false,
+        "vignette_strength": 0.0,
+        "spotlight": false,
+        "comment_sticker": false,
+        "numbered_subtitles": false,
+        "pill_badge": false,
+        "end_card": true,
+        "end_card_text": "点赞 · 关注 · 收藏"
+      },
+      "compliance_notes": "原片含固定暗号回应引导，建议改为自然开放式提问（如“你今年最期待哪件事变好？”）。",
+      "sample_sub": "今年会慢慢变好",
+      "sample_en": "This year gets brighter"
+    },
+    {
+      "id": "V02",
+      "index": 2,
+      "name": "说一句“我值得”",
+      "aliases": [
+        "2号",
+        "V02",
+        "我值得",
+        "自我肯定"
+      ],
+      "theme": "自我肯定",
+      "archetype": "A",
+      "skeleton": "self_worth",
+      "target_duration_sec": 8.0,
+      "scene_hint": "室内暖光固定近景，可配合双手合十或轻拍胸口动作",
+      "title_line1": "你值得",
+      "title_line2": "被光找到",
+      "title_primary_color": "#FFFFFF",
+      "title_accent_color": "#FFE066",
+      "subtitle_primary_color": "#FFFFFF",
+      "subtitle_secondary_color": "#FFE066",
+      "bilingual": true,
+      "effects": {
+        "vignette": false,
+        "vignette_strength": 0.0,
+        "spotlight": false,
+        "comment_sticker": false,
+        "numbered_subtitles": false,
+        "pill_badge": false,
+        "end_card": false
+      },
+      "compliance_notes": "情绪治愈向，平台友好度高；避免夸大承诺即可。",
+      "sample_sub": "你值得被认真对待",
+      "sample_en": "You deserve gentle light"
+    },
+    {
+      "id": "V03",
+      "index": 3,
+      "name": "三喜临门 · 车内聚光款",
+      "aliases": [
+        "3号",
+        "V03",
+        "车内三喜",
+        "三喜临门",
+        "聚光款",
+        "七月三喜"
+      ],
+      "theme": "家庭与好运",
+      "archetype": "B",
+      "skeleton": "family_good_news",
+      "target_duration_sec": 28.3,
+      "scene_hint": "车内/通勤随拍口播，表情自然有亲和力",
+      "title_line1": "迎来三件好变化",
+      "title_line2": "| 成长 · 收入 · 好状态 |",
+      "title_primary_color": "#FF6FA5",
+      "title_accent_color": "#FFFFFF",
+      "subtitle_primary_color": "#FFFFFF",
+      "subtitle_secondary_color": "#FFE066",
+      "bilingual": false,
+      "effects": {
+        "vignette": false,
+        "vignette_strength": 0.0,
+        "spotlight": true,
+        "spotlight_default_range": [
+          0.28,
+          0.42
+        ],
+        "comment_sticker": false,
+        "numbered_subtitles": false,
+        "pill_badge": false,
+        "end_card": false
+      },
+      "compliance_notes": "中段含黑底圆形聚光强调转场；文案请将“贵人/财运齐至”改为具体日常努力与好变化。",
+      "sample_sub": "踏实做事，开始有回音",
+      "sample_en": ""
+    },
+    {
+      "id": "V04",
+      "index": 4,
+      "name": "把愿望说出来 · 橘金贴片款",
+      "aliases": [
+        "4号",
+        "V04",
+        "说出愿望",
+        "上岸与爱情",
+        "贴片款"
+      ],
+      "theme": "说出愿望",
+      "archetype": "B",
+      "skeleton": "speak_desire",
+      "target_duration_sec": 20.5,
+      "scene_hint": "室内固定近景，笑容有感染力",
+      "title_line1": "把目标大声说出来",
+      "title_line2": "| 清晰才有方向 |",
+      "title_primary_color": "#F6A065",
+      "title_accent_color": "#FFFFFF",
+      "subtitle_primary_color": "#FFFFFF",
+      "subtitle_secondary_color": "#FFE066",
+      "bilingual": false,
+      "effects": {
+        "vignette": false,
+        "vignette_strength": 0.0,
+        "spotlight": false,
+        "comment_sticker": true,
+        "numbered_subtitles": false,
+        "pill_badge": false,
+        "end_card": false
+      },
+      "compliance_notes": "原片含“想要3000万/说话很准”等夸大词，对外模板请替换成真实具体的小目标，贴片请使用脱敏或自有评论图。",
+      "sample_sub": "把真正想要的目标说出口",
+      "sample_en": ""
+    },
+    {
+      "id": "V05",
+      "index": 5,
+      "name": "送给孩子的祝福 · 圆角字幕款",
+      "aliases": [
+        "5号",
+        "V05",
+        "送给儿子",
+        "家庭祝福",
+        "孩子祝福"
+      ],
+      "theme": "家庭祝福",
+      "archetype": "B",
+      "skeleton": "child_blessing",
+      "target_duration_sec": 34.6,
+      "scene_hint": "室内柔和光固定近景，眼神真诚温和",
+      "title_line1": "写给家有孩子的你",
+      "title_line2": "| 平安 · 独立 · 向上 |",
+      "title_primary_color": "#FF7EA8",
+      "title_accent_color": "#FFFFFF",
+      "subtitle_primary_color": "#FFE066",
+      "subtitle_secondary_color": "#FFFFFF",
+      "bilingual": false,
+      "effects": {
+        "vignette": false,
+        "vignette_strength": 0.0,
+        "spotlight": false,
+        "comment_sticker": false,
+        "numbered_subtitles": false,
+        "pill_badge": true,
+        "pill_text_mode": "subtitle_box",
+        "end_card": false
+      },
+      "compliance_notes": "原片“注定一顺百顺”易触发绝对化/迷信黄线，建议替换为父母视角真诚祝愿。",
+      "sample_sub": "愿你遇事从容，眼里有光",
+      "sample_en": ""
+    },
+    {
+      "id": "V06",
+      "index": 6,
+      "name": "今年特别好 · 户外树下",
+      "aliases": [
+        "6号",
+        "V06",
+        "户外树下",
+        "今年特别好户外"
+      ],
+      "theme": "今年特别好",
+      "archetype": "A",
+      "skeleton": "affirmation_year",
+      "target_duration_sec": 10.7,
+      "scene_hint": "户外绿植自然光手持近景，步伐轻松",
+      "title_line1": "今年特别好",
+      "title_line2": "一切都在变顺",
+      "title_primary_color": "#FFFFFF",
+      "title_accent_color": "#FFE66D",
+      "subtitle_primary_color": "#FFF6C2",
+      "subtitle_secondary_color": "#FFFFFF",
+      "bilingual": true,
+      "effects": {
+        "vignette": false,
+        "vignette_strength": 0.0,
+        "spotlight": false,
+        "comment_sticker": false,
+        "numbered_subtitles": false,
+        "pill_badge": false,
+        "end_card": false
+      },
+      "compliance_notes": "与 V01/V07 同题不同拍法；去掉固定回复暗号，改成自然互动。",
+      "sample_sub": "一切都在慢慢变顺",
+      "sample_en": "Things are falling into place"
+    },
+    {
+      "id": "V07",
+      "index": 7,
+      "name": "今年特别好 · 黄白强对比款",
+      "aliases": [
+        "7号",
+        "V07",
+        "白衣室内",
+        "黄白强对比"
+      ],
+      "theme": "今年特别好",
+      "archetype": "D",
+      "skeleton": "affirmation_year",
+      "target_duration_sec": 11.6,
+      "scene_hint": "浅色上衣室内近景，语速明快",
+      "title_line1": "再说一遍",
+      "title_line2": "你正在变好",
+      "title_primary_color": "#FFD43B",
+      "title_accent_color": "#FFFFFF",
+      "subtitle_primary_color": "#FFD43B",
+      "subtitle_secondary_color": "#FFFFFF",
+      "bilingual": false,
+      "effects": {
+        "vignette": false,
+        "vignette_strength": 0.0,
+        "spotlight": false,
+        "comment_sticker": false,
+        "numbered_subtitles": false,
+        "pill_badge": false,
+        "end_card": false
+      },
+      "compliance_notes": "适合作为短平快 Affirmation 口播；结尾勿强制刷屏回复。",
+      "sample_sub": "撑过去，就是新起点",
+      "sample_en": ""
+    },
+    {
+      "id": "V08",
+      "index": 8,
+      "name": "正在等一个好消息 · 户外走拍",
+      "aliases": [
+        "8号",
+        "V08",
+        "好消息",
+        "等待与安慰"
+      ],
+      "theme": "等待与安慰",
+      "archetype": "A",
+      "skeleton": "waiting_comfort",
+      "target_duration_sec": 10.7,
+      "scene_hint": "户外树荫慢走拍，镜头稳、声音清晰",
+      "title_line1": "好消息",
+      "title_line2": "正在路上",
+      "title_primary_color": "#E6F5C9",
+      "title_accent_color": "#FFE066",
+      "subtitle_primary_color": "#FFFFFF",
+      "subtitle_secondary_color": "#E6F5C9",
+      "bilingual": true,
+      "effects": {
+        "vignette": false,
+        "vignette_strength": 0.0,
+        "spotlight": false,
+        "comment_sticker": false,
+        "numbered_subtitles": false,
+        "pill_badge": false,
+        "end_card": false
+      },
+      "compliance_notes": "情感安慰类，合规风险低；避免承诺具体日期必出结果。",
+      "sample_sub": "安静的努力不会白费",
+      "sample_en": "Good news is on the way"
+    },
+    {
+      "id": "V09",
+      "index": 9,
+      "name": "什么是顶级福报 · 极简独白",
+      "aliases": [
+        "9号",
+        "V09",
+        "顶级福报",
+        "极简款",
+        "人生感悟"
+      ],
+      "theme": "人生感悟",
+      "archetype": "C",
+      "skeleton": "life_insight",
+      "target_duration_sec": 7.8,
+      "scene_hint": "室内干净浅背景，固定近景，表情克制松弛",
+      "title_line1": "",
+      "title_line2": "",
+      "title_primary_color": "#FFFFFF",
+      "title_accent_color": "#FFFFFF",
+      "subtitle_primary_color": "#FFFFFF",
+      "subtitle_secondary_color": "#EAEAEA",
+      "bilingual": false,
+      "effects": {
+        "vignette": true,
+        "vignette_strength": 0.25,
+        "spotlight": false,
+        "comment_sticker": false,
+        "numbered_subtitles": false,
+        "pill_badge": false,
+        "end_card": false
+      },
+      "compliance_notes": "无顶标、靠提问节奏和干净画面抓停留，适合知识/清醒成长号。",
+      "sample_sub": "走过的弯路，都是底气",
+      "sample_en": ""
+    },
+    {
+      "id": "V10",
+      "index": 10,
+      "name": "转折将至 · 温和期限款",
+      "aliases": [
+        "10号",
+        "V10",
+        "三天后",
+        "转折将至"
+      ],
+      "theme": "近期转折",
+      "archetype": "A",
+      "skeleton": "turning_point",
+      "target_duration_sec": 11.7,
+      "scene_hint": "室内亮光半身近景，表情带笑",
+      "title_line1": "转折将至",
+      "title_line2": "准备接住机会",
+      "title_primary_color": "#FFFFFF",
+      "title_accent_color": "#FFE066",
+      "subtitle_primary_color": "#FFE066",
+      "subtitle_secondary_color": "#FFFFFF",
+      "bilingual": true,
+      "effects": {
+        "vignette": false,
+        "vignette_strength": 0.0,
+        "spotlight": false,
+        "comment_sticker": false,
+        "numbered_subtitles": false,
+        "pill_badge": false,
+        "end_card": false
+      },
+      "compliance_notes": "原片“3天后准时出现/我说话很准”属绝对期限断言，建议改为“接下来这段时间，转机慢慢显露”。",
+      "sample_sub": "转机正在慢慢显露",
+      "sample_en": "A turning point is near"
+    },
+    {
+      "id": "V11",
+      "index": 11,
+      "name": "顺到不可思议 · 暗黑顶标款",
+      "aliases": [
+        "11号",
+        "V11",
+        "高维提示",
+        "顺到不可思议",
+        "暗黑款"
+      ],
+      "theme": "接纳好运",
+      "archetype": "C",
+      "skeleton": "smooth_acceptance",
+      "target_duration_sec": 15.0,
+      "scene_hint": "深色/纯黑背景，面部主光柔和立体",
+      "title_line1": "清醒提醒",
+      "title_line2": "顺到不可思议",
+      "title_primary_color": "#FFFFFF",
+      "title_accent_color": "#F5D76E",
+      "subtitle_primary_color": "#FFFFFF",
+      "subtitle_secondary_color": "#F5D76E",
+      "bilingual": false,
+      "effects": {
+        "vignette": true,
+        "vignette_strength": 0.55,
+        "spotlight": false,
+        "comment_sticker": false,
+        "numbered_subtitles": false,
+        "pill_badge": false,
+        "end_card": false
+      },
+      "compliance_notes": "原片顶标“高维提示”易触及玄学黄线，默认替换为“清醒提醒”或用户自定栏目名。",
+      "sample_sub": "稳稳接住变好的日子",
+      "sample_en": ""
+    },
+    {
+      "id": "V12",
+      "index": 12,
+      "name": "大声喊出渴望 · 橘金力量款",
+      "aliases": [
+        "12号",
+        "V12",
+        "大声喊出渴望",
+        "橘金款"
+      ],
+      "theme": "说出愿望",
+      "archetype": "B",
+      "skeleton": "speak_desire",
+      "target_duration_sec": 15.6,
+      "scene_hint": "室内干净窗帘/白墙背景，配合手势加强语气",
+      "title_line1": "大声说出目标",
+      "title_line2": "| 表达真有力量 |",
+      "title_primary_color": "#F4A261",
+      "title_accent_color": "#FFFFFF",
+      "subtitle_primary_color": "#FFFFFF",
+      "subtitle_secondary_color": "#FFE066",
+      "bilingual": false,
+      "effects": {
+        "vignette": true,
+        "vignette_strength": 0.25,
+        "spotlight": false,
+        "comment_sticker": false,
+        "numbered_subtitles": false,
+        "pill_badge": false,
+        "end_card": false
+      },
+      "compliance_notes": "把空泛暴富口号改为具体职业/店铺/生活阶段目标，更具可信度。",
+      "sample_sub": "清晰表达，自有力量",
+      "sample_en": ""
+    },
+    {
+      "id": "V13",
+      "index": 13,
+      "name": "好运马上就到 · 黄黑胶囊款",
+      "aliases": [
+        "13号",
+        "V13",
+        "七月好运",
+        "黄黑款",
+        "胶囊款"
+      ],
+      "theme": "贵人与归还",
+      "archetype": "D",
+      "skeleton": "two_good_things",
+      "target_duration_sec": 20.8,
+      "scene_hint": "户外街景/建筑前随拍，节奏干脆",
+      "title_line1": "新的好机会",
+      "title_line2": "马上就到",
+      "title_primary_color": "#FFD43B",
+      "title_accent_color": "#FFFFFF",
+      "subtitle_primary_color": "#111111",
+      "subtitle_secondary_color": "#FFD43B",
+      "bilingual": true,
+      "effects": {
+        "vignette": false,
+        "vignette_strength": 0.0,
+        "spotlight": false,
+        "comment_sticker": false,
+        "numbered_subtitles": false,
+        "pill_badge": true,
+        "pill_text_mode": "yellow_capsule",
+        "end_card": false
+      },
+      "compliance_notes": "底部黄底黑字胶囊极抓眼；原片“很准的 accurate/贵人必到”建议改为踏实表达。",
+      "sample_sub": "先把手头这件事做深",
+      "sample_en": "Focus on what matters"
+    },
+    {
+      "id": "V14",
+      "index": 14,
+      "name": "两件好事 · 窗帘前粉标款",
+      "aliases": [
+        "14号",
+        "V14",
+        "两件好事窗帘",
+        "两大好事"
+      ],
+      "theme": "贵人与归还",
+      "archetype": "B",
+      "skeleton": "two_good_things",
+      "target_duration_sec": 15.0,
+      "scene_hint": "室内窗帘前正面口播，手势比 1、2 分点",
+      "title_line1": "两件好事将发生",
+      "title_line2": "| 认可 · 回报 |",
+      "title_primary_color": "#FF6FA5",
+      "title_accent_color": "#FFFFFF",
+      "subtitle_primary_color": "#FFFFFF",
+      "subtitle_secondary_color": "#FF9EC4",
+      "bilingual": false,
+      "effects": {
+        "vignette": false,
+        "vignette_strength": 0.0,
+        "spotlight": false,
+        "comment_sticker": false,
+        "numbered_subtitles": true,
+        "pill_badge": false,
+        "end_card": false
+      },
+      "compliance_notes": "原片含“玄学真的很准/欠款必还”等风险表达，默认去玄学化为“踏实积累的回报”。",
+      "sample_sub": "1. 新合作正在靠近",
+      "sample_en": ""
+    },
+    {
+      "id": "V15",
+      "index": 15,
+      "name": "两件好事 · 绿树步道序号款",
+      "aliases": [
+        "15号",
+        "V15",
+        "绿树步道",
+        "两件好事户外",
+        "序号款"
+      ],
+      "theme": "贵人与归还",
+      "archetype": "B",
+      "skeleton": "two_good_things",
+      "target_duration_sec": 12.7,
+      "scene_hint": "户外绿树步道边走边讲，配 1./2. 序数大字",
+      "title_line1": "两件好事将发生",
+      "title_line2": "| 机会 · 回音 |",
+      "title_primary_color": "#FF6FA5",
+      "title_accent_color": "#FFFFFF",
+      "subtitle_primary_color": "#FFFFFF",
+      "subtitle_secondary_color": "#FFE066",
+      "bilingual": false,
+      "effects": {
+        "vignette": false,
+        "vignette_strength": 0.0,
+        "spotlight": false,
+        "comment_sticker": false,
+        "numbered_subtitles": true,
+        "pill_badge": false,
+        "end_card": false
+      },
+      "compliance_notes": "户外走拍天然降低 AI 感，非常适合做“两件真实好消息”复盘。",
+      "sample_sub": "2. 过去坚持见回报",
+      "sample_en": ""
+    },
+    {
+      "id": "V16",
+      "index": 16,
+      "name": "近期转折 · 双语回应款",
+      "aliases": [
+        "16号",
+        "V16",
+        "两天内转折",
+        "句号回应"
+      ],
+      "theme": "近期转折",
+      "archetype": "A",
+      "skeleton": "turning_point",
+      "target_duration_sec": 16.2,
+      "scene_hint": "室内坐姿半身口播，暖色光线",
+      "title_line1": "迎来的大转折",
+      "title_line2": "一件小事就够",
+      "title_primary_color": "#FFFFFF",
+      "title_accent_color": "#FFE066",
+      "subtitle_primary_color": "#FFFFFF",
+      "subtitle_secondary_color": "#FFE066",
+      "bilingual": true,
+      "effects": {
+        "vignette": false,
+        "vignette_strength": 0.0,
+        "spotlight": false,
+        "comment_sticker": false,
+        "numbered_subtitles": false,
+        "pill_badge": false,
+        "end_card": false
+      },
+      "compliance_notes": "原片“两天内/一个句号就够”易判诱导刷评与绝对断言，已改写为温和可发标题。",
+      "sample_sub": "一步一步走稳自己",
+      "sample_en": "One calm step at a time"
+    },
+    {
+      "id": "V17",
+      "index": 17,
+      "name": "两件好事 · 暗角粉字款",
+      "aliases": [
+        "17号",
+        "V17",
+        "暗角款",
+        "暗角粉字",
+        "粉字暗角"
+      ],
+      "theme": "贵人与归还",
+      "archetype": "B",
+      "skeleton": "two_good_things",
+      "target_duration_sec": 12.7,
+      "scene_hint": "室内柔和光正面近景，搭配四周强暗角聚焦面部眼神",
+      "title_line1": "两件事将发生",
+      "title_line2": "| 突破 · 回报 |",
+      "title_primary_color": "#FF6FA5",
+      "title_accent_color": "#FFFFFF",
+      "subtitle_primary_color": "#FFFFFF",
+      "subtitle_secondary_color": "#FF7EA8",
+      "bilingual": false,
+      "effects": {
+        "vignette": true,
+        "vignette_strength": 0.72,
+        "spotlight": false,
+        "comment_sticker": false,
+        "numbered_subtitles": true,
+        "pill_badge": false,
+        "end_card": false
+      },
+      "compliance_notes": "视觉辨识度最高的一款（四周强暗角 + 粉白错落大字）；务必将“玄学/信就有”改为真实成长/业务喜讯。",
+      "sample_sub": "1. 踏实积累有回音",
+      "sample_en": ""
+    },
+    {
+      "id": "V18",
+      "index": 18,
+      "name": "两件好事 · 商场近景",
+      "aliases": [
+        "18号",
+        "V18",
+        "商场近景",
+        "两件好事商场"
+      ],
+      "theme": "贵人与归还",
+      "archetype": "A",
+      "skeleton": "two_good_things",
+      "target_duration_sec": 10.3,
+      "scene_hint": "商场/门店实景近景，自然生活感",
+      "title_line1": "两件好事",
+      "title_line2": "正在靠近",
+      "title_primary_color": "#FFFFFF",
+      "title_accent_color": "#FFE066",
+      "subtitle_primary_color": "#FFFFFF",
+      "subtitle_secondary_color": "#FFE066",
+      "bilingual": true,
+      "effects": {
+        "vignette": false,
+        "vignette_strength": 0.0,
+        "spotlight": false,
+        "comment_sticker": false,
+        "numbered_subtitles": false,
+        "pill_badge": false,
+        "end_card": false
+      },
+      "compliance_notes": "门店店主最容易直接套用的实景款；去掉“信则有/玄学”改为店里真实发生的好事。",
+      "sample_sub": "店里的好事正在发生",
+      "sample_en": "Good things are getting closer"
+    }
+  ]
+}

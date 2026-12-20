@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#C45C72">
+  <meta name="description" content="小野心 · AI 灵感工坊：参考极简工作台布局打造的温暖粉色系女性创作工具集合，按人设内容、流量内容、带货内容、爆款流量模板四大板块呈现。">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23FCE1E7'/%3E%3Ccircle cx='32' cy='32' r='10.5' fill='%23B34B63'/%3E%3Cg stroke='%23B34B63' stroke-width='3.2' stroke-linecap='round'%3E%3Cline x1='32' y1='10' x2='32' y2='15'/%3E%3Cline x1='32' y1='49' x2='32' y2='54'/%3E%3Cline x1='10' y1='32' x2='15' y2='32'/%3E%3Cline x1='49' y1='32' x2='54' y2='32'/%3E%3Cline x1='16.4' y1='16.4' x2='20' y2='20'/%3E%3Cline x1='44' y1='44' x2='47.6' y2='47.6'/%3E%3Cline x1='47.6' y1='16.4' x2='44' y2='20'/%3E%3Cline x1='20' y1='44' x2='16.4' y2='47.6'/%3E%3C/g%3E%3C/svg%3E" type="image/svg+xml">
+  <title>小野心 · AI 灵感工坊</title>
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <link rel="stylesheet" href="assets/tokens.css?v=nb3-20261220">
+  <link rel="stylesheet" href="assets/tools.css?v=nb3-20261220">
+</head>
+<body class="td-body">
+  <div class="td-app" id="tdApp" data-m-filter="all" data-m-query="0" data-m-home="1">
+    <!-- 左侧窄导航轨（桌面 72px，移动端自动沉底为玻璃导航坞） -->
+    <aside class="td-rail" aria-label="工坊主导航">
+      <a class="td-rail-brand" href="#top" id="railBrandBtn" title="小野心 · 回到顶部">
+        <span class="td-brand-tile">
+          <svg viewBox="0 0 64 64" width="32" height="32" aria-label="小野心" role="img">
+            <circle cx="32" cy="32" r="30" fill="#FCE2E8" />
+            <circle cx="32" cy="32" r="10.5" fill="#B34B63" />
+            <g stroke="#B34B63" stroke-width="3.2" stroke-linecap="round">
+              <line x1="32" y1="10" x2="32" y2="15" />
+              <line x1="32" y1="49" x2="32" y2="54" />
+              <line x1="10" y1="32" x2="15" y2="32" />
+              <line x1="49" y1="32" x2="54" y2="32" />
+              <line x1="16.4" y1="16.4" x2="20" y2="20" />
+              <line x1="44" y1="44" x2="47.6" y2="47.6" />
+              <line x1="47.6" y1="16.4" x2="44" y2="20" />
+              <line x1="20" y1="44" x2="16.4" y2="47.6" />
+            </g>
+          </svg>
+        </span>
+      </a>
+
+      <nav class="td-rail-nav" id="railPrimaryNav" aria-label="内容分类">
+        <button type="button" class="td-rail-btn is-active" data-nav="all" aria-current="page">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3.5" y="3.5" width="7" height="7" rx="2"></rect>
+            <rect x="13.5" y="3.5" width="7" height="7" rx="2"></rect>
+            <rect x="3.5" y="13.5" width="7" height="7" rx="2"></rect>
+            <rect x="13.5" y="13.5" width="7" height="7" rx="2"></rect>
+          </svg>
+          <span>精选</span>
+        </button>
+
+        <button type="button" class="td-rail-btn" data-nav="persona">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 20h9"></path>
+            <path d="M16.5 3.5a2.12 2.12 0 1 1 3 3L7 19l-4 1 1-4Z"></path>
+          </svg>
+          <span>人设</span>
+        </button>
+
+        <button type="button" class="td-rail-btn" data-nav="traffic">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M13 2L4.5 13H11l-1 9 8.5-11H12l1-9Z"></path>
+          </svg>
+          <span>流量</span>
+        </button>
+
+        <button type="button" class="td-rail-btn" data-nav="commerce">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 7h12l1 13H5L6 7Z"></path>
+            <path d="M9 7a3 3 0 0 1 6 0"></path>
+          </svg>
+          <span>带货</span>
+        </button>
+
+        <button type="button" class="td-rail-btn" data-nav="viral-templates">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="6" y="2.8" width="12" height="18.4" rx="2.6"></rect>
+            <polygon points="10.2,9.2 15.2,12 10.2,14.8" fill="currentColor" stroke="none"></polygon>
+          </svg>
+          <span>爆款</span>
+        </button>
+
+        <button type="button" class="td-rail-btn" data-nav="catalog">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 6h16M4 12h16M4 18h10"></path>
+          </svg>
+          <span>工坊</span>
+        </button>
+
+        <span class="td-rail-divider" aria-hidden="true"></span>
+
+        <a class="td-rail-btn td-rail-secondary" href="compass.html" title="六维跃迁罗盘">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="8.5"></circle>
+            <polygon points="15.5,8.5 13.4,13.4 8.5,15.5 10.6,10.6"></polygon>
+          </svg>
+          <span>罗盘</span>
+        </a>
+
+        <a class="td-rail-btn td-rail-secondary" href="graph.html" title="技能赋能星图">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="2.2"></circle>
+            <circle cx="5.5" cy="7" r="1.8"></circle>
+            <circle cx="18.5" cy="7.5" r="1.8"></circle>
+            <circle cx="6.5" cy="17.5" r="1.8"></circle>
+            <circle cx="17.5" cy="17" r="1.8"></circle>
+            <path d="M7.1 8.2L10.3 10.6M16.9 8.6L13.7 10.8M7.9 16.3L10.5 13.6M16.1 15.8L13.6 13.5"></path>
+          </svg>
+          <span>星图</span>
+        </a>
+
+        <a class="td-rail-btn td-rail-secondary" href="journal.html" title="手账原版">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5v-16Z"></path>
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+          </svg>
+          <span>手账</span>
+        </a>
+      </nav>
+
+      <div class="td-rail-foot">
+        <button type="button" class="td-rail-btn td-rail-secondary" id="railHelpBtn" title="打开领路管家 xyx-help">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="8.5"></circle>
+            <path d="M9.6 9.5a2.4 2.4 0 1 1 3.7 2c-.9.6-1.3 1.1-1.3 2"></path>
+            <circle cx="12" cy="16.8" r="0.6" fill="currentColor"></circle>
+          </svg>
+          <span>管家</span>
+        </button>
+
+        <button type="button" class="td-rail-btn td-rail-basket" id="railBasketBtn" aria-haspopup="dialog" title="打开我的灵感篮">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 11h14l-1.4 8a2 2 0 0 1-2 1.6H8.4a2 2 0 0 1-2-1.6L5 11Z"></path>
+            <path d="M9 11l3-6 3 6"></path>
+          </svg>
+          <span>灵感篮</span>
+          <span class="td-rail-badge" id="railBasketCount">0</span>
+        </button>
+
+        <a class="td-rail-btn td-rail-secondary" href="h5-legacy.html" title="旧版 H5 存档">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="7" y="3" width="10" height="18" rx="2.5"></rect>
+            <path d="M11 18h2"></path>
+          </svg>
+          <span>手机</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- 右侧主工作区 -->
+    <div class="td-workspace" id="top">
+      <!-- 移动端专属紧凑顶栏（桌面 >700px 隐藏；首页与板块内页自动切换，复刻旧版 h5 的清爽结构） -->
+      <header class="td-mobile-header" aria-label="小野心移动导航">
+        <div class="td-m-bar td-m-bar-home" id="mobileHomeBar">
+          <a class="td-m-brand-stack" href="#top" id="mobileBrandBtn">
+            <span class="td-m-eyebrow">粉暖创作工具</span>
+            <strong class="td-m-wordmark">小野心</strong>
+          </a>
+          <div class="td-m-actions">
+            <button type="button" class="td-m-search-btn" id="mobileSearchToggle" aria-label="搜索工具" aria-expanded="false">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="15" height="15" aria-hidden="true">
+                <circle cx="11" cy="11" r="7"></circle>
+                <path d="M20 20l-3.6-3.6" stroke-linecap="round"></path>
+              </svg>
+              <span>搜工具</span>
+            </button>
+            <button type="button" class="td-m-qr-btn" id="mobileQrBtn">WorkBuddy 码</button>
+          </div>
+        </div>
+
+        <div class="td-m-bar td-m-bar-sub" id="mobileSubBar">
+          <button type="button" class="td-m-back-btn" id="mobileBackBtn" aria-label="返回四大板块首页">
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.9" width="15" height="15" aria-hidden="true">
+              <path d="M12.5 4.5L7 10l5.5 5.5" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+            <span>四大板块</span>
+          </button>
+          <span class="td-m-sub-title" id="mobileSubTitle">一、人设内容</span>
+          <button type="button" class="td-m-qr-btn td-m-qr-compact" id="mobileQrSubBtn">小程序码</button>
+        </div>
+      </header>
+
+      <!-- 暖陶土顶部欢迎横幅（呼应参考站强锚点横幅，零冷蓝） -->
+      <header class="td-banner">
+        <div class="td-banner-inner">
+          <div class="td-banner-copy">
+            <span class="td-banner-spark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+                <path d="M12 2.5l1.9 5.6L19.5 10l-5.6 1.9L12 17.5l-1.9-5.6L4.5 10l5.6-1.9L12 2.5Zm6.5 11l1 3 3 1-3 1-1 3-1-3-3-1 3-1 1-3Z"></path>
+              </svg>
+            </span>
+            <div>
+              <strong>让灵感，开在粉暖午后里</strong>
+              <p>四大内容板块 × 12 套创作工具 × 18 个竖屏口播模板，自由搭配你的 AI 创作流</p>
+            </div>
+          </div>
+
+          <div class="td-banner-actions">
+            <button type="button" class="td-probe-chip" id="probeRefreshBtn" title="点击刷新权威探针">
+              <span class="td-probe-dot" id="probeDot"></span>
+              <span id="probeLabel">连接探针中…</span>
+            </button>
+            <button type="button" class="td-banner-ghost" id="bannerQrBtn">WorkBuddy 小程序码</button>
+            <button type="button" class="td-banner-primary" id="bannerBasketBtn" aria-haspopup="dialog">
+              我的灵感篮
+              <span class="td-banner-count" id="bannerBasketCount">0</span>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <main class="td-main">
+        <!-- 页面标题区 -->
+        <section class="td-page-head">
+          <div class="td-page-title-block">
+            <div class="td-title-row">
+              <span class="td-title-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3l1.7 4.8L18.5 9.5l-4.8 1.7L12 16l-1.7-4.8L5.5 9.5l4.8-1.7L12 3Z"></path>
+                  <path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15Z"></path>
+                </svg>
+              </span>
+              <h1>小野心 AI 灵感工坊</h1>
+            </div>
+            <p class="td-page-subtitle">挑一套创作工具或单项工具，让念头体面成稿。</p>
+          </div>
+
+          <div class="td-head-actions">
+            <a class="td-soft-pill" href="graph.html">技能赋能星图</a>
+            <button type="button" class="td-soft-pill" id="jumpCatalogBtn">浏览全部工具</button>
+          </div>
+        </section>
+
+        <!-- 单行搜索 + 分类下拉 + 视图切换 -->
+        <section class="td-toolbar" aria-label="检索与筛选">
+          <div class="td-field td-field-search">
+            <label for="toolSearchInput">查找工坊</label>
+            <div class="td-search-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <circle cx="11" cy="11" r="7"></circle>
+                <path d="M20 20l-3.6-3.6" stroke-linecap="round"></path>
+              </svg>
+              <input id="toolSearchInput" type="search" placeholder="搜索工具或场景（如 小红书、播客）" autocomplete="off">
+              <kbd class="td-kbd" id="searchKbd">/</kbd>
+              <button type="button" class="td-search-clear" id="toolSearchClear" hidden aria-label="清空搜索">×</button>
+            </div>
+          </div>
+
+          <div class="td-field td-field-select">
+            <label for="categorySelect">分类</label>
+            <select id="categorySelect" aria-label="按板块筛选">
+              <option value="all">全部板块</option>
+              <option value="workbench">核心工作台</option>
+              <option value="persona">人设内容</option>
+              <option value="traffic">流量内容</option>
+              <option value="commerce">带货内容</option>
+              <option value="viral-templates">爆款流量模板</option>
+              <option value="cat-doctors">主理人诊断室</option>
+            </select>
+          </div>
+
+          <div class="td-field td-field-view">
+            <span class="td-field-label">视图</span>
+            <div class="td-segmented" role="group" aria-label="切换展示模式">
+              <button type="button" class="td-seg-btn is-active" data-mode="curated" aria-pressed="true">创作工具</button>
+              <button type="button" class="td-seg-btn" data-mode="catalog" aria-pressed="false">全部工具</button>
+            </div>
+          </div>
+
+          <div class="td-count-note" id="resultCount" aria-live="polite">四大板块 · 12 工具 · 18 模板</div>
+        </section>
+
+        <!-- 移动端首屏专属：竖排 4 张板块大封面（桌面 >700px 隐藏） -->
+        <section class="td-mobile-covers" id="mobileCoverView" aria-label="四大内容板块"></section>
+
+        <!-- 动态渲染区：核心工作台 + 四大板块（人设/流量/带货/爆款流量模板）+ 全部工具库 -->
+        <div class="td-sections" id="tdSections" aria-live="polite"></div>
+
+        <footer class="td-footer">
+          <div class="td-footer-left">
+            <strong>小野心 · 温柔而笃定的女性创作客厅</strong>
+            <span>默认仅输出本地草稿与方案，事实核查、素材版权与对外发布均由主理人亲自拍板。</span>
+          </div>
+          <div class="td-footer-links">
+            <a href="journal.html">手账原版</a>
+            <a href="index-classic.html">经典全表</a>
+            <a href="h5-legacy.html">旧版 H5</a>
+            <a href="twilight.html">暮色玻璃版</a>
+            <a href="compass.html">六维罗盘</a>
+          </div>
+        </footer>
+      </main>
+    </div>
+  </div>
+
+  <!-- 右侧磨砂樱雾详情抽屉（工具 / 单项 / 管家通用） -->
+  <div class="td-backdrop" id="detailBackdrop" hidden></div>
+  <aside class="td-drawer" id="detailDrawer" role="dialog" aria-modal="true" aria-labelledby="detailTitle" hidden>
+    <div id="detailContent" class="td-drawer-inner"></div>
+  </aside>
+
+  <!-- 右侧「我的灵感篮」一键打包抽屉 -->
+  <div class="td-backdrop" id="basketBackdrop" hidden></div>
+  <aside class="td-drawer td-drawer-basket" id="basketDrawer" role="dialog" aria-modal="true" aria-labelledby="basketTitle" hidden>
+    <div class="td-drawer-head">
+      <div>
+        <h2 id="basketTitle">我的灵感篮</h2>
+        <p class="td-drawer-sub">自动合并同包工坊，复制一句口令即可整批安装</p>
+      </div>
+      <button type="button" class="td-close-btn" id="basketCloseBtn" aria-label="关闭灵感篮">×</button>
+    </div>
+    <div class="td-basket-body" id="basketList"></div>
+    <div class="td-basket-foot">
+      <div class="td-dedupe-banner" id="basketDedupeNote" hidden></div>
+      <div class="td-cmd-preview" id="basketCmdPreview" hidden></div>
+      <button type="button" class="td-btn-primary td-btn-block" id="basketCopyBtn">一键复制全部安装口令</button>
+      <div class="td-basket-foot-row">
+        <button type="button" class="td-link-btn" id="basketQrBtn">打开 WorkBuddy 小程序码</button>
+        <button type="button" class="td-link-btn td-link-muted" id="basketClearBtn">清空</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- WorkBuddy 小程序码轻弹窗 -->
+  <div class="td-backdrop td-backdrop-modal" id="qrBackdrop" hidden></div>
+  <div class="td-modal" id="qrModal" role="dialog" aria-modal="true" aria-labelledby="qrTitle" hidden>
+    <div class="td-modal-head">
+      <h2 id="qrTitle">前往 WorkBuddy 粘贴即装</h2>
+      <button type="button" class="td-close-btn" id="qrCloseBtn" aria-label="关闭弹窗">×</button>
+    </div>
+    <div class="td-qr-card">
+      <img id="qrImage" src="assets/workbuddy-qr.png" alt="WorkBuddy 官方微信小程序码" width="210" height="210">
+    </div>
+    <ol class="td-qr-steps" id="qrSteps"></ol>
+    <div class="td-modal-cmd" id="qrLastCmdWrap" hidden>
+      <span class="td-modal-cmd-label">已备好的口令</span>
+      <code id="qrLastCmd"></code>
+      <button type="button" class="td-btn-soft td-btn-sm" id="qrRecopyBtn">再次复制</button>
+    </div>
+  </div>
+
+  <!-- 移动端板块内页悬浮灵感篮胶囊（首页不遮挡 4 张封面大卡） -->
+  <div class="td-m-float-dock" id="mobileFloatDock" hidden>
+    <button type="button" class="td-m-dock-basket" id="mobileFloatBasketBtn">
+      <span class="td-m-dock-badge" id="mobileFloatCount">0</span>
+      <span>已选清单</span>
+    </button>
+    <button type="button" class="td-m-dock-go" id="mobileFloatGoBtn">一键复制 · 去 WorkBuddy</button>
+  </div>
+
+  <!-- 轻提示 Toast -->
+  <div class="td-toast" id="tdToast" role="status" aria-live="polite"></div>
+
+  <script src="assets/fallback-data.js?v=nb3-20261220"></script>
+  <script src="assets/tools.js?v=nb3-20261220"></script>
+</body>
+</html>

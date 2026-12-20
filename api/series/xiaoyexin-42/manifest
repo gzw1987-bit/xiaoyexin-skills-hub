@@ -1,0 +1,1012 @@
+{
+  "schemaVersion": 1,
+  "series": "xiaoyexin-42",
+  "source": "https://xyx.gezhengwen.com/api/series/xiaoyexin-42/manifest",
+  "updatedAt": "2026-12-20T09:33:04Z",
+  "probe": {
+    "method": "GET",
+    "expectContentType": "application/zip",
+    "stateMeaning": {
+      "open": "可下载，参与版本探测",
+      "builtin": "核心内置基座，无下载包（本地源码位于 skills-src/xyx-positioning）",
+      "referral": "外部合作推荐位，非自研包"
+    }
+  },
+  "counts": {
+    "total": 45,
+    "packages": 38
+  },
+  "skills": [
+    {
+      "name": "个人定位教练",
+      "package": "xyx-positioning",
+      "state": "builtin",
+      "id": "01",
+      "version": null,
+      "releasedAt": null,
+      "downloadUrl": null,
+      "packageId": null
+    },
+    {
+      "name": "读书采撷馆",
+      "package": "xyx-reader",
+      "state": "open",
+      "id": "02",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_2259ae062928bed5.zip",
+      "packageId": "pkg_2259ae062928bed5"
+    },
+    {
+      "name": "人物故事匣",
+      "package": "xyx-story",
+      "state": "open",
+      "id": "03",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_6d6483911de8c003.zip",
+      "packageId": "pkg_6d6483911de8c003"
+    },
+    {
+      "name": "评论洞察镜",
+      "package": "xyx-echo",
+      "state": "open",
+      "id": "04",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_a505620fa6086cf6.zip",
+      "packageId": "pkg_a505620fa6086cf6"
+    },
+    {
+      "name": "爆款拆解镜",
+      "package": "xyx-lens",
+      "state": "open",
+      "id": "05",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_a5028e21f28dfbfa.zip",
+      "packageId": "pkg_a5028e21f28dfbfa"
+    },
+    {
+      "name": "文字去班味",
+      "package": "xyx-humanizer",
+      "state": "open",
+      "id": "06",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_ca3fc293fc13b486.zip",
+      "packageId": "pkg_ca3fc293fc13b486"
+    },
+    {
+      "name": "事实查证室",
+      "package": "xyx-researcher",
+      "state": "open",
+      "id": "07",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_b9ed7143fcb0f2bf.zip",
+      "packageId": "pkg_b9ed7143fcb0f2bf"
+    },
+    {
+      "name": "深度长文主编",
+      "package": "xyx-writer",
+      "state": "open",
+      "id": "08",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_73ee19f108959256.zip",
+      "packageId": "pkg_73ee19f108959256"
+    },
+    {
+      "name": "双语精译馆",
+      "package": "xyx-translator",
+      "state": "open",
+      "id": "09",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_1f5b8b45e637c008.zip",
+      "packageId": "pkg_1f5b8b45e637c008"
+    },
+    {
+      "name": "种草脚本编剧",
+      "package": "xyx-adwriter",
+      "state": "open",
+      "id": "10",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_59f04c027fe4858c.zip",
+      "packageId": "pkg_59f04c027fe4858c"
+    },
+    {
+      "name": "小红书图文坊",
+      "package": "xyx-cards",
+      "state": "open",
+      "id": "11",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_7fef4df63bbc34ef.zip",
+      "packageId": "pkg_7fef4df63bbc34ef"
+    },
+    {
+      "name": "一图读懂馆",
+      "package": "xyx-onepage",
+      "state": "open",
+      "id": "12",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_95b87591ef7128fb.zip",
+      "packageId": "pkg_95b87591ef7128fb"
+    },
+    {
+      "name": "治愈漫画社",
+      "package": "xyx-comic",
+      "state": "open",
+      "id": "13",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_fc7d33a6b1d893f0.zip",
+      "packageId": "pkg_fc7d33a6b1d893f0"
+    },
+    {
+      "name": "专栏插画师",
+      "package": "xyx-illustrator",
+      "state": "open",
+      "id": "14",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_0439106a3d9de3bd.zip",
+      "packageId": "pkg_0439106a3d9de3bd"
+    },
+    {
+      "name": "活动海报馆",
+      "package": "xyx-poster",
+      "state": "open",
+      "id": "15",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_97de84fa4da60955.zip",
+      "packageId": "pkg_97de84fa4da60955"
+    },
+    {
+      "name": "品牌审美管家",
+      "package": "xyx-brand",
+      "state": "open",
+      "id": "16",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_54240853ab145f25.zip",
+      "packageId": "pkg_54240853ab145f25"
+    },
+    {
+      "name": "好物静物棚",
+      "package": "xyx-product-photo",
+      "state": "open",
+      "id": "17",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_860f351105aedb26.zip",
+      "packageId": "pkg_860f351105aedb26"
+    },
+    {
+      "name": "IP 形象定妆间",
+      "package": "xyx-character",
+      "state": "open",
+      "id": "18",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_43293f2afbcdfd46.zip",
+      "packageId": "pkg_43293f2afbcdfd46"
+    },
+    {
+      "name": "细节精修室",
+      "package": "xyx-retouch",
+      "state": "open",
+      "id": "19",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_6ce2e744fbd98874.zip",
+      "packageId": "pkg_6ce2e744fbd98874"
+    },
+    {
+      "name": "数据美学图解",
+      "package": "xyx-charts",
+      "state": "open",
+      "id": "20",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_022be722617b7680.zip",
+      "packageId": "pkg_022be722617b7680"
+    },
+    {
+      "name": "电影感分镜师",
+      "package": "xyx-shot-translator",
+      "state": "open",
+      "id": "21",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_d6c45d46ca57449a.zip",
+      "packageId": "pkg_d6c45d46ca57449a"
+    },
+    {
+      "name": "轻短剧导演台",
+      "package": "xyx-drama-director",
+      "state": "open",
+      "id": "22",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_766b4bed4a4b7b14.zip",
+      "packageId": "pkg_766b4bed4a4b7b14"
+    },
+    {
+      "name": "产品演示影棚",
+      "package": "xyx-motion-director",
+      "state": "open",
+      "id": "23",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_2e19518dc98a14f5.zip",
+      "packageId": "pkg_2e19518dc98a14f5"
+    },
+    {
+      "name": "数字人出镜间",
+      "package": "xyx-digital-presenter",
+      "state": "open",
+      "id": "24",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_89b3f87c8e91b664.zip",
+      "packageId": "pkg_89b3f87c8e91b664"
+    },
+    {
+      "name": "口播精剪台",
+      "package": "xyx-video-editor",
+      "state": "open",
+      "id": "25",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_fb832c895ae84faa.zip",
+      "packageId": "pkg_fb832c895ae84faa"
+    },
+    {
+      "name": "访谈高光切片",
+      "package": "xyx-highlight",
+      "state": "open",
+      "id": "26",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_c7f0c0ba1c90b407.zip",
+      "packageId": "pkg_c7f0c0ba1c90b407"
+    },
+    {
+      "name": "出海双语影坊",
+      "package": "xyx-video-localizer",
+      "state": "open",
+      "id": "27",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_74482b1ded45f08e.zip",
+      "packageId": "pkg_74482b1ded45f08e"
+    },
+    {
+      "name": "温柔情绪配音",
+      "package": "xyx-audio-studio",
+      "state": "open",
+      "id": "28",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_8a361521e058b1f6.zip",
+      "packageId": "pkg_8a361521e058b1f6"
+    },
+    {
+      "name": "氛围原创配乐",
+      "package": "xyx-audio-studio",
+      "state": "open",
+      "id": "29",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_8a361521e058b1f6.zip",
+      "packageId": "pkg_8a361521e058b1f6"
+    },
+    {
+      "name": "细腻环境音效",
+      "package": "xyx-audio-studio",
+      "state": "open",
+      "id": "30",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_8a361521e058b1f6.zip",
+      "packageId": "pkg_8a361521e058b1f6"
+    },
+    {
+      "name": "人声降噪净化",
+      "package": "xyx-audio-studio",
+      "state": "open",
+      "id": "31",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_8a361521e058b1f6.zip",
+      "packageId": "pkg_8a361521e058b1f6"
+    },
+    {
+      "name": "访谈逐字转录",
+      "package": "xyx-audio-studio",
+      "state": "open",
+      "id": "32",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_8a361521e058b1f6.zip",
+      "packageId": "pkg_8a361521e058b1f6"
+    },
+    {
+      "name": "双人治愈播客",
+      "package": "xyx-audio-studio",
+      "state": "open",
+      "id": "33",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_8a361521e058b1f6.zip",
+      "packageId": "pkg_8a361521e058b1f6"
+    },
+    {
+      "name": "高阶课件大师",
+      "package": "xyx-ppt-master",
+      "state": "open",
+      "id": "34",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_756c7fd9d8600f9b.zip",
+      "packageId": "pkg_756c7fd9d8600f9b"
+    },
+    {
+      "name": "训练营讲义坊",
+      "package": "xyx-coursekit",
+      "state": "open",
+      "id": "35",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_b5dc5524a1dd7de9.zip",
+      "packageId": "pkg_b5dc5524a1dd7de9"
+    },
+    {
+      "name": "互动体验工坊",
+      "package": "xyx-interactive",
+      "state": "open",
+      "id": "36",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_c0ad655f9d037f97.zip",
+      "packageId": "pkg_c0ad655f9d037f97"
+    },
+    {
+      "name": "艺术纹样画室",
+      "package": "xyx-generative-art",
+      "state": "open",
+      "id": "37",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_992d31af4714d1d6.zip",
+      "packageId": "pkg_992d31af4714d1d6"
+    },
+    {
+      "name": "公众号美学排版",
+      "package": "xyx-wechat-layout",
+      "state": "open",
+      "id": "38",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_14bf30fc64dc2809.zip",
+      "packageId": "pkg_14bf30fc64dc2809"
+    },
+    {
+      "name": "合规风控审校",
+      "package": "xyx-ad-risk-reviewer",
+      "state": "open",
+      "id": "39",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_57f4d18d74122135.zip",
+      "packageId": "pkg_57f4d18d74122135"
+    },
+    {
+      "name": "选品趋势雷达",
+      "package": "外部垂直工具位（可按需配置）",
+      "state": "referral",
+      "id": "40",
+      "version": null,
+      "releasedAt": null,
+      "downloadUrl": null,
+      "packageId": null
+    },
+    {
+      "name": "高转化详情总编",
+      "package": "xyx-landing-editor",
+      "state": "open",
+      "id": "41",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_e77bf66824043483.zip",
+      "packageId": "pkg_e77bf66824043483"
+    },
+    {
+      "name": "私域有据助教",
+      "package": "xyx-grounded-support",
+      "state": "open",
+      "id": "42",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_b035ad51ead901b6.zip",
+      "packageId": "pkg_b035ad51ead901b6"
+    },
+    {
+      "name": "赛道与人设诊断室",
+      "package": "xyx-track-doctor",
+      "state": "open",
+      "id": "D01",
+      "role": "doctor",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_b819d0ae84fe45b8.zip",
+      "packageId": "pkg_b819d0ae84fe45b8"
+    },
+    {
+      "name": "选题与文案诊断室",
+      "package": "xyx-copy-doctor",
+      "state": "open",
+      "id": "D02",
+      "role": "doctor",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_a1fd5bb011df7bb7.zip",
+      "packageId": "pkg_a1fd5bb011df7bb7"
+    },
+    {
+      "name": "小野心领路管家",
+      "package": "xyx-help",
+      "state": "open",
+      "role": "helper",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_a8de67682fb63ab1.zip",
+      "packageId": "pkg_a8de67682fb63ab1"
+    }
+  ],
+  "packages": [
+    {
+      "packageId": "pkg_2259ae062928bed5",
+      "package": "xyx-reader",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_2259ae062928bed5.zip",
+      "skillIds": [
+        "02"
+      ],
+      "sha256": "c78266e07b96e63c2e1ad16d8b27e08ed559363acb9d57547930c7b7f5cf23d9",
+      "sizeBytes": 2451,
+      "buildKind": "blueprint",
+      "latest": false
+    },
+    {
+      "packageId": "pkg_6d6483911de8c003",
+      "package": "xyx-story",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_6d6483911de8c003.zip",
+      "skillIds": [
+        "03"
+      ],
+      "sha256": "dde2bdfed8e441637251091798940a4ea699a1601140d2736523feabcbdc036f",
+      "sizeBytes": 2407,
+      "buildKind": "blueprint",
+      "latest": false
+    },
+    {
+      "packageId": "pkg_a505620fa6086cf6",
+      "package": "xyx-echo",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_a505620fa6086cf6.zip",
+      "skillIds": [
+        "04"
+      ],
+      "sha256": "d46c974c0da9d5e694b6f9eddfd031bd87afd7fb917791cd59d2f317dd068eac",
+      "sizeBytes": 2442,
+      "buildKind": "blueprint",
+      "latest": false
+    },
+    {
+      "packageId": "pkg_a5028e21f28dfbfa",
+      "package": "xyx-lens",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_a5028e21f28dfbfa.zip",
+      "skillIds": [
+        "05"
+      ],
+      "sha256": "3e2de27aba98b59ccfebf879a7c1b0f8832041dba4725afa087e400486a339ea",
+      "sizeBytes": 2520,
+      "buildKind": "blueprint",
+      "latest": false
+    },
+    {
+      "packageId": "pkg_ca3fc293fc13b486",
+      "package": "xyx-humanizer",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_ca3fc293fc13b486.zip",
+      "skillIds": [
+        "06"
+      ],
+      "sha256": "ec8bf27b4ee8bbd08cd6067a46d2df948b95e8b079d17fe22eeced994dad2f57",
+      "sizeBytes": 2485,
+      "buildKind": "blueprint",
+      "latest": false
+    },
+    {
+      "packageId": "pkg_b9ed7143fcb0f2bf",
+      "package": "xyx-researcher",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_b9ed7143fcb0f2bf.zip",
+      "skillIds": [
+        "07"
+      ],
+      "sha256": "4984cfea6eb0d887188bb96ba1f3f7cfb446094cbf06d8cc09dcb4cbee99e920",
+      "sizeBytes": 2490,
+      "buildKind": "blueprint",
+      "latest": false
+    },
+    {
+      "packageId": "pkg_73ee19f108959256",
+      "package": "xyx-writer",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_73ee19f108959256.zip",
+      "skillIds": [
+        "08"
+      ],
+      "sha256": "1b1da5ba90203e7382650f085d306535478703e99378029720c1583f33f7f6ec",
+      "sizeBytes": 2467,
+      "buildKind": "blueprint",
+      "latest": false
+    },
+    {
+      "packageId": "pkg_1f5b8b45e637c008",
+      "package": "xyx-translator",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_1f5b8b45e637c008.zip",
+      "skillIds": [
+        "09"
+      ],
+      "sha256": "c3646142ad80753b6176ce9a3ec5ace445d130647f1beeef66aed51dc8bae1d4",
+      "sizeBytes": 2514,
+      "buildKind": "blueprint",
+      "latest": false
+    },
+    {
+      "packageId": "pkg_59f04c027fe4858c",
+      "package": "xyx-adwriter",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_59f04c027fe4858c.zip",
+      "skillIds": [
+        "10"
+      ],
+      "sha256": "8774ca04c9e3da6a529baa21c5b64f7f1b2d67493ae697055a6bee924264532b",
+      "sizeBytes": 2541,
+      "buildKind": "blueprint",
+      "latest": false
+    },
+    {
+      "packageId": "pkg_7fef4df63bbc34ef",
+      "package": "xyx-cards",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_7fef4df63bbc34ef.zip",
+      "skillIds": [
+        "11"
+      ],
+      "sha256": "34871505dbcb0552d8867f00df0285f7700cfe8b3b1e29a03f2bbbeed4a38c46",
+      "sizeBytes": 2557,
+      "buildKind": "blueprint",
+      "latest": false
+    },
+    {
+      "packageId": "pkg_95b87591ef7128fb",
+      "package": "xyx-onepage",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_95b87591ef7128fb.zip",
+      "skillIds": [
+        "12"
+      ],
+      "sha256": "edc2621caf52559b4aee85e6b4cc81edf86887d13510916c06b2c676df9f4e56",
+      "sizeBytes": 2480,
+      "buildKind": "blueprint",
+      "latest": false
+    },
+    {
+      "packageId": "pkg_fc7d33a6b1d893f0",
+      "package": "xyx-comic",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_fc7d33a6b1d893f0.zip",
+      "skillIds": [
+        "13"
+      ],
+      "sha256": "c16c1455d94670edd0076730a8bce2dcf677864a383c11d574794709a1abe52c",
+      "sizeBytes": 2480,
+      "buildKind": "blueprint",
+      "latest": false
+    },
+    {
+      "packageId": "pkg_0439106a3d9de3bd",
+      "package": "xyx-illustrator",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_0439106a3d9de3bd.zip",
+      "skillIds": [
+        "14"
+      ],
+      "sha256": "506e534ea1af3fe61d9c4213b8036f2e662031fe9ebca69c9a365ba569a22422",
+      "sizeBytes": 2462,
+      "buildKind": "blueprint",
+      "latest": false
+    },
+    {
+      "packageId": "pkg_97de84fa4da60955",
+      "package": "xyx-poster",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_97de84fa4da60955.zip",
+      "skillIds": [
+        "15"
+      ],
+      "sha256": "9b764ecd12107f6dd7f3137c685bf721af5304811e99d8af5bf64d62c3079f7d",
+      "sizeBytes": 2512,
+      "buildKind": "blueprint",
+      "latest": false
+    },
+    {
+      "packageId": "pkg_54240853ab145f25",
+      "package": "xyx-brand",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_54240853ab145f25.zip",
+      "skillIds": [
+        "16"
+      ],
+      "sha256": "0940dbe5479f2e294a15f7bd09fe5e2db64953923ac53b30025cb006fc70c796",
+      "sizeBytes": 7235,
+      "buildKind": "engineered",
+      "latest": false
+    },
+    {
+      "packageId": "pkg_860f351105aedb26",
+      "package": "xyx-product-photo",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_860f351105aedb26.zip",
+      "skillIds": [
+        "17"
+      ],
+      "sha256": "133382e80fb116c07f61bfee8bc8940079bac342d2e85075ba88a917c412a659",
+      "sizeBytes": 2582,
+      "buildKind": "blueprint",
+      "latest": false
+    },
+    {
+      "packageId": "pkg_43293f2afbcdfd46",
+      "package": "xyx-character",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_43293f2afbcdfd46.zip",
+      "skillIds": [
+        "18"
+      ],
+      "sha256": "ece8d380d46c0b64fe2af054014c0f5287d87791d22b95d212c2c97445218094",
+      "sizeBytes": 2517,
+      "buildKind": "blueprint",
+      "latest": false
+    },
+    {
+      "packageId": "pkg_6ce2e744fbd98874",
+      "package": "xyx-retouch",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_6ce2e744fbd98874.zip",
+      "skillIds": [
+        "19"
+      ],
+      "sha256": "98339a6d78bb80e72aaf2e831445cc95d24b82741b42aa156a4ae183aae04fdd",
+      "sizeBytes": 2513,
+      "buildKind": "blueprint",
+      "latest": false
+    },
+    {
+      "packageId": "pkg_022be722617b7680",
+      "package": "xyx-charts",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_022be722617b7680.zip",
+      "skillIds": [
+        "20"
+      ],
+      "sha256": "7d4f23bbce1065020ac9c2fae67619968d2271ce5d36761e1741ebd1b4cd7d67",
+      "sizeBytes": 2376,
+      "buildKind": "blueprint",
+      "latest": false
+    },
+    {
+      "packageId": "pkg_d6c45d46ca57449a",
+      "package": "xyx-shot-translator",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_d6c45d46ca57449a.zip",
+      "skillIds": [
+        "21"
+      ],
+      "sha256": "391abfc63cfe70ec4750aaa4fd5530d8fd7fc14edb4379a9cf96e6fa91ed9835",
+      "sizeBytes": 2567,
+      "buildKind": "blueprint",
+      "latest": false
+    },
+    {
+      "packageId": "pkg_766b4bed4a4b7b14",
+      "package": "xyx-drama-director",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_766b4bed4a4b7b14.zip",
+      "skillIds": [
+        "22"
+      ],
+      "sha256": "c98491a89901ebd7625e7ffb32e82d996cf3e0af6be7e78b68a52bd3813e4b4d",
+      "sizeBytes": 2565,
+      "buildKind": "blueprint",
+      "latest": false
+    },
+    {
+      "packageId": "pkg_2e19518dc98a14f5",
+      "package": "xyx-motion-director",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_2e19518dc98a14f5.zip",
+      "skillIds": [
+        "23"
+      ],
+      "sha256": "afbde4ba38d3bd7363198fcff6cf0e8025ba26afe08ef838fc53fcabb7751507",
+      "sizeBytes": 2613,
+      "buildKind": "blueprint",
+      "latest": false
+    },
+    {
+      "packageId": "pkg_89b3f87c8e91b664",
+      "package": "xyx-digital-presenter",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_89b3f87c8e91b664.zip",
+      "skillIds": [
+        "24"
+      ],
+      "sha256": "53b24760515a65246941c7a5f7d200cf8433b250f1201dd7436f78d460d242cf",
+      "sizeBytes": 2529,
+      "buildKind": "blueprint",
+      "latest": false
+    },
+    {
+      "packageId": "pkg_fb832c895ae84faa",
+      "package": "xyx-video-editor",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_fb832c895ae84faa.zip",
+      "skillIds": [
+        "25"
+      ],
+      "sha256": "dcaca263495b5fb05cf7a0d22f85ca99545b7119e174f6da6afa1211d646617c",
+      "sizeBytes": 2553,
+      "buildKind": "blueprint",
+      "latest": false
+    },
+    {
+      "packageId": "pkg_c7f0c0ba1c90b407",
+      "package": "xyx-highlight",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_c7f0c0ba1c90b407.zip",
+      "skillIds": [
+        "26"
+      ],
+      "sha256": "1ceda3ad6a260dc434001ff003684c281954544c335ac1472125c46b40b0fdde",
+      "sizeBytes": 2587,
+      "buildKind": "blueprint",
+      "latest": false
+    },
+    {
+      "packageId": "pkg_74482b1ded45f08e",
+      "package": "xyx-video-localizer",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_74482b1ded45f08e.zip",
+      "skillIds": [
+        "27"
+      ],
+      "sha256": "31f1769834493e1faebd11b9ee47d9a9e2f5409ca135fc6c73c3805363ea4aed",
+      "sizeBytes": 2594,
+      "buildKind": "blueprint",
+      "latest": false
+    },
+    {
+      "packageId": "pkg_8a361521e058b1f6",
+      "package": "xyx-audio-studio",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_8a361521e058b1f6.zip",
+      "skillIds": [
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33"
+      ],
+      "sha256": "baeca2f5705682130a10d4592425aff46bb332b02413a8635b7fc23aace10ab6",
+      "sizeBytes": 4929,
+      "buildKind": "blueprint",
+      "latest": false
+    },
+    {
+      "packageId": "pkg_756c7fd9d8600f9b",
+      "package": "xyx-ppt-master",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_756c7fd9d8600f9b.zip",
+      "skillIds": [
+        "34"
+      ],
+      "sha256": "deb5196feee420a5de48e1699c4bd540f4fdfd1e5f6327a550175a15480ec758",
+      "sizeBytes": 2517,
+      "buildKind": "blueprint",
+      "latest": false
+    },
+    {
+      "packageId": "pkg_b5dc5524a1dd7de9",
+      "package": "xyx-coursekit",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_b5dc5524a1dd7de9.zip",
+      "skillIds": [
+        "35"
+      ],
+      "sha256": "5abfe9143deb52f444ec21471dca3d52768344ff74554794c354248b7352ef84",
+      "sizeBytes": 2544,
+      "buildKind": "blueprint",
+      "latest": false
+    },
+    {
+      "packageId": "pkg_c0ad655f9d037f97",
+      "package": "xyx-interactive",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_c0ad655f9d037f97.zip",
+      "skillIds": [
+        "36"
+      ],
+      "sha256": "ad1889e734cfc4223de036af947730e1abe4b9cbaa601467f57677623820099d",
+      "sizeBytes": 2690,
+      "buildKind": "blueprint",
+      "latest": false
+    },
+    {
+      "packageId": "pkg_992d31af4714d1d6",
+      "package": "xyx-generative-art",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_992d31af4714d1d6.zip",
+      "skillIds": [
+        "37"
+      ],
+      "sha256": "51d214bf55dbb1b9935831026726cc6a08897d58aabac1b5e5515078d381c9b7",
+      "sizeBytes": 2640,
+      "buildKind": "blueprint",
+      "latest": false
+    },
+    {
+      "packageId": "pkg_14bf30fc64dc2809",
+      "package": "xyx-wechat-layout",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_14bf30fc64dc2809.zip",
+      "skillIds": [
+        "38"
+      ],
+      "sha256": "4cee96307dc9b75544f854a609e976b892daf9da2dab72039e4b618f4b148ba3",
+      "sizeBytes": 2568,
+      "buildKind": "blueprint",
+      "latest": false
+    },
+    {
+      "packageId": "pkg_57f4d18d74122135",
+      "package": "xyx-ad-risk-reviewer",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_57f4d18d74122135.zip",
+      "skillIds": [
+        "39"
+      ],
+      "sha256": "2bf6d3f7eed0eac7df3c555a5f077adb137dd978750eefeedba3bb43f589257c",
+      "sizeBytes": 2674,
+      "buildKind": "blueprint",
+      "latest": false
+    },
+    {
+      "packageId": "pkg_e77bf66824043483",
+      "package": "xyx-landing-editor",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_e77bf66824043483.zip",
+      "skillIds": [
+        "41"
+      ],
+      "sha256": "75e9b449626c8876c86b01b34960bf53c1614199eb690d98e501cfa51a3afe86",
+      "sizeBytes": 2720,
+      "buildKind": "blueprint",
+      "latest": false
+    },
+    {
+      "packageId": "pkg_b035ad51ead901b6",
+      "package": "xyx-grounded-support",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_b035ad51ead901b6.zip",
+      "skillIds": [
+        "42"
+      ],
+      "sha256": "3eaa21c05a29bc728b877547415934436909925bb2ef4309e5ef8f00c2e710fa",
+      "sizeBytes": 2636,
+      "buildKind": "blueprint",
+      "latest": false
+    },
+    {
+      "packageId": "pkg_b819d0ae84fe45b8",
+      "package": "xyx-track-doctor",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_b819d0ae84fe45b8.zip",
+      "skillIds": [
+        "D01"
+      ],
+      "sha256": "a18837410a9cd5ccaa9eef8f73331d40dcf4982e77055a81820636f084ccf6cd",
+      "sizeBytes": 6449,
+      "buildKind": "engineered",
+      "latest": false
+    },
+    {
+      "packageId": "pkg_a1fd5bb011df7bb7",
+      "package": "xyx-copy-doctor",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_a1fd5bb011df7bb7.zip",
+      "skillIds": [
+        "D02"
+      ],
+      "sha256": "cfca1bad566417c870454f3d109826229cea6c8140e5ee1e8f7b4fd73544c94f",
+      "sizeBytes": 4252,
+      "buildKind": "engineered",
+      "latest": false
+    },
+    {
+      "packageId": "pkg_a8de67682fb63ab1",
+      "package": "xyx-help",
+      "version": "1.0",
+      "releasedAt": "2026-12-18",
+      "downloadUrl": "https://xyx.gezhengwen.com/packages/pkg_a8de67682fb63ab1.zip",
+      "skillIds": [
+        "helper"
+      ],
+      "sha256": "42948011ddca722acd171e5dc97cb38b959be961f4570cad83a5f3de715f2f46",
+      "sizeBytes": 36788,
+      "buildKind": "engineered",
+      "latest": true
+    }
+  ]
+}

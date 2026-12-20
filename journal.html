@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="小野心 · 创作桌搭：面向 25–40 岁独立女性创作者的 42 间温暖 AI 灵感工坊自由组合台。">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <title>小野心 · 创作桌搭 | 42 间灵感工坊</title>
+  <script>
+    if (window.innerWidth <= 768 && !/[?&]desktop=1\b/.test(location.search)) {
+      location.replace('h5.html' + location.hash);
+    }
+  </script>
+  <link rel="stylesheet" href="assets/tokens.css">
+  <link rel="stylesheet" href="assets/portal.css">
+  <link rel="stylesheet" href="assets/journal.css">
+</head>
+<body class="desk-body">
+  <!-- 顶部温暖书桌栏 -->
+  <header class="desk-nav">
+    <div class="desk-nav-inner">
+      <a class="desk-brand" href="index.html" id="brandHomeLink">
+        <img src="favicon.svg" alt="" width="38" height="38">
+        <span class="desk-brand-text">
+          <strong>小野心 · 创作桌搭</strong>
+          <small>42 间灵感工坊 · 自由搭配你的 AI 创作流</small>
+        </span>
+      </a>
+
+      <form class="desk-search" id="deskSearchForm" role="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input id="deskSearchInput" type="search" placeholder="搜索工坊、适用场景或编号…" autocomplete="off" aria-label="搜索工坊">
+        <button type="button" class="search-clear" id="searchClearBtn" hidden aria-label="清空搜索">×</button>
+      </form>
+
+      <div class="desk-nav-right">
+        <a class="desk-sublink" href="compass.html">六维跃迁罗盘</a>
+        <a class="desk-sublink" href="graph.html">技能赋能星图</a>
+        <a class="desk-sublink" href="index-classic.html" title="需要一览全表时可切换经典长页">全表视图</a>
+        <button type="button" class="basket-trigger" id="basketTrigger" aria-haspopup="dialog">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 11h14l-1.5 8.5a2 2 0 0 1-2 1.5h-7a2 2 0 0 1-2-1.5L5 11z"/>
+            <path d="M9 11l3-6 3 6"/>
+          </svg>
+          <span>我的灵感篮</span>
+          <span class="basket-count" id="basketCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 实体手账书桌主舞台 -->
+  <main class="desk-stage">
+    <!-- 顶部 8 只亚麻标签文件夹（封面午后心境速选 + 7 大篇章） -->
+    <nav class="folder-tabs-row" id="folderTabs" role="tablist" aria-label="创作桌搭篇章"></nav>
+
+    <!-- 活页手账本外壳 -->
+    <div class="binder-shell">
+      <!-- 右侧尤加利竖版书签（D01–D02 主理人诊断室） -->
+      <button type="button" class="ribbon-bookmark" id="doctorRibbon" aria-pressed="false">
+        ✦ 主理人诊断室
+      </button>
+
+      <!-- 双页摊开点阵纸手账 -->
+      <section class="journal-spread" aria-live="polite">
+        <div class="journal-page journal-page-left" id="leftPage"></div>
+
+        <!-- 中缝 5 枚木质/陶土活页环 -->
+        <div class="binder-rings" aria-hidden="true">
+          <span class="binder-ring"></span>
+          <span class="binder-ring"></span>
+          <span class="binder-ring"></span>
+          <span class="binder-ring"></span>
+          <span class="binder-ring"></span>
+        </div>
+
+        <div class="journal-page journal-page-right" id="rightPage"></div>
+      </section>
+    </div>
+
+    <!-- 权威探针实时同步条 -->
+    <section class="desk-probe-bar" aria-live="polite">
+      <div>
+        <span class="probe-dot" id="probeDot"></span>
+        <span id="probeStatus">正在连接权威版本探针…</span>
+      </div>
+      <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+        <a class="desk-sublink" style="display:inline-flex" href="h5.html">手机 H5 版</a>
+        <a class="desk-sublink" style="display:inline-flex" href="concepts.html">查看 4 套设计原稿</a>
+        <button type="button" class="probe-btn" id="refreshProbeBtn">检查最新版本</button>
+      </div>
+    </section>
+
+    <footer class="desk-footer">
+      <span>小野心 · 创作桌搭（42 间灵感工坊 + 2 间主理人诊断室 + 领路管家）</span>
+      <span>数据与事实仍由主理人亲自确认 · 实时探针自动同步</span>
+    </footer>
+  </main>
+
+  <!-- 滑出式「我的灵感篮」一键打包抽屉 -->
+  <div class="basket-backdrop" id="basketBackdrop" hidden></div>
+  <aside class="basket-drawer" id="basketDrawer" role="dialog" aria-modal="true" aria-labelledby="basketDrawerTitle" hidden>
+    <div class="drawer-head">
+      <h2 id="basketDrawerTitle">我的灵感篮</h2>
+      <button type="button" class="drawer-close-btn" id="basketCloseBtn" aria-label="关闭灵感篮">×</button>
+    </div>
+    <div class="drawer-list" id="basketList"></div>
+    <div class="drawer-foot">
+      <p class="dedupe-note" id="basketDedupeNote" hidden></p>
+      <button type="button" class="btn-full-warm" id="copyAllBasketBtn">一键打包复制全部安装命令</button>
+      <div class="drawer-foot-sub">
+        <span id="basketSummary">已选 0 间工坊</span>
+        <button type="button" class="link-btn" id="clearBasketBtn">清空灵感篮</button>
+      </div>
+    </div>
+  </aside>
+
+  <div class="warm-toast" id="warmToast" role="status" aria-live="polite"></div>
+
+  <script src="assets/fallback-data.js"></script>
+  <script src="assets/journal.js"></script>
+</body>
+</html>

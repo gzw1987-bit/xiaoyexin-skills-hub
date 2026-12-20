@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>小野心 · 创作桌搭</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&amp;family=Noto+Serif+SC:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "primary-fixed": "#ffdbc7",
+            "tertiary-container": "#cabfba",
+            "on-primary-fixed": "#2e1504",
+            "secondary-fixed-dim": "#d1c3ca",
+            "inverse-on-surface": "#322f34",
+            "outline-variant": "#50443e",
+            "inverse-surface": "#e7e1e6",
+            "on-background": "#e7e1e6",
+            "secondary-container": "#53494f",
+            "secondary": "#d1c3ca",
+            "on-primary-fixed-variant": "#603f2a",
+            "primary-fixed-dim": "#ebbda1",
+            "tertiary": "#e6dbd5",
+            "secondary-fixed": "#eedee6",
+            "on-error": "#690005",
+            "on-surface": "#e7e1e6",
+            "surface-container-low": "#1d1b1f",
+            "on-secondary": "#372e34",
+            "surface-tint": "#ebbda1",
+            "surface-container": "#211f23",
+            "on-tertiary-container": "#554d49",
+            "error": "#ffb4ab",
+            "on-tertiary-fixed": "#201a17",
+            "surface-bright": "#3b383d",
+            "inverse-primary": "#7a5740",
+            "outline": "#9d8e86",
+            "on-secondary-fixed": "#21191f",
+            "on-surface-variant": "#d4c3ba",
+            "on-tertiary-fixed-variant": "#4d4541",
+            "on-error-container": "#ffdad6",
+            "on-tertiary": "#352f2b",
+            "surface-container-lowest": "#0f0d11",
+            "surface-container-highest": "#363438",
+            "primary": "#ffd5bc",
+            "error-container": "#93000a",
+            "tertiary-fixed-dim": "#cfc4bf",
+            "surface": "#151317",
+            "surface-variant": "#363438",
+            "surface-container-high": "#2c292d",
+            "tertiary-fixed": "#ece0db",
+            "on-primary-container": "#694832",
+            "background": "#151317",
+            "on-primary": "#462a16",
+            "on-secondary-fixed-variant": "#4e444a",
+            "on-secondary-container": "#c6b8c0",
+            "primary-container": "#e6b89c",
+            "surface-dim": "#151317"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-md": "1rem",
+            "gutter": "0.75rem",
+            "space-lg": "1.5rem",
+            "space-xl": "2.25rem",
+            "space-sm": "0.5rem",
+            "margin": "1.25rem",
+            "space-xs": "0.25rem"
+          },
+          "fontFamily": {
+            "label-sm": ["Noto Sans SC", "Noto Sans", "sans-serif"],
+            "display-lg": ["Noto Serif SC", "Noto Serif", "serif"],
+            "label-lg": ["Noto Sans SC", "Noto Sans", "sans-serif"],
+            "headline-sm": ["Noto Serif SC", "Noto Serif", "serif"],
+            "headline-lg": ["Noto Serif SC", "Noto Serif", "serif"],
+            "headline-md": ["Noto Serif SC", "Noto Serif", "serif"],
+            "body-md": ["Noto Sans SC", "Noto Sans", "sans-serif"],
+            "body-sm": ["Noto Sans SC", "Noto Sans", "sans-serif"],
+            "body-lg": ["Noto Sans SC", "Noto Sans", "sans-serif"],
+            "label-md": ["Noto Sans SC", "Noto Sans", "sans-serif"]
+          },
+          "fontSize": {
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "400" }],
+            "display-lg": ["32px", { "lineHeight": "42px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.03em", "fontWeight": "500" }],
+            "headline-sm": ["18px", { "lineHeight": "26px", "fontWeight": "500" }],
+            "headline-lg": ["24px", { "lineHeight": "34px", "letterSpacing": "0.01em", "fontWeight": "500" }],
+            "headline-md": ["20px", { "lineHeight": "28px", "letterSpacing": "0.01em", "fontWeight": "500" }],
+            "body-md": ["14px", { "lineHeight": "22px", "fontWeight": "400" }],
+            "body-sm": ["13px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "body-lg": ["16px", { "lineHeight": "26px", "fontWeight": "400" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "500" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 250, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface antialiased selection:bg-primary-container selection:text-on-primary-fixed">
+<div class="relative min-h-screen w-full max-w-md mx-auto bg-surface overflow-x-hidden pb-40">
+<div class="pointer-events-none absolute -top-24 left-1/2 -translate-x-1/2 w-80 h-80 rounded-full bg-primary-container/10 blur-3xl"></div>
+<header class="sticky top-0 z-40 bg-surface/90 backdrop-blur-md">
+<div class="flex justify-between items-center w-full max-w-md mx-auto px-5 py-3">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-primary text-xl" data-icon="nights_stay">nights_stay</span>
+<span class="font-headline-sm text-headline-sm font-bold tracking-tight text-on-surface">小野心 · 创作桌搭</span>
+</div>
+<button class="px-3 py-1 rounded-full border border-outline-variant bg-surface-container text-primary font-label-sm text-label-sm hover:bg-surface-container-high active:scale-95 transition-all duration-200" type="button">
+          灵感清单
+        </button>
+</div>
+</header>
+<main class="relative z-10 px-margin pt-space-md space-y-space-lg">
+<section class="space-y-space-xs">
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">
+          晚安前，悄悄备好明天的灵感
+        </h1>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          选好工坊自动复制口令 · 去 WorkBuddy 粘贴即用
+        </p>
+</section>
+<section class="flex items-center gap-space-sm overflow-x-auto no-scrollbar py-1" id="filter-bar">
+<button class="filter-pill shrink-0 px-4 py-1.5 rounded-full bg-primary-container text-on-primary-fixed font-label-md text-label-md active:scale-95 transition-all duration-200" data-filter="夜间精选" type="button">
+          夜间精选
+        </button>
+<button class="filter-pill shrink-0 px-4 py-1.5 rounded-full bg-surface-container border border-outline-variant text-on-surface-variant font-label-md text-label-md hover:bg-surface-container-high active:scale-95 transition-all duration-200" data-filter="写文章" type="button">
+          写文章
+        </button>
+<button class="filter-pill shrink-0 px-4 py-1.5 rounded-full bg-surface-container border border-outline-variant text-on-surface-variant font-label-md text-label-md hover:bg-surface-container-high active:scale-95 transition-all duration-200" data-filter="做图文" type="button">
+          做图文
+        </button>
+<button class="filter-pill shrink-0 px-4 py-1.5 rounded-full bg-surface-container border border-outline-variant text-on-surface-variant font-label-md text-label-md hover:bg-surface-container-high active:scale-95 transition-all duration-200" data-filter="轻变现" type="button">
+          轻变现
+        </button>
+</section>
+<section class="grid grid-cols-2 gap-gutter" id="workshop-grid">
+<article class="workshop-card group relative flex flex-col justify-between bg-surface-container border border-primary-container/60 rounded-xl p-space-md min-h-[168px] cursor-pointer active:scale-95 transition-all duration-200" data-selected="true">
+<div class="flex items-start justify-between">
+<div class="w-9 h-9 rounded-lg bg-surface-container-high border border-outline-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="palette">palette</span>
+</div>
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+</div>
+<div class="mt-space-md space-y-1">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">品牌审美管家</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">一次定好高级配色</p>
+</div>
+<div class="mt-space-md flex justify-end">
+<span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-primary-container/15 border border-primary-container/40 text-primary font-label-md text-label-md">
+              去用 ↗
+            </span>
+</div>
+</article>
+<article class="workshop-card group relative flex flex-col justify-between bg-surface-container border border-primary-container/60 rounded-xl p-space-md min-h-[168px] cursor-pointer active:scale-95 transition-all duration-200" data-selected="true">
+<div class="flex items-start justify-between">
+<div class="w-9 h-9 rounded-lg bg-surface-container-high border border-outline-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="style">style</span>
+</div>
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+</div>
+<div class="mt-space-md space-y-1">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">小红书图文坊</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">文章变 6 张收藏卡</p>
+</div>
+<div class="mt-space-md flex justify-end">
+<span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-primary-container/15 border border-primary-container/40 text-primary font-label-md text-label-md">
+              去用 ↗
+            </span>
+</div>
+</article>
+<article class="workshop-card group relative flex flex-col justify-between bg-surface-container border border-outline-variant rounded-xl p-space-md min-h-[168px] cursor-pointer hover:bg-surface-container-high active:scale-95 transition-all duration-200" data-selected="false">
+<div class="flex items-start justify-between">
+<div class="w-9 h-9 rounded-lg bg-surface-container-high border border-outline-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="edit_note">edit_note</span>
+</div>
+</div>
+<div class="mt-space-md space-y-1">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">文字去班味</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">像真人一样自然表达</p>
+</div>
+<div class="mt-space-md flex justify-end">
+<span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-surface-container-high border border-outline-variant text-primary font-label-md text-label-md">
+              去用 ↗
+            </span>
+</div>
+</article>
+<article class="workshop-card group relative flex flex-col justify-between bg-surface-container border border-outline-variant rounded-xl p-space-md min-h-[168px] cursor-pointer hover:bg-surface-container-high active:scale-95 transition-all duration-200" data-selected="false">
+<div class="flex items-start justify-between">
+<div class="w-9 h-9 rounded-lg bg-surface-container-high border border-outline-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="monitoring">monitoring</span>
+</div>
+</div>
+<div class="mt-space-md space-y-1">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">赛道体检室</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">看清变现发力点</p>
+</div>
+<div class="mt-space-md flex justify-end">
+<span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-surface-container-high border border-outline-variant text-primary font-label-md text-label-md">
+              去用 ↗
+            </span>
+</div>
+</article>
+</section>
+</main>
+<div class="fixed bottom-20 left-0 right-0 mx-auto w-full max-w-md px-margin z-40">
+<div class="bg-surface-container/85 backdrop-blur-xl border border-outline-variant rounded-full p-1.5 shadow-lg">
+<button class="w-full py-3 px-6 rounded-full bg-primary-container text-on-primary-fixed font-label-lg text-label-lg flex items-center justify-center gap-2 active:scale-95 transition-all duration-200" id="launch-btn" type="button">
+<span id="launch-text">已选 2 间 · 一键去 WorkBuddy ↗</span>
+</button>
+</div>
+</div>
+<div class="pointer-events-none fixed top-16 left-1/2 -translate-x-1/2 z-50 opacity-0 transition-opacity duration-300" id="toast">
+<div class="px-4 py-2 rounded-full bg-surface-container-highest border border-primary-container/40 text-primary font-label-md text-label-md shadow-lg whitespace-nowrap">
+        已自动复制口令 · 正在前往 WorkBuddy
+      </div>
+</div>
+<nav class="fixed bottom-0 left-0 right-0 mx-auto w-full max-w-md z-50 flex justify-around items-center px-4 py-2 bg-surface-container rounded-t-xl shadow-lg md:hidden">
+<button class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1.5 hover:bg-surface-container-high hover:text-on-surface active:scale-95 transition-all duration-200 rounded-full" type="button">
+<span class="material-symbols-outlined text-xl" data-icon="desktop_mac">desktop_mac</span>
+<span class="font-label-sm text-label-sm mt-0.5">桌搭</span>
+</button>
+<button class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-full px-4 py-1.5 active:scale-95 transition-all duration-200" type="button">
+<span class="material-symbols-outlined text-xl" data-icon="auto_awesome" data-weight="fill" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<span class="font-label-sm text-label-sm mt-0.5">工坊</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1.5 hover:bg-surface-container-high hover:text-on-surface active:scale-95 transition-all duration-200 rounded-full" type="button">
+<span class="material-symbols-outlined text-xl" data-icon="person">person</span>
+<span class="font-label-sm text-label-sm mt-0.5">我的</span>
+</button>
+</nav>
+</div>
+<script>
+    const filterPills = document.querySelectorAll('.filter-pill');
+    filterPills.forEach(pill => {
+      pill.addEventListener('click', () => {
+        filterPills.forEach(p => {
+          p.classList.remove('bg-primary-container', 'text-on-primary-fixed');
+          p.classList.add('bg-surface-container', 'border', 'border-outline-variant', 'text-on-surface-variant');
+        });
+        pill.classList.remove('bg-surface-container', 'border', 'border-outline-variant', 'text-on-surface-variant');
+        pill.classList.add('bg-primary-container', 'text-on-primary-fixed');
+      });
+    });
+
+    const cards = document.querySelectorAll('.workshop-card');
+    const launchText = document.getElementById('launch-text');
+
+    function updateCount() {
+      const selectedCount = document.querySelectorAll('.workshop-card[data-selected="true"]').length;
+      launchText.textContent = `已选 ${selectedCount} 间 · 一键去 WorkBuddy ↗`;
+    }
+
+    cards.forEach(card => {
+      card.addEventListener('click', () => {
+        const isSelected = card.getAttribute('data-selected') === 'true';
+        card.setAttribute('data-selected', isSelected ? 'false' : 'true');
+        if (isSelected) {
+          card.classList.remove('border-primary-container/60');
+          card.classList.add('border-outline-variant');
+        } else {
+          card.classList.remove('border-outline-variant');
+          card.classList.add('border-primary-container/60');
+        }
+        updateCount();
+      });
+    });
+
+    const launchBtn = document.getElementById('launch-btn');
+    const toast = document.getElementById('toast');
+    launchBtn.addEventListener('click', () => {
+      toast.classList.remove('opacity-0');
+      toast.classList.add('opacity-100');
+      setTimeout(() => {
+        toast.classList.remove('opacity-100');
+        toast.classList.add('opacity-0');
+      }, 2200);
+    });
+  </script>
+</body></html>

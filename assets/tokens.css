@@ -1,0 +1,209 @@
+/* 小野心 · Google Stitch "Sunlit Studio" 午后暖阳设计令牌
+ * 来源：DESIGN.md (projects/16610519343761515379 / assets/6a7ae0bbd39849ce9ec694bd12061a93)
+ * 核心铁律：零冰冷蓝、零生硬黑线、以温润色阶层级与漫射暖影传递“一眼温暖”的午后客厅质感
+ */
+:root {
+  /* Material-3 Warm Tonal Surfaces */
+  --xyx-surface: #FFF9EF;
+  --xyx-surface-lowest: #FFFFFF;
+  --xyx-surface-low: #F9F3EA;
+  --xyx-surface-container: #F3EDE4;
+  --xyx-surface-high: #EDE7DF;
+  --xyx-surface-highest: #E7E2D9;
+
+  /* Warm Cocoa-Walnut Typography (never harsh #000) */
+  --xyx-ink: #2C211B;
+  --xyx-ink-2: #55433E;
+  --xyx-ink-3: #88726C;
+  --xyx-outline: rgba(136, 114, 108, 0.24);
+  --xyx-outline-soft: rgba(219, 193, 186, 0.52);
+
+  /* Primary: Sun-Baked Apricot Clay */
+  --xyx-primary: #94452C;
+  --xyx-primary-hover: #B35C41;
+  --xyx-primary-clay: #C86D51;
+  --xyx-primary-fixed: #FFDBD0;
+  --xyx-on-primary-fixed: #793019;
+
+  /* Secondary: Calm Eucalyptus Sage */
+  --xyx-sage: #436654;
+  --xyx-sage-hover: #355444;
+  --xyx-sage-container: #C2E9D2;
+  --xyx-sage-soft: #E9F5EE;
+  --xyx-on-sage-container: #2C4D3D;
+
+  /* Tertiary: Warm Honey-Butter */
+  --xyx-honey: #8C633B;
+  --xyx-honey-bg: #F2E0CA;
+  --xyx-honey-soft: #FBF1E3;
+  --xyx-on-honey: #504535;
+
+  /* Typography */
+  --font-display: "Noto Serif CJK SC", "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", Georgia, serif;
+  --font-body: "Noto Sans CJK SC", "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", "SF Mono", Menlo, Consolas, monospace;
+
+  /* Tactile Softness */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-pill: 9999px;
+
+  /* Extra-Diffused Warm Afternoon Sunlight Shadows */
+  --shadow-warm: 0 8px 28px rgba(59, 42, 34, 0.06);
+  --shadow-warm-hover: 0 14px 36px rgba(148, 69, 44, 0.11);
+  --shadow-pill: 0 4px 16px rgba(59, 42, 34, 0.05);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--xyx-surface);
+  color: var(--xyx-ink);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  background: var(--xyx-surface);
+  color: var(--xyx-ink);
+  min-height: 100vh;
+}
+
+::selection {
+  background: var(--xyx-primary-fixed);
+  color: var(--xyx-on-primary-fixed);
+}
+
+a {
+  color: var(--xyx-primary);
+  text-decoration: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--xyx-primary-clay);
+  outline-offset: 3px;
+  border-radius: 8px;
+}
+
+/* 顶部磨砂暖奶油导航栏（复刻 Stitch Frosted Linen Header） */
+.site-nav {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: rgba(255, 249, 239, 0.84);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(219, 193, 186, 0.36);
+}
+
+.site-nav-inner {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 13px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.brand-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--xyx-primary);
+}
+
+.brand-mark img {
+  width: 34px;
+  height: 34px;
+  display: block;
+  transition: transform 0.2s ease;
+}
+
+.brand-mark:hover img {
+  transform: scale(1.06) rotate(12deg);
+}
+
+.brand-mark-title {
+  font-family: var(--font-display);
+  font-size: 21px;
+  font-weight: 700;
+  color: var(--xyx-primary);
+  letter-spacing: -0.01em;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.nav-link {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--xyx-ink-2);
+  padding: 7px 16px;
+  border-radius: var(--radius-pill);
+  transition: background-color 0.18s, color 0.18s;
+}
+
+.nav-link:hover {
+  color: var(--xyx-primary);
+  background: rgba(255, 219, 208, 0.42);
+}
+
+.nav-link[aria-current="page"] {
+  color: var(--xyx-primary);
+  background: rgba(255, 219, 208, 0.55);
+  font-weight: 600;
+}
+
+.greeting-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 15px;
+  border-radius: var(--radius-pill);
+  background: var(--xyx-surface-low);
+  box-shadow: var(--shadow-pill);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--xyx-ink-2);
+  white-space: nowrap;
+}
+
+.greeting-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--xyx-sage);
+  box-shadow: 0 0 0 3px rgba(67, 102, 84, 0.16);
+}
+
+@media (max-width: 820px) {
+  .site-nav-inner {
+    padding: 10px 16px;
+  }
+  .greeting-pill {
+    display: none;
+  }
+  .nav-link {
+    padding: 6px 11px;
+    font-size: 13px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+}

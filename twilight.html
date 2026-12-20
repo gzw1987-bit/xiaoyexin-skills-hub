@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0F1123">
+  <meta name="description" content="小野心 · 42 间灵感工坊（暮色靛蓝玻璃拟态移动端全链路版）：六维跃迁罗盘、42 间工坊目录、57 边技能星图与领路管家 xyx-help。">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <title>小野心 · 42 间灵感工坊（暮色玻璃版）</title>
+  <link rel="stylesheet" href="assets/twilight.css">
+</head>
+<body>
+  <div class="tw-shell" id="twApp">
+    <div class="tw-orb tw-orb-1" aria-hidden="true"></div>
+    <div class="tw-orb tw-orb-2" aria-hidden="true"></div>
+    <div class="tw-orb tw-orb-3" aria-hidden="true"></div>
+
+    <!-- 动态渲染主视图（工坊 / 罗盘 / 星图 / 管家） -->
+    <main id="twMain" aria-live="polite" style="display:flex;flex-direction:column;gap:14px;"></main>
+
+    <!-- 悬浮 4-Tab 玻璃导航坞 -->
+    <nav class="tw-dock" aria-label="主导航">
+      <button type="button" class="tw-dock-btn is-active" data-tab="workshops" aria-current="page">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <rect x="3.5" y="3.5" width="7" height="7" rx="2"></rect>
+          <rect x="13.5" y="3.5" width="7" height="7" rx="2"></rect>
+          <rect x="3.5" y="13.5" width="7" height="7" rx="2"></rect>
+          <rect x="13.5" y="13.5" width="7" height="7" rx="2"></rect>
+        </svg>
+        <span>工坊</span>
+      </button>
+      <button type="button" class="tw-dock-btn" data-tab="compass">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <circle cx="12" cy="12" r="8.5"></circle>
+          <polygon points="15.5,8.5 13.4,13.4 8.5,15.5 10.6,10.6" stroke-linejoin="round"></polygon>
+        </svg>
+        <span>罗盘</span>
+      </button>
+      <button type="button" class="tw-dock-btn" data-tab="graph">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <circle cx="12" cy="12" r="2.2"></circle>
+          <circle cx="5.5" cy="7" r="1.8"></circle>
+          <circle cx="18.5" cy="7.5" r="1.8"></circle>
+          <circle cx="6.5" cy="17.5" r="1.8"></circle>
+          <circle cx="17.5" cy="17" r="1.8"></circle>
+          <path d="M7.1 8.2L10.3 10.6M16.9 8.6L13.7 10.8M7.9 16.3L10.5 13.6M16.1 15.8L13.6 13.5" stroke-linecap="round"></path>
+        </svg>
+        <span>星图</span>
+      </button>
+      <button type="button" class="tw-dock-btn" data-tab="helper">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <path d="M5 13a7 7 0 0 1 14 0" stroke-linecap="round"></path>
+          <rect x="3.5" y="12" width="3.5" height="6" rx="1.6"></rect>
+          <rect x="17" y="12" width="3.5" height="6" rx="1.6"></rect>
+          <path d="M12 19.5c2 0 3.8-.7 4.8-1.8" stroke-linecap="round"></path>
+        </svg>
+        <span>管家</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- View 06: 单间工坊详情弹层 -->
+  <div class="tw-modal-backdrop" id="twModal" hidden>
+    <section class="tw-detail-sheet" role="dialog" aria-modal="true" aria-labelledby="twDetailTitle" id="twDetailSheet"></section>
+  </div>
+
+  <div class="tw-toast" id="twToast" role="status" aria-live="polite"></div>
+
+  <script src="assets/fallback-data.js"></script>
+  <script src="assets/twilight.js"></script>
+</body>
+</html>

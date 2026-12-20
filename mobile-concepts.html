@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#F5F5F7">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <title>小野心 · 4 套行业标杆级手机端 UI 对比</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #F5F5F7;
+      color: #161618;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", sans-serif;
+      -webkit-tap-highlight-color: transparent;
+      padding-bottom: calc(36px + env(safe-area-inset-bottom, 0px));
+    }
+    .hdr {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(255, 255, 255, 0.9);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+      padding: calc(14px + env(safe-area-inset-top, 0px)) 18px 14px;
+    }
+    .hdr-in {
+      max-width: 1320px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .hdr h1 {
+      margin: 0;
+      font-size: 17px;
+      font-weight: 600;
+    }
+    .hdr small {
+      display: block;
+      margin-top: 2px;
+      font-size: 12px;
+      color: #6E6E73;
+    }
+    .live-link {
+      font-size: 13px;
+      font-weight: 600;
+      color: #FFFFFF;
+      background: #161618;
+      padding: 8px 14px;
+      border-radius: 999px;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .stage {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 20px 16px;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 18px;
+      align-items: start;
+    }
+    .card {
+      background: #FFFFFF;
+      border-radius: 20px;
+      padding: 16px;
+      border: 1px solid rgba(0, 0, 0, 0.06);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 11.5px;
+      color: #6E6E73;
+    }
+    .tag {
+      font-weight: 600;
+      color: #161618;
+      background: #F2F2F5;
+      padding: 3px 9px;
+      border-radius: 6px;
+    }
+    .card h2 {
+      margin: 0;
+      font-size: 17.5px;
+      font-weight: 600;
+    }
+    .desc {
+      margin: 0;
+      font-size: 12.8px;
+      line-height: 1.6;
+      color: #52525B;
+    }
+    .phone {
+      background: #161618;
+      border-radius: 28px;
+      padding: 8px;
+    }
+    .phone img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 20px;
+    }
+    .try-btn {
+      display: block;
+      text-align: center;
+      font-size: 13.5px;
+      font-weight: 600;
+      padding: 11px 14px;
+      border-radius: 10px;
+      background: #161618;
+      color: #FFFFFF;
+      text-decoration: none;
+    }
+    @media (max-width: 1080px) {
+      .stage { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 640px) {
+      .stage { grid-template-columns: minmax(0, 1fr); }
+    }
+  </style>
+</head>
+<body>
+  <header class="hdr">
+    <div class="hdr-in">
+      <div>
+        <h1>4 套一线产品标杆级移动端 UI（全部支持真机交互）</h1>
+        <small>均已按「一、人设内容 · 二、流量内容 · 三、带货内容」重构全部 42 间工坊，零圆框小图标、零廉价模板感</small>
+      </div>
+      <a class="live-link" href="h5.html">进入真机实时切换页</a>
+    </div>
+  </header>
+
+  <main class="stage">
+    <article class="card">
+      <div class="meta"><span class="tag">对标：观夏 / Aesop 小程序</span><span>风格 01</span></div>
+      <h2>东方静奢画册</h2>
+      <p class="desc">宣纸素白连续画布 + 0.5px 极细墨线 + 宋刻标题 + 焦墨黑微方印按钮。零圆角泡泡、零阴影，靠留白和字距显贵。</p>
+      <div class="phone"><img src="assets/mobile-benchmarks/bench-1-gallery.png" alt="观夏东方静奢版"></div>
+      <a class="try-btn" href="h5.html?theme=gallery">手机直接试玩这一版</a>
+    </article>
+
+    <article class="card">
+      <div class="meta"><span class="tag">对标：Apple Store / App Store</span><span>风格 02</span></div>
+      <h2>Apple 纯净系统秩序</h2>
+      <p class="desc">#F5F5F7 银灰底 + 无边框纯白内嵌分组层 + iOS 原生三段滑块 + 苹果经典蓝字「获取」胶囊，任何手机用户 0.1 秒上手。</p>
+      <div class="phone"><img src="assets/mobile-benchmarks/bench-2-apple.png" alt="Apple 纯净系统秩序版"></div>
+      <a class="try-btn" href="h5.html?theme=apple" style="background:#0071E3">手机直接试玩这一版</a>
+    </article>
+
+    <article class="card">
+      <div class="meta"><span class="tag">对标：Linear Mobile / Vercel</span><span>风格 03</span></div>
+      <h2>Linear 瑞士精密网格</h2>
+      <p class="desc">纯钛白画布 + 边到边贯穿建筑网格线 + 等宽数字编号对齐 + 常驻极速筛选框 + 6px 精密微触感按键，信息效率极高。</p>
+      <div class="phone"><img src="assets/mobile-benchmarks/bench-3-linear.png" alt="Linear 瑞士精密网格版"></div>
+      <a class="try-btn" href="h5.html?theme=linear">手机直接试玩这一版</a>
+    </article>
+
+    <article class="card">
+      <div class="meta"><span class="tag">对标：小宇宙 / 轻芒杂志</span><span>风格 04</span></div>
+      <h2>小宇宙原地折页读本</h2>
+      <p class="desc">自然棉纸灰白 + 深松烟墨绿单点重音。点击任意工坊无需弹窗，直接在原地平滑展开真实场景与复制按钮。</p>
+      <div class="phone"><img src="assets/mobile-benchmarks/bench-4-editorial.png" alt="小宇宙原地折页读本版"></div>
+      <a class="try-btn" href="h5.html?theme=editorial" style="background:#1B3B2B">手机直接试玩这一版</a>
+    </article>
+  </main>
+</body>
+</html>

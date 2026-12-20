@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <title>小野心 · 四种全新形态挑款画廊 (Google Stitch)</title>
+  <link rel="stylesheet" href="assets/tokens.css">
+  <style>
+    body { background: var(--xyx-surface); }
+    .wrap { max-width: 1320px; margin: 0 auto; padding: 36px 28px 80px; }
+    .top { text-align: center; max-width: 760px; margin: 0 auto 34px; }
+    .top .tag { display: inline-block; padding: 5px 14px; border-radius: 999px; background: var(--xyx-honey-bg); color: var(--xyx-on-honey); font-size: 12.5px; font-weight: 600; margin-bottom: 14px; }
+    .top h1 { font-family: var(--font-display); font-size: clamp(1.8rem, 1.3rem + 1.8vw, 2.5rem); margin: 0 0 12px; color: var(--xyx-ink); }
+    .top p { margin: 0; font-size: 15px; line-height: 1.8; color: var(--xyx-ink-2); }
+    .mode-bar { display: flex; justify-content: center; gap: 10px; margin: 0 0 28px; flex-wrap: wrap; }
+    .mode-btn { font: inherit; font-size: 13.5px; font-weight: 600; padding: 9px 18px; border-radius: 999px; border: 1px solid var(--xyx-outline-soft); background: #fff; color: var(--xyx-ink-2); cursor: pointer; }
+    .mode-btn.is-active { background: var(--xyx-primary); color: #fff; border-color: var(--xyx-primary); box-shadow: 0 6px 18px rgba(148, 69, 44, 0.22); }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+    @media (max-width: 960px) { .grid { grid-template-columns: 1fr; } }
+    .card { background: #fff; border: 1px solid var(--xyx-outline-soft); border-radius: 22px; overflow: hidden; box-shadow: var(--shadow-warm); display: flex; flex-direction: column; }
+    .card-head { padding: 20px 24px 14px; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px; }
+    .card-head h2 { font-family: var(--font-display); font-size: 20px; margin: 0; color: var(--xyx-ink); }
+    .card-head span { font-size: 12px; font-weight: 600; padding: 3px 10px; border-radius: 999px; background: var(--xyx-primary-fixed); color: var(--xyx-on-primary-fixed); }
+    .card-desc { padding: 0 24px 16px; margin: 0; font-size: 13.5px; line-height: 1.75; color: var(--xyx-ink-2); }
+    .preview-box { position: relative; background: var(--xyx-surface-low); border-top: 1px solid rgba(219,193,186,.35); border-bottom: 1px solid rgba(219,193,186,.35); aspect-ratio: 16 / 11; overflow: hidden; cursor: zoom-in; }
+    .preview-box img { width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block; transition: transform .3s ease; }
+    .preview-box:hover img { transform: scale(1.02); }
+    .card-foot { padding: 14px 24px 18px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+    .traits { font-size: 12.2px; color: var(--xyx-ink-3); }
+    .btns { display: flex; gap: 8px; }
+    .btn { font: inherit; font-size: 12.8px; font-weight: 600; padding: 7px 14px; border-radius: 10px; text-decoration: none; cursor: pointer; border: 0; }
+    .btn-main { background: var(--xyx-primary); color: #fff; }
+    .btn-soft { background: var(--xyx-honey-bg); color: var(--xyx-ink); }
+
+    /* 全屏聚焦对比视图 */
+    .stage-single { background: #fff; border: 1px solid var(--xyx-outline-soft); border-radius: 24px; box-shadow: var(--shadow-warm); overflow: hidden; }
+    .stage-bar { padding: 16px 24px; background: var(--xyx-surface-low); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; border-bottom: 1px solid rgba(219,193,186,.4); }
+    .stage-bar h2 { font-family: var(--font-display); font-size: 19px; margin: 0; }
+    .stage-img { width: 100%; height: auto; display: block; }
+    .stage-frame { width: 100%; height: 82vh; border: 0; display: block; background: #FFF9EF; }
+  </style>
+</head>
+<body>
+  <nav class="site-nav">
+    <div class="site-nav-inner">
+      <a class="brand-mark" href="index.html">
+        <img src="favicon.svg" alt="" width="34" height="34">
+        <span class="brand-mark-title">小野心</span>
+      </a>
+      <div class="nav-links">
+        <a class="nav-link" href="concepts.html" aria-current="page">四套全新形态挑款</a>
+        <a class="nav-link" href="index.html">当前暖阳目录版</a>
+        <a class="nav-link" href="compass.html">六维跃迁罗盘</a>
+        <a class="nav-link" href="graph.html">技能赋能星图</a>
+      </div>
+      <div class="greeting-pill"><span class="greeting-dot"></span><span>Google Stitch 4 方案对比</span></div>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <header class="top">
+      <span class="tag">彻底跳出四十二章经排版 · Google Stitch 生成</span>
+      <h1>四种完全不同的「小野心」形态，你更心动哪一种？</h1>
+      <p>同样围绕 25–40 岁女性「一眼温暖」的体感，从对话客厅、独立杂志、实体手账书桌到四季成长地图，4 套完全不同的空间隐喻与交互骨架。点任意方案可放大看大图或试玩 Stitch 交互原稿。</p>
+    </header>
+
+    <div class="mode-bar" id="modeBar">
+      <button type="button" class="mode-btn is-active" data-mode="grid">四宫格总览对比</button>
+      <button type="button" class="mode-btn" data-mode="concept-a-mood-sanctuary">方案 A · 午后情绪问诊客厅</button>
+      <button type="button" class="mode-btn" data-mode="concept-b-kinfolk-magazine">方案 B · 独立杂志跨页画报</button>
+      <button type="button" class="mode-btn" data-mode="concept-c-cozy-stationery-desk">方案 C · 实体手账文件夹书桌</button>
+      <button type="button" class="mode-btn" data-mode="concept-d-four-seasons-journey">方案 D · 四季灵感成长地图</button>
+    </div>
+
+    <section class="grid" id="gridView"></section>
+    <section class="stage-single" id="singleView" hidden></section>
+  </main>
+
+  <script>
+    const ITEMS = [
+      {
+        slug: 'concept-a-mood-sanctuary',
+        code: '方案 A',
+        name: '午后情绪问诊客厅',
+        badge: '零决策疲劳 · 对话陪伴感最强',
+        desc: '彻底取消 42 张卡片墙。左栏以「今天想把哪件小事做好？」4 种当下心境切入＋「我的今日桌搭（一键打包复制全部命令）」；右栏给出「今日推荐 3 步轻链路（约 20 分钟）」与单间聚焦卡。',
+        traits: '适合：想让新手女生打开立刻被安抚、30 秒选出今天该用的 3 个工坊。'
+      },
+      {
+        slug: 'concept-b-kinfolk-magazine',
+        code: '方案 B',
+        name: '独立杂志跨页画报',
+        badge: 'Kinfolk 审美 · 杂志收藏感最强',
+        desc: '像在茑屋书店翻开一本独立生活杂志：居中宽字距刊头「小 野 心 · ISSUE 042」，左栏暖光跨页海报金句，右栏极简虚线「期刊目录索引」，下方主编精选图文＋无框细线目录清单。',
+        traits: '适合：主打极高审美品位、主理人品牌溢价与轻奢专栏调性。'
+      },
+      {
+        slug: 'concept-c-cozy-stationery-desk',
+        code: '方案 C',
+        name: '实体手账文件夹书桌',
+        badge: '治愈手账感 · 互动记忆点最强',
+        desc: '把 7 大篇章做成 7 只实体亚麻标签文件夹，点开是一本带木质活页环与点阵纸的摊开手账：左页有纸胶带便利贴「主理人贴士」与手绘动线图，右页是可「+放入文具篮」和「✂撕下复制」的图书索引卡，右侧还挂着尤加利竖版书签「主理人诊断室」。',
+        traits: '适合：25–40 岁爱手账/文具/秩序感的女性，极易被截图发小红书自传播！'
+      },
+      {
+        slug: 'concept-d-four-seasons-journey',
+        code: '方案 D',
+        name: '四季灵感成长地图',
+        badge: '三页合一 · 诗意空间路径感最强',
+        desc: '把目录、六维罗盘与 57 边星图融成一张温暖蜿蜒的四季成长地图：春·定心扎根 → 夏·清醒表达 → 秋·质感绽放 → 冬·体面丰收，D01/D02 诊断亭坐落弯道旁，点击任意陶土路标右侧浮出「工坊明信片」。',
+        traits: '适合：一眼看懂自己正处在成长哪一季、下一步该往哪走。'
+      }
+    ];
+
+    let activeViewMode = 'grid';
+    let subMode = 'img'; // 'img' | 'html'
+
+    function renderGrid() {
+      document.getElementById('gridView').innerHTML = ITEMS.map((it) => `
+        <article class="card">
+          <div class="card-head">
+            <h2>${it.code} · ${it.name}</h2>
+            <span>${it.badge}</span>
+          </div>
+          <p class="card-desc">${it.desc}</p>
+          <div class="preview-box" data-open="${it.slug}">
+            <img src="assets/concepts/${it.slug}.png" alt="${it.name}">
+          </div>
+          <div class="card-foot">
+            <span class="traits">${it.traits}</span>
+            <div class="btns">
+              <button type="button" class="btn btn-soft" data-open="${it.slug}">放大看全图</button>
+              <a class="btn btn-main" href="assets/concepts/${it.slug}.html" target="_blank">打开 Stitch 原稿 ↗</a>
+            </div>
+          </div>
+        </article>`).join('');
+    }
+
+    function renderSingle(slug) {
+      const it = ITEMS.find((x) => x.slug === slug);
+      if (!it) return;
+      document.getElementById('singleView').innerHTML = `
+        <div class="stage-bar">
+          <div>
+            <h2>${it.code} · ${it.name} <small style="font-family:var(--font-body);font-size:13px;color:var(--xyx-ink-3);margin-left:8px">${it.badge}</small></h2>
+          </div>
+          <div class="btns">
+            <button type="button" class="btn ${subMode === 'img' ? 'btn-main' : 'btn-soft'}" id="subImgBtn">Stitch 高清视觉图</button>
+            <button type="button" class="btn ${subMode === 'html' ? 'btn-main' : 'btn-soft'}" id="subHtmlBtn">实时 HTML 原稿</button>
+            <a class="btn btn-soft" href="assets/concepts/${it.slug}.html" target="_blank">新窗口全屏 ↗</a>
+          </div>
+        </div>
+        ${subMode === 'img'
+          ? `<img class="stage-img" src="assets/concepts/${it.slug}.png" alt="${it.name}">`
+          : `<iframe class="stage-frame" src="assets/concepts/${it.slug}.html" title="${it.name}"></iframe>`}`;
+    }
+
+    function switchMode(mode) {
+      activeViewMode = mode;
+      document.querySelectorAll('.mode-btn').forEach((b) => b.classList.toggle('is-active', b.dataset.mode === mode));
+      const isGrid = mode === 'grid';
+      document.getElementById('gridView').hidden = !isGrid;
+      document.getElementById('singleView').hidden = isGrid;
+      if (!isGrid) renderSingle(mode);
+    }
+
+    document.getElementById('modeBar').addEventListener('click', (e) => {
+      const b = e.target.closest('.mode-btn');
+      if (b) { subMode = 'img'; switchMode(b.dataset.mode); }
+    });
+    document.getElementById('gridView').addEventListener('click', (e) => {
+      const t = e.target.closest('[data-open]');
+      if (t) { subMode = 'img'; switchMode(t.dataset.open); window.scrollTo({ top: 0, behavior: 'smooth' }); }
+    });
+    document.getElementById('singleView').addEventListener('click', (e) => {
+      if (e.target.id === 'subImgBtn') { subMode = 'img'; renderSingle(activeViewMode); }
+      if (e.target.id === 'subHtmlBtn') { subMode = 'html'; renderSingle(activeViewMode); }
+    });
+
+    renderGrid();
+  </script>
+</body>
+</html>

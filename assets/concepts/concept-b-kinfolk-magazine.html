@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>小 野 心 XiaoYeXin · ISSUE 042</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600&amp;family=Noto+Serif:ital,wght@0,400;0,500;0,600;1,400&amp;family=Source+Sans+3:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-surface-variant": "#55433e",
+            "surface-tint": "#99452f",
+            "on-tertiary-fixed-variant": "#4f4535",
+            "surface-container-high": "#ffe2d5",
+            "on-primary": "#ffffff",
+            "on-background": "#271810",
+            "primary-container": "#b55b43",
+            "error": "#ba1a1a",
+            "on-secondary": "#ffffff",
+            "secondary-fixed": "#caead3",
+            "surface-container-lowest": "#ffffff",
+            "secondary-fixed-dim": "#afceb8",
+            "surface-container-low": "#fff1eb",
+            "on-primary-fixed-variant": "#7a2f1a",
+            "on-secondary-fixed-variant": "#314d3c",
+            "inverse-primary": "#ffb4a1",
+            "surface-variant": "#faddcf",
+            "tertiary-fixed-dim": "#d3c4af",
+            "inverse-surface": "#3e2d23",
+            "primary-fixed": "#ffdbd2",
+            "secondary": "#486552",
+            "secondary-container": "#c7e7d0",
+            "on-tertiary-fixed": "#221a0d",
+            "primary": "#96432d",
+            "tertiary-fixed": "#f0e0ca",
+            "on-primary-container": "#fffbff",
+            "surface-container-highest": "#faddcf",
+            "tertiary": "#655a49",
+            "surface": "#fff8f6",
+            "surface-container": "#ffeae0",
+            "error-container": "#ffdad6",
+            "background": "#fff8f6",
+            "on-error-container": "#93000a",
+            "outline": "#88726d",
+            "surface-dim": "#f1d4c7",
+            "on-secondary-container": "#4c6956",
+            "tertiary-container": "#7f7361",
+            "on-secondary-fixed": "#042012",
+            "outline-variant": "#dbc1ba",
+            "on-surface": "#271810",
+            "on-tertiary": "#ffffff",
+            "on-error": "#ffffff",
+            "primary-fixed-dim": "#ffb4a1",
+            "on-tertiary-container": "#fffbff",
+            "on-primary-fixed": "#3c0800",
+            "inverse-on-surface": "#ffede5",
+            "surface-bright": "#fff8f6"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "gutter": "1.5rem",
+            "space-xl": "4rem",
+            "space-xs": "0.25rem",
+            "space-lg": "2rem",
+            "space-md": "1rem",
+            "space-sm": "0.5rem",
+            "margin": "2rem"
+          },
+          "fontFamily": {
+            "headline-lg-mobile": ["\"Noto Serif SC\"", "Noto Serif", "serif"],
+            "body-md": ["\"Noto Serif SC\"", "Noto Serif", "serif"],
+            "label-sm": ["\"Source Sans 3\"", "sans-serif"],
+            "label-lg": ["\"Source Sans 3\"", "sans-serif"],
+            "body-lg": ["\"Noto Serif SC\"", "Noto Serif", "serif"],
+            "display-lg-mobile": ["\"Noto Serif SC\"", "Noto Serif", "serif"],
+            "body-sm": ["\"Source Sans 3\"", "sans-serif"],
+            "display-lg": ["\"Noto Serif SC\"", "Noto Serif", "serif"],
+            "headline-md": ["\"Noto Serif SC\"", "Noto Serif", "serif"],
+            "label-md": ["\"Source Sans 3\"", "sans-serif"],
+            "headline-sm": ["\"Noto Serif SC\"", "Noto Serif", "serif"],
+            "headline-lg": ["\"Noto Serif SC\"", "Noto Serif", "serif"]
+          },
+          "fontSize": {
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+            "body-md": ["16px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.05em", "fontWeight": "400" }],
+            "label-lg": ["13px", { "lineHeight": "18px", "letterSpacing": "0.08em", "fontWeight": "600" }],
+            "body-lg": ["18px", { "lineHeight": "30px", "fontWeight": "400" }],
+            "display-lg-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+            "body-sm": ["14px", { "lineHeight": "22px", "fontWeight": "400" }],
+            "display-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+            "headline-md": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "500" }],
+            "headline-sm": ["22px", { "lineHeight": "30px", "fontWeight": "500" }],
+            "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.015em", "fontWeight": "400" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+    }
+    .toc-dots {
+      background-image: radial-gradient(circle, #88726d 0.75px, transparent 0.75px);
+      background-position: bottom 5px left 0;
+      background-size: 6px 1px;
+      background-repeat: repeat-x;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface antialiased selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<header class="bg-surface dark:bg-inverse-surface border-b border-outline-variant dark:border-outline sticky top-0 z-40">
+<div class="flex justify-between items-center w-full max-w-7xl mx-auto px-8 py-6">
+<nav class="hidden md:flex items-center gap-8">
+<a class="font-label-md text-label-md text-primary dark:text-inverse-primary border-b border-primary dark:border-inverse-primary pb-1 hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 active:opacity-80" href="#index">期刊索引</a>
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 active:opacity-80" href="#workshops">AI 工坊</a>
+</nav>
+<a class="font-display-lg text-display-lg tracking-widest text-on-surface dark:text-inverse-on-surface hover:opacity-85 transition-opacity duration-200" href="#">小 野 心</a>
+<div class="flex items-center gap-8">
+<nav class="hidden md:flex items-center gap-8">
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 active:opacity-80" href="#about">关于我们</a>
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 active:opacity-80" href="#subscribe">订阅</a>
+</nav>
+<button aria-label="搜索" class="text-on-surface-variant hover:text-primary transition-colors duration-200 active:opacity-80 flex items-center justify-center">
+<span class="material-symbols-outlined">search</span>
+</button>
+</div>
+</div>
+<!-- Issue Bar -->
+<div class="border-t border-outline-variant/60 bg-surface-container-low/50">
+<div class="max-w-7xl mx-auto px-8 py-2.5 flex flex-col sm:flex-row justify-between items-center gap-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant tracking-widest">ISSUE 042 · 给独立女性的 42 份温暖创作提案 · 2026 冬日刊</span>
+<span class="font-label-sm text-label-sm text-secondary hidden sm:inline">42号AI女性工坊 · 独立出版物</span>
+</div>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-8 py-12 md:py-16 space-y-20">
+<!-- Main 2-Column Magazine Spread -->
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-stretch" id="index">
+<!-- Left Column: Sunlit Editorial Poster Block -->
+<div class="lg:col-span-6 flex flex-col justify-between bg-gradient-to-b from-surface-container-low via-surface-container/60 to-surface-container-low border border-outline-variant/60 p-8 md:p-10">
+<div class="flex justify-between items-center border-b border-outline-variant/50 pb-4 mb-6">
+<span class="font-label-sm text-label-sm text-primary">EDITORIAL POSTER · NO. 042</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">冬日特辑</span>
+</div>
+<div class="relative overflow-hidden aspect-[4/5] w-full mb-8 bg-surface-container">
+<img alt="小野心冬日刊主视觉" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrBZDgrFMARuTUpD7l5emwFwzju2fHeQO-5UtlzusgphZO3SzVPSE3xwZOZliliwlUEGSgNigfwiFFw2869zPjZKMhA527WFn3kyqi7E4bhG9MCyjSBdfkvpXBTSVMRdVT-9QLSUboCHZO-VOMEuEqpCyrD_Vo-ZI4Rzvi7RNVt-aQWkX3IAS1Iu67LQPMP6GJLOveAImwRbF0ZUPOQihKBQbShGankFR898HzXEOSa6uA"/>
+</div>
+<div class="pt-4 border-t border-outline-variant/50">
+<blockquote class="font-headline-md text-headline-md text-on-surface leading-relaxed border-l-2 border-primary pl-5">
+            慢一点，把喜欢的事做成事业。
+          </blockquote>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-4 pl-5">
+            献给 25–40 岁独立女性的 42 间灵感工坊——在技术喧嚣之外，保留手作般的温度与秩序。
+          </p>
+</div>
+</div>
+<!-- Right Column: Magazine Table of Contents -->
+<div class="lg:col-span-6 flex flex-col justify-between py-2">
+<div>
+<div class="flex items-baseline justify-between border-b border-outline-variant pb-4 mb-8">
+<div>
+<span class="font-label-md text-label-md text-primary block mb-1">TABLE OF CONTENTS</span>
+<h1 class="font-headline-lg text-headline-lg text-on-surface">期刊目录索引</h1>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">共 42 间工坊</span>
+</div>
+<ul class="space-y-6">
+<li class="group">
+<a class="flex items-baseline justify-between gap-3 py-1 hover:text-primary transition-colors duration-200" href="#workshops">
+<span class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors shrink-0">01 自我定位与灵感采风</span>
+<span class="flex-grow toc-dots h-3 mx-2"></span>
+<span class="font-label-md text-label-md text-on-surface-variant shrink-0">05 间</span>
+</a>
+</li>
+<li class="group">
+<a class="flex items-baseline justify-between gap-3 py-1 hover:text-primary transition-colors duration-200" href="#workshops">
+<span class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors shrink-0">02 清醒表达与跨语写作</span>
+<span class="flex-grow toc-dots h-3 mx-2"></span>
+<span class="font-label-md text-label-md text-on-surface-variant shrink-0">05 间</span>
+</a>
+</li>
+<li class="group">
+<a class="flex items-baseline justify-between gap-3 py-1 hover:text-primary transition-colors duration-200" href="#workshops">
+<span class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors shrink-0">03 美学图文与视觉资产</span>
+<span class="flex-grow toc-dots h-3 mx-2"></span>
+<span class="font-label-md text-label-md text-on-surface-variant shrink-0">10 间</span>
+</a>
+</li>
+<li class="group">
+<a class="flex items-baseline justify-between gap-3 py-1 hover:text-primary transition-colors duration-200" href="#workshops">
+<span class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors shrink-0">04 影像叙事与短片工坊</span>
+<span class="flex-grow toc-dots h-3 mx-2"></span>
+<span class="font-label-md text-label-md text-on-surface-variant shrink-0">07 间</span>
+</a>
+</li>
+<li class="group">
+<a class="flex items-baseline justify-between gap-3 py-1 hover:text-primary transition-colors duration-200" href="#workshops">
+<span class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors shrink-0">05 情绪声音与播客空间</span>
+<span class="flex-grow toc-dots h-3 mx-2"></span>
+<span class="font-label-md text-label-md text-on-surface-variant shrink-0">06 间</span>
+</a>
+</li>
+<li class="group">
+<a class="flex items-baseline justify-between gap-3 py-1 hover:text-primary transition-colors duration-200" href="#workshops">
+<span class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors shrink-0">06 知识作品与互动沙龙</span>
+<span class="flex-grow toc-dots h-3 mx-2"></span>
+<span class="font-label-md text-label-md text-on-surface-variant shrink-0">05 间</span>
+</a>
+</li>
+<li class="group">
+<a class="flex items-baseline justify-between gap-3 py-1 hover:text-primary transition-colors duration-200" href="#workshops">
+<span class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors shrink-0">07 商业变现与信任承接</span>
+<span class="flex-grow toc-dots h-3 mx-2"></span>
+<span class="font-label-md text-label-md text-on-surface-variant shrink-0">04 间</span>
+</a>
+</li>
+</ul>
+</div>
+<!-- Highlighted Special Project Row -->
+<div class="mt-10 pt-6 border-t border-outline-variant">
+<a class="flex items-center justify-between px-5 py-4 bg-secondary-container/45 border border-secondary/30 hover:bg-secondary-container/70 transition-colors duration-200" href="#workshops">
+<div class="flex items-center gap-3">
+<span class="inline-block w-2 h-2 bg-secondary rounded-full"></span>
+<span class="font-headline-sm text-headline-sm text-secondary">特别企划 · 主理人诊断室 D01–D02</span>
+</div>
+<span class="font-label-md text-label-md text-secondary border border-secondary/40 px-2.5 py-1">SPECIAL</span>
+</a>
+</div>
+</div>
+</section>
+<!-- Asymmetric Editorial Lookbook: Editor's Pick -->
+<section class="border-t border-outline-variant pt-14" id="workshops">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+<div class="lg:col-span-7">
+<div class="aspect-[16/10] w-full overflow-hidden bg-surface-container">
+<img alt="16 号品牌审美管家工作台" class="w-full h-full object-cover" data-alt="A serene, sunlit studio desk in a boutique independent magazine office, featuring warm ivory cotton paper swatches, a handmade ceramic vase with dried eucalyptus stems, brass scissors, and minimalist typography layout sheets. Soft morning light casts gentle shadows across the honey linen surface, rendered in a warm Kinfolk editorial photography aesthetic with terracotta and walnut ink accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2oScTdtjbIuwgCjwsuoYzGf2PsYBz2tkcKYu46lSplKIEHTY7GNajHrmvM7wgkTsfKfi1OlZByuv9DVetK_j1kflV054BdzFLbqQ7UPrTZM6eFeEZWMkqj7Mi8Spe6Nc929EtpOlrAEG-lg_wd0I8tbtVjPfHUqqkBgxo2QDczc2YsaIK2LJkq4BlrvVkeVVxSIEc1zuLdtNQBJ_uRnq_2SUl-BqP7fUWNhcufImhM_A9e8sa49gZd3PqqLoLohI"/>
+</div>
+</div>
+<div class="lg:col-span-5 space-y-6">
+<div class="flex items-center gap-3">
+<span class="font-label-sm text-label-sm text-secondary border border-secondary/40 px-2.5 py-1">EDITOR'S PICK</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">CHAPTER 03 · 美学图文</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface">本月主编精选：16 号品牌审美管家</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            在视觉同质化的时代，如何让你的个人品牌拥有像独立杂志一样辨识度极高的“纸感”？16 号工坊为你梳理色彩比例、字体呼吸感与留白节奏，建立一套可长期复用的审美基准。
+          </p>
+<div class="pt-2 flex items-center gap-6">
+<a class="font-label-lg text-label-lg border border-primary text-primary px-6 py-3 hover:bg-primary hover:text-on-primary transition-colors duration-200" href="#">
+              进入工坊提案
+            </a>
+<a class="font-label-md text-label-md text-on-surface-variant border-b border-outline-variant pb-0.5 hover:text-primary hover:border-primary transition-colors duration-200" href="#">
+              阅读主编手记
+            </a>
+</div>
+</div>
+</div>
+</section>
+<!-- Minimalist Horizontal Editorial Index List -->
+<section class="border-t border-outline-variant pt-12">
+<div class="flex justify-between items-baseline mb-8">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">精选工坊速览 · SELECTED WORKSHOPS</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">点击右侧获取提案手册</span>
+</div>
+<div class="divide-y divide-outline-variant border-t border-b border-outline-variant">
+<!-- Row 1 -->
+<div class="group py-5 flex flex-col md:flex-row md:items-center justify-between gap-4 hover:bg-surface-container-low/60 px-3 -mx-3 transition-colors duration-200">
+<div class="flex items-baseline gap-6">
+<span class="font-label-md text-label-md text-primary w-10 shrink-0">NO.03</span>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">个人叙事与人生时间线梳理</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">从过往经历中提炼真正属于你的创作母题</p>
+</div>
+</div>
+<div class="flex items-center gap-4 self-end md:self-center">
+<span class="font-label-sm text-label-sm text-on-surface-variant hidden sm:inline">01 自我定位</span>
+<a class="font-label-sm text-label-sm border border-outline-variant text-on-surface-variant px-3.5 py-1.5 group-hover:border-primary group-hover:text-primary transition-colors duration-200" href="#">
+              下载提案 PDF
+            </a>
+</div>
+</div>
+<!-- Row 2 -->
+<div class="group py-5 flex flex-col md:flex-row md:items-center justify-between gap-4 hover:bg-surface-container-low/60 px-3 -mx-3 transition-colors duration-200">
+<div class="flex items-baseline gap-6">
+<span class="font-label-md text-label-md text-primary w-10 shrink-0">NO.09</span>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">双语通讯与独立专栏写作</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">保持克制与温度的跨语种长文编辑工作流</p>
+</div>
+</div>
+<div class="flex items-center gap-4 self-end md:self-center">
+<span class="font-label-sm text-label-sm text-on-surface-variant hidden sm:inline">02 清醒表达</span>
+<a class="font-label-sm text-label-sm border border-outline-variant text-on-surface-variant px-3.5 py-1.5 group-hover:border-primary group-hover:text-primary transition-colors duration-200" href="#">
+              下载提案 PDF
+            </a>
+</div>
+</div>
+<!-- Row 3 -->
+<div class="group py-5 flex flex-col md:flex-row md:items-center justify-between gap-4 hover:bg-surface-container-low/60 px-3 -mx-3 transition-colors duration-200">
+<div class="flex items-baseline gap-6">
+<span class="font-label-md text-label-md text-primary w-10 shrink-0">NO.24</span>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">自然光影静物短片分镜脚本</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">用极简镜头语言记录日常器物与手作过程</p>
+</div>
+</div>
+<div class="flex items-center gap-4 self-end md:self-center">
+<span class="font-label-sm text-label-sm text-on-surface-variant hidden sm:inline">04 影像叙事</span>
+<a class="font-label-sm text-label-sm border border-outline-variant text-on-surface-variant px-3.5 py-1.5 group-hover:border-primary group-hover:text-primary transition-colors duration-200" href="#">
+              下载提案 PDF
+            </a>
+</div>
+</div>
+<!-- Row 4 -->
+<div class="group py-5 flex flex-col md:flex-row md:items-center justify-between gap-4 hover:bg-surface-container-low/60 px-3 -mx-3 transition-colors duration-200">
+<div class="flex items-baseline gap-6">
+<span class="font-label-md text-label-md text-secondary w-10 shrink-0">NO.39</span>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">小而美订阅制产品与会员通讯</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">不靠流量焦虑，建立长久稳定的读者信任关系</p>
+</div>
+</div>
+<div class="flex items-center gap-4 self-end md:self-center">
+<span class="font-label-sm text-label-sm text-on-surface-variant hidden sm:inline">07 商业变现</span>
+<a class="font-label-sm text-label-sm border border-outline-variant text-on-surface-variant px-3.5 py-1.5 group-hover:border-primary group-hover:text-primary transition-colors duration-200" href="#">
+              下载提案 PDF
+            </a>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface dark:bg-inverse-surface border-t border-outline-variant dark:border-outline mt-12">
+<div class="flex flex-col md:flex-row justify-between items-center w-full max-w-7xl mx-auto px-8 py-12 gap-6">
+<div class="flex flex-col md:flex-row items-center gap-4 md:gap-8">
+<span class="font-headline-sm text-headline-sm tracking-widest text-on-surface dark:text-inverse-on-surface">小 野 心</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant dark:text-surface-variant">© 2025 小野心 XiaoYeXin · 42号AI女性工坊</span>
+</div>
+<nav class="flex flex-wrap justify-center items-center gap-6 md:gap-8">
+<a class="font-label-sm text-label-sm text-primary dark:text-inverse-primary hover:text-primary dark:hover:text-inverse-primary underline-offset-4 hover:underline active:opacity-80" href="#index">期刊索引</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary underline-offset-4 hover:underline active:opacity-80" href="#workshops">AI 工坊</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary underline-offset-4 hover:underline active:opacity-80" href="#about">编辑部</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary underline-offset-4 hover:underline active:opacity-80" href="#subscribe">订阅与联系</a>
+</nav>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>小野心 · 创作桌搭</title>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-secondary-fixed": "#121e19",
+            "background": "#f8faf9",
+            "secondary-fixed": "#d8e6de",
+            "on-error": "#ffffff",
+            "surface-container-low": "#f2f4f3",
+            "on-secondary-fixed-variant": "#3d4a44",
+            "primary-fixed": "#bbeddd",
+            "on-tertiary-fixed": "#34100a",
+            "on-secondary-container": "#5a6761",
+            "surface": "#f8faf9",
+            "on-surface-variant": "#404945",
+            "on-background": "#191c1c",
+            "error-container": "#ffdad6",
+            "on-tertiary-container": "#ecab9f",
+            "on-primary-container": "#94c5b6",
+            "primary-fixed-dim": "#9fd1c1",
+            "tertiary": "#522820",
+            "primary": "#053c31",
+            "inverse-primary": "#9fd1c1",
+            "on-surface": "#191c1c",
+            "secondary-container": "#d8e6de",
+            "tertiary-fixed": "#ffdad3",
+            "secondary-fixed-dim": "#bccac2",
+            "on-secondary": "#ffffff",
+            "primary-container": "#235347",
+            "outline": "#707975",
+            "surface-tint": "#38675a",
+            "on-tertiary-fixed-variant": "#683a31",
+            "tertiary-fixed-dim": "#f9b7aa",
+            "outline-variant": "#c0c8c4",
+            "inverse-surface": "#2e3131",
+            "tertiary-container": "#6d3e35",
+            "surface-container-lowest": "#ffffff",
+            "on-error-container": "#93000a",
+            "surface-dim": "#d8dad9",
+            "on-primary-fixed-variant": "#1e4f43",
+            "surface-container": "#eceeed",
+            "surface-bright": "#f8faf9",
+            "secondary": "#54615b",
+            "error": "#ba1a1a",
+            "surface-variant": "#e1e3e2",
+            "inverse-on-surface": "#eff1f0",
+            "on-primary-fixed": "#002019",
+            "on-tertiary": "#ffffff",
+            "surface-container-highest": "#e1e3e2",
+            "surface-container-high": "#e6e9e8",
+            "on-primary": "#ffffff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-xs": "0.25rem",
+            "space-xl": "2rem",
+            "gutter": "0.75rem",
+            "space-md": "1rem",
+            "margin": "1.25rem",
+            "space-sm": "0.5rem",
+            "space-lg": "1.5rem"
+          },
+          "fontFamily": {
+            "label-lg": [
+              "\"Inter, PingFang SC, system-ui, sans-serif\""
+            ],
+            "headline-sm": [
+              "\"Inter, PingFang SC, system-ui, sans-serif\""
+            ],
+            "headline-md": [
+              "\"Inter, PingFang SC, system-ui, sans-serif\""
+            ],
+            "body-sm": [
+              "\"Inter, PingFang SC, system-ui, sans-serif\""
+            ],
+            "label-sm": [
+              "\"Inter, PingFang SC, system-ui, sans-serif\""
+            ],
+            "body-md": [
+              "\"Inter, PingFang SC, system-ui, sans-serif\""
+            ],
+            "headline-lg": [
+              "\"Inter, PingFang SC, system-ui, sans-serif\""
+            ],
+            "body-lg": [
+              "\"Inter, PingFang SC, system-ui, sans-serif\""
+            ],
+            "label-md": [
+              "\"Inter, PingFang SC, system-ui, sans-serif\""
+            ]
+          },
+          "fontSize": {
+            "label-lg": [
+              "14px",
+              {
+                "lineHeight": "20px",
+                "letterSpacing": "0.01em",
+                "fontWeight": "500"
+              }
+            ],
+            "headline-sm": [
+              "18px",
+              {
+                "lineHeight": "26px",
+                "letterSpacing": "-0.01em",
+                "fontWeight": "600"
+              }
+            ],
+            "headline-md": [
+              "22px",
+              {
+                "lineHeight": "30px",
+                "letterSpacing": "-0.015em",
+                "fontWeight": "600"
+              }
+            ],
+            "body-sm": [
+              "13px",
+              {
+                "lineHeight": "20px",
+                "fontWeight": "400"
+              }
+            ],
+            "label-sm": [
+              "11px",
+              {
+                "lineHeight": "14px",
+                "letterSpacing": "0.03em",
+                "fontWeight": "500"
+              }
+            ],
+            "body-md": [
+              "15px",
+              {
+                "lineHeight": "22px",
+                "fontWeight": "400"
+              }
+            ],
+            "headline-lg": [
+              "28px",
+              {
+                "lineHeight": "36px",
+                "letterSpacing": "-0.02em",
+                "fontWeight": "600"
+              }
+            ],
+            "body-lg": [
+              "16px",
+              {
+                "lineHeight": "24px",
+                "fontWeight": "400"
+              }
+            ],
+            "label-md": [
+              "12px",
+              {
+                "lineHeight": "16px",
+                "letterSpacing": "0.02em",
+                "fontWeight": "500"
+              }
+            ]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface antialiased selection:bg-secondary-container selection:text-primary-container">
+<div class="min-h-screen w-full max-w-[480px] mx-auto bg-background relative pb-28">
+<!-- 1) Minimal Translucent Top Bar -->
+<header class="sticky top-0 z-40 bg-surface-container-lowest/90 backdrop-blur-md px-margin py-3.5 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-container text-[22px]" data-icon="eco">eco</span>
+<span class="font-headline-sm text-headline-sm text-on-surface tracking-tight font-bold">小野心</span>
+</div>
+<button class="px-3.5 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 text-on-surface font-label-md text-label-md hover:bg-secondary-container/60 active:scale-95 transition-all duration-200" id="qr-btn">
+        WorkBuddy 小程序码
+      </button>
+</header>
+<!-- Main Content Canvas -->
+<main class="px-margin pt-space-lg space-y-space-lg">
+<!-- 2) Clean Modern Sans-Serif Greeting Section -->
+<section class="space-y-1.5">
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">
+          今天想轻松搞定什么？
+        </h1>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          点一下复制口令，进 WorkBuddy 粘贴就能用
+        </p>
+</section>
+<!-- 3) Search & Filter Section -->
+<section class="space-y-3.5">
+<!-- Sleek Pill Search Bar -->
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-4 text-on-surface-variant text-[20px] pointer-events-none" data-icon="search">search</span>
+<input class="w-full pl-11 pr-4 py-3 rounded-full bg-surface-container-low border border-outline-variant/40 text-on-surface placeholder:text-on-surface-variant/70 font-body-md text-body-md focus:outline-none focus:ring-1 focus:ring-primary-container focus:bg-surface-container-lowest transition-all duration-200" placeholder="搜索 42 间创作工坊..." type="text"/>
+</div>
+<!-- 3 Crisp Rounded Tabs -->
+<div class="flex items-center gap-2 overflow-x-auto no-scrollbar py-0.5" id="filter-tabs">
+<button class="tab-btn px-4 py-2 rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg whitespace-nowrap active:scale-95 transition-all duration-200" data-tab="newbie">
+            新手必装
+          </button>
+<button class="tab-btn px-4 py-2 rounded-full bg-surface-container-lowest border border-outline-variant/60 text-on-surface-variant font-label-lg text-label-lg whitespace-nowrap hover:bg-surface-container-low active:scale-95 transition-all duration-200" data-tab="all">
+            全部 42 间
+          </button>
+<button class="tab-btn px-4 py-2 rounded-full bg-surface-container-lowest border border-outline-variant/60 text-on-surface-variant font-label-lg text-label-lg whitespace-nowrap hover:bg-surface-container-low active:scale-95 transition-all duration-200" data-tab="favorites">
+            收藏夹
+          </button>
+</div>
+</section>
+<!-- 4) Frosted-White Rounded Cards -->
+<section class="space-y-3.5">
+<!-- Card 1 (Featured) -->
+<article class="bg-surface-container-lowest border border-outline-variant/60 rounded-[24px] p-5 space-y-5">
+<div class="flex items-start justify-between gap-4">
+<div class="w-12 h-12 rounded-2xl bg-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary-container text-[24px]" data-icon="palette">palette</span>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm">
+              精选推荐
+            </span>
+</div>
+<div class="space-y-1.5">
+<h2 class="font-headline-md text-headline-md text-on-surface">
+              品牌审美管家
+            </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              一次定好高级主页配色与字体
+            </p>
+</div>
+<button class="w-full py-3.5 px-5 rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg flex items-center justify-center gap-1.5 hover:opacity-95 active:scale-[0.98] transition-all duration-200" onclick="copyPrompt('品牌审美管家')">
+<span>复制并去 WorkBuddy ↗</span>
+</button>
+</article>
+<!-- Card 2 (Compact) -->
+<article class="bg-surface-container-lowest border border-outline-variant/60 rounded-[20px] p-4 flex items-center justify-between gap-3.5">
+<div class="flex items-center gap-3.5 min-w-0">
+<div class="w-11 h-11 rounded-2xl bg-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary-container text-[22px]" data-icon="auto_awesome_mosaic">auto_awesome_mosaic</span>
+</div>
+<div class="min-w-0 space-y-0.5">
+<h3 class="font-headline-sm text-headline-sm text-on-surface truncate">
+                小红书图文坊
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">
+                文章 1 秒变 6 张高收藏图文
+              </p>
+</div>
+</div>
+<button class="shrink-0 px-4 py-2 rounded-full bg-secondary-container text-primary-container font-label-lg text-label-lg hover:bg-primary-fixed active:scale-95 transition-all duration-200" onclick="copyPrompt('小红书图文坊')">
+            去用
+          </button>
+</article>
+<!-- Card 3 (Compact) -->
+<article class="bg-surface-container-lowest border border-outline-variant/60 rounded-[20px] p-4 flex items-center justify-between gap-3.5">
+<div class="flex items-center gap-3.5 min-w-0">
+<div class="w-11 h-11 rounded-2xl bg-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary-container text-[22px]" data-icon="edit_note">edit_note</span>
+</div>
+<div class="min-w-0 space-y-0.5">
+<h3 class="font-headline-sm text-headline-sm text-on-surface truncate">
+                文字去班味
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">
+                让 AI 写得像你自己一样自然
+              </p>
+</div>
+</div>
+<button class="shrink-0 px-4 py-2 rounded-full bg-secondary-container text-primary-container font-label-lg text-label-lg hover:bg-primary-fixed active:scale-95 transition-all duration-200" onclick="copyPrompt('文字去班味')">
+            去用
+          </button>
+</article>
+</section>
+</main>
+<!-- 5) Floating Apple-style Translucent Bottom Dock -->
+<div class="fixed bottom-5 left-1/2 -translate-x-1/2 w-[calc(100%-2.5rem)] max-w-[440px] z-40">
+<div class="bg-surface-container-lowest/85 backdrop-blur-md border border-outline-variant/70 rounded-full px-5 py-2.5 shadow-sm flex items-center justify-between gap-3">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+<span class="font-label-lg text-label-lg text-on-surface">已选 2 间</span>
+</div>
+<button class="px-5 py-2.5 rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg hover:opacity-95 active:scale-95 transition-all duration-200" onclick="copyPrompt('已选 2 间工坊打包口令')">
+          打包去 WorkBuddy ↗
+        </button>
+</div>
+</div>
+<!-- Minimalist Toast Notification -->
+<div class="fixed top-16 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 transition-opacity duration-300" id="toast">
+<div class="bg-on-surface text-surface-container-lowest px-4 py-2.5 rounded-full shadow-md flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-fixed text-[18px]" data-icon="check_circle">check_circle</span>
+<span class="font-label-md text-label-md whitespace-nowrap" id="toast-msg">已复制口令</span>
+</div>
+</div>
+<!-- Minimalist QR Modal -->
+<div class="fixed inset-0 z-50 bg-on-surface/20 backdrop-blur-xs hidden items-center justify-center p-5" id="qr-modal">
+<div class="bg-surface-container-lowest border border-outline-variant/60 rounded-[24px] p-6 w-full max-w-[320px] text-center space-y-4 shadow-lg">
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-on-surface">WorkBuddy 小程序码</span>
+<button class="w-8 h-8 rounded-full bg-surface-container-low flex items-center justify-center text-on-surface-variant hover:bg-surface-container" id="close-qr">
+<span class="material-symbols-outlined text-[18px]" data-icon="close">close</span>
+</button>
+</div>
+<div class="w-44 h-44 mx-auto rounded-2xl bg-surface-container-low border border-outline-variant/40 flex flex-col items-center justify-center gap-2">
+<span class="material-symbols-outlined text-primary-container text-[64px]" data-icon="qr_code_2">qr_code_2</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">微信长按或扫码进入</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          粘贴已复制的创作口令，即刻开启工坊
+        </p>
+</div>
+</div>
+</div>
+<script>
+    // Tab switching
+    const tabBtns = document.querySelectorAll('.tab-btn');
+    tabBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        tabBtns.forEach(b => {
+          b.classList.remove('bg-primary-container', 'text-on-primary');
+          b.classList.add('bg-surface-container-lowest', 'border', 'border-outline-variant/60', 'text-on-surface-variant');
+        });
+        btn.classList.remove('bg-surface-container-lowest', 'border', 'border-outline-variant/60', 'text-on-surface-variant');
+        btn.classList.add('bg-primary-container', 'text-on-primary');
+      });
+    });
+
+    // Toast notification
+    let toastTimer;
+    function copyPrompt(name) {
+      const toast = document.getElementById('toast');
+      const toastMsg = document.getElementById('toast-msg');
+      toastMsg.textContent = `已复制「${name}」口令，正在前往 WorkBuddy`;
+      toast.classList.remove('opacity-0');
+      toast.classList.add('opacity-100');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.remove('opacity-100');
+        toast.classList.add('opacity-0');
+      }, 2400);
+    }
+
+    // QR Modal
+    const qrBtn = document.getElementById('qr-btn');
+    const qrModal = document.getElementById('qr-modal');
+    const closeQr = document.getElementById('close-qr');
+
+    qrBtn.addEventListener('click', () => {
+      qrModal.classList.remove('hidden');
+      qrModal.classList.add('flex');
+    });
+
+    closeQr.addEventListener('click', () => {
+      qrModal.classList.add('hidden');
+      qrModal.classList.remove('flex');
+    });
+
+    qrModal.addEventListener('click', (e) => {
+      if (e.target === qrModal) {
+        qrModal.classList.add('hidden');
+        qrModal.classList.remove('flex');
+      }
+    });
+  </script>
+</body></html>
